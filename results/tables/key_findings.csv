@@ -1,0 +1,8 @@
+section,metric,treatment,reference,treatment_mean,reference_mean,change,unit,lower,tied,higher
+5.2,mae,PDAT,Rule,0.90504132,1.03074380,-12.19531751,%,50,0,0
+5.3.1,peak,PDAT,PDA,5666.52000000,7320.94000000,-22.59846413,%,50,0,0
+5.3.1,trips,PDAT,PDA,16391.46000000,16408.10000000,-0.10141333,%,49,0,1
+5.3.1,T50,PDAT,PDA,236.70000000,219.90000000,16.80000000,minutes,0,7,43
+S8a,peak,action_marginal_duration,full_pdat,6466.52000000,5709.02000000,13.26847690,%,3,0,47
+S8c,peak,INT,pda,8026.72000000,7320.94000000,9.64056528,%,2,0,48
+5.4.1,exit_pct,warning_issue_early30,base,93.02808406,91.27737078,1.75071328,pp,15,0,35

@@ -1,0 +1,173 @@
+{
+  "profile_version": "agentsoz_castlemaine_public_population_assignment_v1",
+  "source_url": "https://raw.githubusercontent.com/agentsoz/ees/main/ees/scenarios/mount-alexander-shire/castlemaine-region-archetypes/population-archetypes.csv.gz",
+  "source_sha256": "013618c78bdc39f775086fac1743b839bfd2a0416b1c99b5b2c6d071b0b22b32",
+  "source_rows": 10867,
+  "assignment_unit": "representative adult or driver of each Camp Fire household",
+  "source_conditioning": "Archetypes.Age + Gender + whether the public Castlemaine household label contains with dependents",
+  "global_counts": {
+    "community_guided": 1902,
+    "considered_evacuator": 1995,
+    "experienced_independent": 2556,
+    "responsibility_denier": 1164,
+    "threat_denier": 1509,
+    "worried_waverer": 1741
+  },
+  "conditional_counts": {
+    "18-24 years|Female|without_dependents": {
+      "community_guided": 37,
+      "considered_evacuator": 6,
+      "responsibility_denier": 7
+    },
+    "18-24 years|Male|with_dependents": {
+      "community_guided": 142
+    },
+    "18-24 years|Male|without_dependents": {
+      "community_guided": 16,
+      "considered_evacuator": 16,
+      "worried_waverer": 10
+    },
+    "25-34 years|Female|with_dependents": {
+      "community_guided": 124,
+      "considered_evacuator": 63,
+      "experienced_independent": 51,
+      "responsibility_denier": 45,
+      "threat_denier": 55
+    },
+    "25-34 years|Female|without_dependents": {
+      "experienced_independent": 52,
+      "worried_waverer": 136
+    },
+    "25-34 years|Male|with_dependents": {
+      "worried_waverer": 327
+    },
+    "25-34 years|Male|without_dependents": {
+      "experienced_independent": 147,
+      "responsibility_denier": 55
+    },
+    "35-44 years|Female|with_dependents": {
+      "community_guided": 214,
+      "considered_evacuator": 411,
+      "experienced_independent": 76,
+      "responsibility_denier": 32,
+      "threat_denier": 45,
+      "worried_waverer": 148
+    },
+    "35-44 years|Female|without_dependents": {
+      "responsibility_denier": 188
+    },
+    "35-44 years|Male|with_dependents": {
+      "community_guided": 65,
+      "considered_evacuator": 272,
+      "experienced_independent": 245,
+      "threat_denier": 82
+    },
+    "35-44 years|Male|without_dependents": {
+      "experienced_independent": 95
+    },
+    "45-54 years|Female|with_dependents": {
+      "community_guided": 73,
+      "considered_evacuator": 62,
+      "experienced_independent": 80,
+      "responsibility_denier": 52,
+      "threat_denier": 51,
+      "worried_waverer": 101
+    },
+    "45-54 years|Female|without_dependents": {
+      "community_guided": 93,
+      "considered_evacuator": 21,
+      "experienced_independent": 79,
+      "responsibility_denier": 5,
+      "worried_waverer": 159
+    },
+    "45-54 years|Male|with_dependents": {
+      "community_guided": 54,
+      "considered_evacuator": 63,
+      "experienced_independent": 24,
+      "responsibility_denier": 16,
+      "threat_denier": 79,
+      "worried_waverer": 95
+    },
+    "45-54 years|Male|without_dependents": {
+      "community_guided": 30,
+      "considered_evacuator": 59,
+      "experienced_independent": 171,
+      "threat_denier": 129,
+      "worried_waverer": 29
+    },
+    "55-64 years|Female|with_dependents": {
+      "community_guided": 104,
+      "considered_evacuator": 65,
+      "experienced_independent": 64,
+      "responsibility_denier": 73,
+      "worried_waverer": 54
+    },
+    "55-64 years|Female|without_dependents": {
+      "community_guided": 90,
+      "considered_evacuator": 310,
+      "experienced_independent": 147,
+      "responsibility_denier": 223,
+      "threat_denier": 66,
+      "worried_waverer": 161
+    },
+    "55-64 years|Male|with_dependents": {
+      "community_guided": 48,
+      "considered_evacuator": 91,
+      "experienced_independent": 61,
+      "responsibility_denier": 51,
+      "threat_denier": 85,
+      "worried_waverer": 77
+    },
+    "55-64 years|Male|without_dependents": {
+      "community_guided": 181,
+      "considered_evacuator": 126,
+      "experienced_independent": 267,
+      "threat_denier": 249,
+      "worried_waverer": 151
+    },
+    "65-74 years|Female|with_dependents": {
+      "threat_denier": 48
+    },
+    "65-74 years|Female|without_dependents": {
+      "community_guided": 116,
+      "considered_evacuator": 198,
+      "experienced_independent": 223,
+      "responsibility_denier": 63,
+      "threat_denier": 256,
+      "worried_waverer": 155
+    },
+    "65-74 years|Male|with_dependents": {
+      "considered_evacuator": 20
+    },
+    "65-74 years|Male|without_dependents": {
+      "community_guided": 169,
+      "considered_evacuator": 78,
+      "experienced_independent": 508,
+      "responsibility_denier": 74,
+      "threat_denier": 117,
+      "worried_waverer": 31
+    },
+    "75 years +|Female|with_dependents": {
+      "community_guided": 27,
+      "responsibility_denier": 39
+    },
+    "75 years +|Female|without_dependents": {
+      "community_guided": 148,
+      "considered_evacuator": 81,
+      "experienced_independent": 33,
+      "responsibility_denier": 210,
+      "threat_denier": 154
+    },
+    "75 years +|Male|with_dependents": {
+      "considered_evacuator": 26
+    },
+    "75 years +|Male|without_dependents": {
+      "community_guided": 171,
+      "considered_evacuator": 27,
+      "experienced_independent": 233,
+      "responsibility_denier": 31,
+      "threat_denier": 93,
+      "worried_waverer": 107
+    }
+  }
+}

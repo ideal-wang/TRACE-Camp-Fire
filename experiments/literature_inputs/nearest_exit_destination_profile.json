@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "version": "published_nearest_exit_v1",
+    "purpose": "Deterministic nearest-network-time exit used by published rule baseline ports.",
+    "evidence_boundary": "Grajdura 2022 and Siam et al. 2022 specify nearest shelter using shortest-path routing; the common Camp Fire port uses nearest free-flow network-time exit on the shared OSM graph."
+  },
+  "selection_mode": "nearest_impedance",
+  "exit_names": [
+    "Skyway_West_to_Chico",
+    "Neal_Rd_South",
+    "Clark_Rd_South",
+    "Pentz_Rd_South",
+    "Pentz_Rd_North"
+  ],
+  "profile_distance_exponents": {
+    "nearest": 1.0
+  },
+  "profile_time_exponents": {
+    "nearest": 1.0
+  },
+  "route_risk_exponent_multiplier": {
+    "minimum": 1.0,
+    "maximum": 1.0
+  },
+  "default_profile": "nearest",
+  "archetype_profile_rules": [],
+  "area_exit_priors": {
+    "UNKNOWN": {
+      "Skyway_West_to_Chico": 0.2,
+      "Neal_Rd_South": 0.2,
+      "Clark_Rd_South": 0.2,
+      "Pentz_Rd_South": 0.2,
+      "Pentz_Rd_North": 0.2
+    }
+  }
+}

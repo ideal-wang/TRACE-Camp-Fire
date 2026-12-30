@@ -1,0 +1,3780 @@
+{
+  "schema_id": "action_duration_policy_v051",
+  "version": "0.5.1",
+  "status": "v5_completed_spells",
+  "teacher_trace": "inputs/transitions.csv.gz",
+  "persistent_actions": [
+    "MONITOR",
+    "PREPARE",
+    "WAIT_COORDINATION",
+    "REQUEST_PICKUP"
+  ],
+  "source_time_step_minutes": 15,
+  "duration_support_minutes": [
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120
+  ],
+  "maximum_duration_minutes": 120,
+  "right_censoring": "excluded_from_distribution_retained_in_audit",
+  "smoothing_alpha": 0.25,
+  "levels": [
+    {
+      "level": "D0_ARCHETYPE_SIGNAL_STATE",
+      "fields": [
+        "selected_action",
+        "archetype_id",
+        "official_signal",
+        "psych_state_before"
+      ],
+      "minimum_spells": 20,
+      "minimum_agents": 8,
+      "minimum_source_runs": 2,
+      "cells": [
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "disabled_no_vehicle_no_phone",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 171,
+          "support_agents": 165,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.3424855491,
+            "30": 0.1748554913,
+            "45": 0.0592485549,
+            "60": 0.0534682081,
+            "75": 0.0592485549,
+            "90": 0.088150289,
+            "105": 0.0592485549,
+            "120": 0.1632947977
+          },
+          "mean_duration_min": 54.4509,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 624,
+          "support_agents": 599,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4396964856,
+            "30": 0.2096645367,
+            "45": 0.142571885,
+            "60": 0.1537539936,
+            "75": 0.0227635783,
+            "90": 0.0275559105,
+            "105": 0.0019968051,
+            "120": 0.0019968051
+          },
+          "mean_duration_min": 33.1629,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 23,
+          "support_agents": 23,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.53,
+            "30": 0.29,
+            "45": 0.13,
+            "60": 0.01,
+            "75": 0.01,
+            "90": 0.01,
+            "105": 0.01,
+            "120": 0.01
+          },
+          "mean_duration_min": 27.0,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 463,
+          "support_agents": 445,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4607526882,
+            "30": 0.2435483871,
+            "45": 0.1532258065,
+            "60": 0.1037634409,
+            "75": 0.0155913978,
+            "90": 0.0155913978,
+            "105": 0.0048387097,
+            "120": 0.002688172
+          },
+          "mean_duration_min": 30.7419,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 32,
+          "support_agents": 32,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.7132352941,
+            "30": 0.1544117647,
+            "45": 0.0367647059,
+            "60": 0.0367647059,
+            "75": 0.0073529412,
+            "90": 0.0073529412,
+            "105": 0.0073529412,
+            "120": 0.0367647059
+          },
+          "mean_duration_min": 25.5882,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vehicle_no_phone_independent",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 104,
+          "support_agents": 92,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.3702830189,
+            "30": 0.1438679245,
+            "45": 0.0778301887,
+            "60": 0.0589622642,
+            "75": 0.0872641509,
+            "90": 0.0966981132,
+            "105": 0.0400943396,
+            "120": 0.125
+          },
+          "mean_duration_min": 51.3679,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 461,
+          "support_agents": 447,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.5167386609,
+            "30": 0.2057235421,
+            "45": 0.1560475162,
+            "60": 0.0674946004,
+            "75": 0.0199784017,
+            "90": 0.0242980562,
+            "105": 0.0070194384,
+            "120": 0.002699784
+          },
+          "mean_duration_min": 29.7408,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 1640,
+          "support_agents": 1554,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.496498173,
+            "30": 0.2096528624,
+            "45": 0.1438794153,
+            "60": 0.0829780755,
+            "75": 0.0232947625,
+            "90": 0.0360840438,
+            "105": 0.0062423873,
+            "120": 0.0013702801
+          },
+          "mean_duration_min": 31.0049,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 75,
+          "support_agents": 74,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.7045454545,
+            "30": 0.1850649351,
+            "45": 0.0811688312,
+            "60": 0.0162337662,
+            "75": 0.0032467532,
+            "90": 0.0032467532,
+            "105": 0.0032467532,
+            "120": 0.0032467532
+          },
+          "mean_duration_min": 22.013,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 585,
+          "support_agents": 543,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.41439523,
+            "30": 0.1724872232,
+            "45": 0.0839011925,
+            "60": 0.0447189097,
+            "75": 0.0634582624,
+            "90": 0.0839011925,
+            "105": 0.0430153322,
+            "120": 0.0941226576
+          },
+          "mean_duration_min": 45.971,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 59,
+          "support_agents": 51,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.381147541,
+            "30": 0.3483606557,
+            "45": 0.1352459016,
+            "60": 0.0532786885,
+            "75": 0.0532786885,
+            "90": 0.0040983607,
+            "105": 0.0204918033,
+            "120": 0.0040983607
+          },
+          "mean_duration_min": 32.459,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 74,
+          "support_agents": 74,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.2269736842,
+            "30": 0.2532894737,
+            "45": 0.2269736842,
+            "60": 0.1348684211,
+            "75": 0.1348684211,
+            "90": 0.0164473684,
+            "105": 0.0032894737,
+            "120": 0.0032894737
+          },
+          "mean_duration_min": 41.6447,
+          "median_observed_duration_min": 45.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "info",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 75,
+          "support_agents": 74,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.262987013,
+            "30": 0.5227272727,
+            "45": 0.0811688312,
+            "60": 0.0941558442,
+            "75": 0.0032467532,
+            "90": 0.0032467532,
+            "105": 0.0162337662,
+            "120": 0.0162337662
+          },
+          "mean_duration_min": 33.1169,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 55,
+          "support_agents": 54,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.3377192982,
+            "30": 0.1973684211,
+            "45": 0.2324561404,
+            "60": 0.1271929825,
+            "75": 0.0394736842,
+            "90": 0.0394736842,
+            "105": 0.0043859649,
+            "120": 0.0219298246
+          },
+          "mean_duration_min": 38.6842,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 41,
+          "support_agents": 38,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.3313953488,
+            "30": 0.4011627907,
+            "45": 0.0988372093,
+            "60": 0.0523255814,
+            "75": 0.0523255814,
+            "90": 0.0290697674,
+            "105": 0.0290697674,
+            "120": 0.0058139535
+          },
+          "mean_duration_min": 34.8837,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 26,
+          "support_agents": 26,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.5803571429,
+            "30": 0.1875,
+            "45": 0.0446428571,
+            "60": 0.0446428571,
+            "75": 0.0089285714,
+            "90": 0.0446428571,
+            "105": 0.0089285714,
+            "120": 0.0803571429
+          },
+          "mean_duration_min": 34.2857,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "warning",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 31,
+          "support_agents": 31,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.6136363636,
+            "30": 0.2803030303,
+            "45": 0.0378787879,
+            "60": 0.0378787879,
+            "75": 0.0075757576,
+            "90": 0.0075757576,
+            "105": 0.0075757576,
+            "120": 0.0075757576
+          },
+          "mean_duration_min": 24.5455,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "warning",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 57,
+          "support_agents": 57,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.8347457627,
+            "30": 0.0889830508,
+            "45": 0.0381355932,
+            "60": 0.0042372881,
+            "75": 0.0211864407,
+            "90": 0.0042372881,
+            "105": 0.0042372881,
+            "120": 0.0042372881
+          },
+          "mean_duration_min": 20.0847,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "info",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 29,
+          "support_agents": 28,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.3306451613,
+            "30": 0.3306451613,
+            "45": 0.0725806452,
+            "60": 0.0725806452,
+            "75": 0.0725806452,
+            "90": 0.1048387097,
+            "105": 0.0080645161,
+            "120": 0.0080645161
+          },
+          "mean_duration_min": 39.1935,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 35,
+          "support_agents": 35,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.3040540541,
+            "30": 0.277027027,
+            "45": 0.222972973,
+            "60": 0.1148648649,
+            "75": 0.0067567568,
+            "90": 0.0337837838,
+            "105": 0.0337837838,
+            "120": 0.0067567568
+          },
+          "mean_duration_min": 37.7027,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 43,
+          "support_agents": 40,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.3166666667,
+            "30": 0.2722222222,
+            "45": 0.1388888889,
+            "60": 0.1166666667,
+            "75": 0.0277777778,
+            "90": 0.0055555556,
+            "105": 0.0277777778,
+            "120": 0.0944444444
+          },
+          "mean_duration_min": 43.0,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "warning",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 49,
+          "support_agents": 49,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.4558823529,
+            "30": 0.1029411765,
+            "45": 0.181372549,
+            "60": 0.0441176471,
+            "75": 0.1029411765,
+            "90": 0.0833333333,
+            "105": 0.0049019608,
+            "120": 0.0245098039
+          },
+          "mean_duration_min": 39.4118,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 45,
+          "support_agents": 45,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.1755319149,
+            "30": 0.3031914894,
+            "45": 0.2606382979,
+            "60": 0.0691489362,
+            "75": 0.1329787234,
+            "90": 0.0478723404,
+            "105": 0.0053191489,
+            "120": 0.0053191489
+          },
+          "mean_duration_min": 43.0851,
+          "median_observed_duration_min": 45.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "info",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 52,
+          "support_agents": 51,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.3564814815,
+            "30": 0.3935185185,
+            "45": 0.0787037037,
+            "60": 0.1157407407,
+            "75": 0.0416666667,
+            "90": 0.0046296296,
+            "105": 0.0046296296,
+            "120": 0.0046296296
+          },
+          "mean_duration_min": 32.2222,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 28,
+          "support_agents": 28,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.2416666667,
+            "30": 0.2083333333,
+            "45": 0.275,
+            "60": 0.2083333333,
+            "75": 0.0083333333,
+            "90": 0.0416666667,
+            "105": 0.0083333333,
+            "120": 0.0083333333
+          },
+          "mean_duration_min": 41.0,
+          "median_observed_duration_min": 45.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 36,
+          "support_agents": 34,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.3486842105,
+            "30": 0.3223684211,
+            "45": 0.1644736842,
+            "60": 0.1118421053,
+            "75": 0.0328947368,
+            "90": 0.0065789474,
+            "105": 0.0065789474,
+            "120": 0.0065789474
+          },
+          "mean_duration_min": 33.5526,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 22,
+          "support_agents": 21,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.3020833333,
+            "30": 0.46875,
+            "45": 0.09375,
+            "60": 0.0104166667,
+            "75": 0.0520833333,
+            "90": 0.0520833333,
+            "105": 0.0104166667,
+            "120": 0.0104166667
+          },
+          "mean_duration_min": 34.375,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "warning",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 37,
+          "support_agents": 37,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.5192307692,
+            "30": 0.2628205128,
+            "45": 0.0320512821,
+            "60": 0.0833333333,
+            "75": 0.0320512821,
+            "90": 0.0320512821,
+            "105": 0.0320512821,
+            "120": 0.0064102564
+          },
+          "mean_duration_min": 31.5385,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 215,
+          "support_agents": 215,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.25,
+            "30": 0.2315668203,
+            "45": 0.3006912442,
+            "60": 0.0933179724,
+            "75": 0.0933179724,
+            "90": 0.0195852535,
+            "105": 0.0057603687,
+            "120": 0.0057603687
+          },
+          "mean_duration_min": 39.8848,
+          "median_observed_duration_min": 45.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "info",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 220,
+          "support_agents": 213,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.3344594595,
+            "30": 0.4155405405,
+            "45": 0.1137387387,
+            "60": 0.1002252252,
+            "75": 0.0191441441,
+            "90": 0.0011261261,
+            "105": 0.0101351351,
+            "120": 0.0056306306
+          },
+          "mean_duration_min": 31.8919,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 88,
+          "support_agents": 88,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.225,
+            "30": 0.2027777778,
+            "45": 0.2472222222,
+            "60": 0.2361111111,
+            "75": 0.0583333333,
+            "90": 0.025,
+            "105": 0.0027777778,
+            "120": 0.0027777778
+          },
+          "mean_duration_min": 42.0,
+          "median_observed_duration_min": 45.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 160,
+          "support_agents": 158,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.3040123457,
+            "30": 0.3904320988,
+            "45": 0.2114197531,
+            "60": 0.0509259259,
+            "75": 0.0077160494,
+            "90": 0.0200617284,
+            "105": 0.0138888889,
+            "120": 0.0015432099
+          },
+          "mean_duration_min": 32.8704,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 64,
+          "support_agents": 63,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.4734848485,
+            "30": 0.4128787879,
+            "45": 0.0795454545,
+            "60": 0.0037878788,
+            "75": 0.0037878788,
+            "90": 0.0037878788,
+            "105": 0.0037878788,
+            "120": 0.0189393939
+          },
+          "mean_duration_min": 26.5909,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "warning",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 79,
+          "support_agents": 79,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.7067901235,
+            "30": 0.237654321,
+            "45": 0.0277777778,
+            "60": 0.0154320988,
+            "75": 0.0030864198,
+            "90": 0.0030864198,
+            "105": 0.0030864198,
+            "120": 0.0030864198
+          },
+          "mean_duration_min": 21.1111,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "warning",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 143,
+          "support_agents": 142,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.7465517241,
+            "30": 0.174137931,
+            "45": 0.0568965517,
+            "60": 0.0155172414,
+            "75": 0.0017241379,
+            "90": 0.0017241379,
+            "105": 0.0017241379,
+            "120": 0.0017241379
+          },
+          "mean_duration_min": 20.5862,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 81,
+          "support_agents": 81,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.2319277108,
+            "30": 0.2801204819,
+            "45": 0.2921686747,
+            "60": 0.0993975904,
+            "75": 0.0753012048,
+            "90": 0.015060241,
+            "105": 0.0030120482,
+            "120": 0.0030120482
+          },
+          "mean_duration_min": 38.6747,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "info",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 81,
+          "support_agents": 78,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.3644578313,
+            "30": 0.4006024096,
+            "45": 0.1114457831,
+            "60": 0.0993975904,
+            "75": 0.015060241,
+            "90": 0.0030120482,
+            "105": 0.0030120482,
+            "120": 0.0030120482
+          },
+          "mean_duration_min": 30.5422,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 31,
+          "support_agents": 30,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.3106060606,
+            "30": 0.2196969697,
+            "45": 0.1590909091,
+            "60": 0.0681818182,
+            "75": 0.0681818182,
+            "90": 0.0984848485,
+            "105": 0.0681818182,
+            "120": 0.0075757576
+          },
+          "mean_duration_min": 44.5455,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 44,
+          "support_agents": 41,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.4836956522,
+            "30": 0.1358695652,
+            "45": 0.2010869565,
+            "60": 0.0923913043,
+            "75": 0.027173913,
+            "90": 0.027173913,
+            "105": 0.0054347826,
+            "120": 0.027173913
+          },
+          "mean_duration_min": 34.2391,
+          "median_observed_duration_min": 22.5
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "warning",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 21,
+          "support_agents": 21,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.4891304348,
+            "30": 0.1847826087,
+            "45": 0.2282608696,
+            "60": 0.0543478261,
+            "75": 0.0108695652,
+            "90": 0.0108695652,
+            "105": 0.0108695652,
+            "120": 0.0108695652
+          },
+          "mean_duration_min": 30.6522,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "warning",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 31,
+          "support_agents": 31,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.7651515152,
+            "30": 0.0681818182,
+            "45": 0.0681818182,
+            "60": 0.0681818182,
+            "75": 0.0075757576,
+            "90": 0.0075757576,
+            "105": 0.0075757576,
+            "120": 0.0075757576
+          },
+          "mean_duration_min": 23.6364,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "archetype_id": "disabled_no_vehicle_no_phone",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 46,
+          "support_agents": 36,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.4427083333,
+            "30": 0.109375,
+            "45": 0.109375,
+            "60": 0.0885416667,
+            "75": 0.0885416667,
+            "90": 0.0677083333,
+            "105": 0.0260416667,
+            "120": 0.0677083333
+          },
+          "mean_duration_min": 43.75,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "order",
+            "psych_state_before": "confused"
+          },
+          "support_spells": 22,
+          "support_agents": 17,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.5104166667,
+            "30": 0.1354166667,
+            "45": 0.09375,
+            "60": 0.0520833333,
+            "75": 0.09375,
+            "90": 0.0520833333,
+            "105": 0.0104166667,
+            "120": 0.0520833333
+          },
+          "mean_duration_min": 38.125,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 53,
+          "support_agents": 35,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.4045454545,
+            "30": 0.2045454545,
+            "45": 0.1136363636,
+            "60": 0.0409090909,
+            "75": 0.0772727273,
+            "90": 0.0227272727,
+            "105": 0.0227272727,
+            "120": 0.1136363636
+          },
+          "mean_duration_min": 43.6364,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "disabled_no_vehicle_no_phone",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 37,
+          "support_agents": 35,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.7243589744,
+            "30": 0.0320512821,
+            "45": 0.0320512821,
+            "60": 0.0320512821,
+            "75": 0.108974359,
+            "90": 0.0064102564,
+            "105": 0.0320512821,
+            "120": 0.0320512821
+          },
+          "mean_duration_min": 31.1538,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 64,
+          "support_agents": 64,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.821969697,
+            "30": 0.0946969697,
+            "45": 0.0037878788,
+            "60": 0.0189393939,
+            "75": 0.0189393939,
+            "90": 0.0037878788,
+            "105": 0.0189393939,
+            "120": 0.0189393939
+          },
+          "mean_duration_min": 22.5,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "info",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 21,
+          "support_agents": 20,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.6630434783,
+            "30": 0.1413043478,
+            "45": 0.0108695652,
+            "60": 0.0543478261,
+            "75": 0.0108695652,
+            "90": 0.0108695652,
+            "105": 0.0108695652,
+            "120": 0.097826087
+          },
+          "mean_duration_min": 32.6087,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 110,
+          "support_agents": 106,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.5290178571,
+            "30": 0.2433035714,
+            "45": 0.1540178571,
+            "60": 0.046875,
+            "75": 0.0200892857,
+            "90": 0.0022321429,
+            "105": 0.0022321429,
+            "120": 0.0022321429
+          },
+          "mean_duration_min": 27.1875,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 29,
+          "support_agents": 28,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.8790322581,
+            "30": 0.0403225806,
+            "45": 0.0403225806,
+            "60": 0.0080645161,
+            "75": 0.0080645161,
+            "90": 0.0080645161,
+            "105": 0.0080645161,
+            "120": 0.0080645161
+          },
+          "mean_duration_min": 19.8387,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 26,
+          "support_agents": 22,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.3303571429,
+            "30": 0.1875,
+            "45": 0.0446428571,
+            "60": 0.0089285714,
+            "75": 0.0446428571,
+            "90": 0.1160714286,
+            "105": 0.0446428571,
+            "120": 0.2232142857
+          },
+          "mean_duration_min": 58.3929,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 98,
+          "support_agents": 98,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.4625,
+            "30": 0.2125,
+            "45": 0.1525,
+            "60": 0.0425,
+            "75": 0.0625,
+            "90": 0.0325,
+            "105": 0.0125,
+            "120": 0.0225
+          },
+          "mean_duration_min": 34.35,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "info",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 21,
+          "support_agents": 20,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.402173913,
+            "30": 0.2717391304,
+            "45": 0.097826087,
+            "60": 0.0543478261,
+            "75": 0.097826087,
+            "90": 0.0543478261,
+            "105": 0.0108695652,
+            "120": 0.0108695652
+          },
+          "mean_duration_min": 36.5217,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 166,
+          "support_agents": 163,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.5431547619,
+            "30": 0.1979166667,
+            "45": 0.1264880952,
+            "60": 0.0550595238,
+            "75": 0.037202381,
+            "90": 0.0193452381,
+            "105": 0.0014880952,
+            "120": 0.0193452381
+          },
+          "mean_duration_min": 30.0893,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 47,
+          "support_agents": 46,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.4744897959,
+            "30": 0.25,
+            "45": 0.1071428571,
+            "60": 0.0663265306,
+            "75": 0.0459183673,
+            "90": 0.0459183673,
+            "105": 0.0051020408,
+            "120": 0.0051020408
+          },
+          "mean_duration_min": 32.1429,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 36,
+          "support_agents": 29,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.4802631579,
+            "30": 0.2697368421,
+            "45": 0.1907894737,
+            "60": 0.0065789474,
+            "75": 0.0065789474,
+            "90": 0.0065789474,
+            "105": 0.0065789474,
+            "120": 0.0328947368
+          },
+          "mean_duration_min": 30.0,
+          "median_observed_duration_min": 22.5
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_no_phone_independent",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 20,
+          "support_agents": 19,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.5113636364,
+            "30": 0.2386363636,
+            "45": 0.1022727273,
+            "60": 0.0113636364,
+            "75": 0.0113636364,
+            "90": 0.0568181818,
+            "105": 0.0568181818,
+            "120": 0.0113636364
+          },
+          "mean_duration_min": 33.4091,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 65,
+          "support_agents": 65,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.6007462687,
+            "30": 0.2126865672,
+            "45": 0.0634328358,
+            "60": 0.0186567164,
+            "75": 0.0037313433,
+            "90": 0.0037313433,
+            "105": 0.0037313433,
+            "120": 0.0932835821
+          },
+          "mean_duration_min": 31.5672,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 113,
+          "support_agents": 109,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.497826087,
+            "30": 0.297826087,
+            "45": 0.1152173913,
+            "60": 0.0369565217,
+            "75": 0.0108695652,
+            "90": 0.0108695652,
+            "105": 0.0195652174,
+            "120": 0.0108695652
+          },
+          "mean_duration_min": 28.9565,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 25,
+          "support_agents": 23,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.5277777778,
+            "30": 0.2685185185,
+            "45": 0.1203703704,
+            "60": 0.0092592593,
+            "75": 0.0092592593,
+            "90": 0.0092592593,
+            "105": 0.0092592593,
+            "120": 0.0462962963
+          },
+          "mean_duration_min": 30.0,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 182,
+          "support_agents": 182,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.7133152174,
+            "30": 0.191576087,
+            "45": 0.0611413043,
+            "60": 0.0067934783,
+            "75": 0.0013586957,
+            "90": 0.0067934783,
+            "105": 0.0013586957,
+            "120": 0.0176630435
+          },
+          "mean_duration_min": 22.5815,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "info",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 45,
+          "support_agents": 45,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.6861702128,
+            "30": 0.1542553191,
+            "45": 0.0478723404,
+            "60": 0.0265957447,
+            "75": 0.0053191489,
+            "90": 0.0053191489,
+            "105": 0.0265957447,
+            "120": 0.0478723404
+          },
+          "mean_duration_min": 28.0851,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 381,
+          "support_agents": 378,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.6220626632,
+            "30": 0.2356396867,
+            "45": 0.0815926893,
+            "60": 0.0267624021,
+            "75": 0.02154047,
+            "90": 0.0084856397,
+            "105": 0.0032637076,
+            "120": 0.0006527415
+          },
+          "mean_duration_min": 24.4778,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 93,
+          "support_agents": 88,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.6763157895,
+            "30": 0.2342105263,
+            "45": 0.0657894737,
+            "60": 0.0131578947,
+            "75": 0.0026315789,
+            "90": 0.0026315789,
+            "105": 0.0026315789,
+            "120": 0.0026315789
+          },
+          "mean_duration_min": 21.9474,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 71,
+          "support_agents": 64,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.2773972603,
+            "30": 0.345890411,
+            "45": 0.1130136986,
+            "60": 0.0719178082,
+            "75": 0.0308219178,
+            "90": 0.0582191781,
+            "105": 0.0034246575,
+            "120": 0.0993150685
+          },
+          "mean_duration_min": 43.7671,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 58,
+          "support_agents": 58,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.8208333333,
+            "30": 0.1208333333,
+            "45": 0.0208333333,
+            "60": 0.0041666667,
+            "75": 0.0041666667,
+            "90": 0.0041666667,
+            "105": 0.0208333333,
+            "120": 0.0041666667
+          },
+          "mean_duration_min": 20.5,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 114,
+          "support_agents": 110,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.6228448276,
+            "30": 0.2435344828,
+            "45": 0.0193965517,
+            "60": 0.0452586207,
+            "75": 0.0280172414,
+            "90": 0.0107758621,
+            "105": 0.0193965517,
+            "120": 0.0107758621
+          },
+          "mean_duration_min": 26.6379,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 63,
+          "support_agents": 57,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.6961538462,
+            "30": 0.1576923077,
+            "45": 0.0653846154,
+            "60": 0.0346153846,
+            "75": 0.0038461538,
+            "90": 0.0192307692,
+            "105": 0.0038461538,
+            "120": 0.0192307692
+          },
+          "mean_duration_min": 24.9231,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 29,
+          "support_agents": 24,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.1693548387,
+            "30": 0.0725806452,
+            "45": 0.1048387097,
+            "60": 0.1693548387,
+            "75": 0.1048387097,
+            "90": 0.1370967742,
+            "105": 0.0080645161,
+            "120": 0.2338709677
+          },
+          "mean_duration_min": 68.7097,
+          "median_observed_duration_min": 60.0
+        }
+      ]
+    },
+    {
+      "level": "D1_ARCHETYPE_SIGNAL",
+      "fields": [
+        "selected_action",
+        "archetype_id",
+        "official_signal"
+      ],
+      "minimum_spells": 24,
+      "minimum_agents": 10,
+      "minimum_source_runs": 2,
+      "cells": [
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "disabled_no_vehicle_no_phone",
+            "official_signal": "none"
+          },
+          "support_spells": 178,
+          "support_agents": 165,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.3458333333,
+            "30": 0.1791666667,
+            "45": 0.0625,
+            "60": 0.0513888889,
+            "75": 0.0569444444,
+            "90": 0.0847222222,
+            "105": 0.0569444444,
+            "120": 0.1625
+          },
+          "mean_duration_min": 53.8333,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "none"
+          },
+          "support_spells": 647,
+          "support_agents": 599,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4441448382,
+            "30": 0.2130200308,
+            "45": 0.1421417565,
+            "60": 0.1483050847,
+            "75": 0.0219568567,
+            "90": 0.0265793529,
+            "105": 0.0019260401,
+            "120": 0.0019260401
+          },
+          "mean_duration_min": 32.8197,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "none"
+          },
+          "support_spells": 502,
+          "support_agents": 447,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4806547619,
+            "30": 0.2366071429,
+            "45": 0.1433531746,
+            "60": 0.099702381,
+            "75": 0.0163690476,
+            "90": 0.0143849206,
+            "105": 0.0044642857,
+            "120": 0.0044642857
+          },
+          "mean_duration_min": 30.2679,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vehicle_no_phone_independent",
+            "official_signal": "none"
+          },
+          "support_spells": 112,
+          "support_agents": 92,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.3618421053,
+            "30": 0.1776315789,
+            "45": 0.0811403509,
+            "60": 0.0548245614,
+            "75": 0.0811403509,
+            "90": 0.0899122807,
+            "105": 0.0372807018,
+            "120": 0.1162280702
+          },
+          "mean_duration_min": 49.7368,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "none"
+          },
+          "support_spells": 488,
+          "support_agents": 448,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.5290816327,
+            "30": 0.2045918367,
+            "45": 0.1494897959,
+            "60": 0.0637755102,
+            "75": 0.018877551,
+            "90": 0.025,
+            "105": 0.0066326531,
+            "120": 0.0025510204
+          },
+          "mean_duration_min": 29.2959,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "none"
+          },
+          "support_spells": 1716,
+          "support_agents": 1554,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.506548312,
+            "30": 0.2085273574,
+            "45": 0.1410069849,
+            "60": 0.0798894063,
+            "75": 0.0222642608,
+            "90": 0.0344877765,
+            "105": 0.0059662398,
+            "120": 0.0013096624
+          },
+          "mean_duration_min": 30.5501,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "none"
+          },
+          "support_spells": 654,
+          "support_agents": 543,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4195884146,
+            "30": 0.1863567073,
+            "45": 0.0887957317,
+            "60": 0.0445884146,
+            "75": 0.0613567073,
+            "90": 0.0750762195,
+            "105": 0.0400152439,
+            "120": 0.084222561
+          },
+          "mean_duration_min": 44.2226,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "info"
+          },
+          "support_spells": 149,
+          "support_agents": 143,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.2466887417,
+            "30": 0.392384106,
+            "45": 0.1539735099,
+            "60": 0.1142384106,
+            "75": 0.0678807947,
+            "90": 0.0082781457,
+            "105": 0.0082781457,
+            "120": 0.0082781457
+          },
+          "mean_duration_min": 36.9536,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "none"
+          },
+          "support_spells": 96,
+          "support_agents": 90,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.3392857143,
+            "30": 0.2882653061,
+            "45": 0.1760204082,
+            "60": 0.0943877551,
+            "75": 0.0433673469,
+            "90": 0.0331632653,
+            "105": 0.012755102,
+            "120": 0.012755102
+          },
+          "mean_duration_min": 36.4286,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "order"
+          },
+          "support_spells": 29,
+          "support_agents": 29,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.6209677419,
+            "30": 0.1693548387,
+            "45": 0.0403225806,
+            "60": 0.0403225806,
+            "75": 0.0080645161,
+            "90": 0.0403225806,
+            "105": 0.0080645161,
+            "120": 0.0725806452
+          },
+          "mean_duration_min": 32.4194,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "warning"
+          },
+          "support_spells": 91,
+          "support_agents": 90,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.7768817204,
+            "30": 0.1532258065,
+            "45": 0.0349462366,
+            "60": 0.0134408602,
+            "75": 0.0134408602,
+            "90": 0.002688172,
+            "105": 0.002688172,
+            "120": 0.002688172
+          },
+          "mean_duration_min": 20.4839,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "info"
+          },
+          "support_spells": 45,
+          "support_agents": 44,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.3457446809,
+            "30": 0.2819148936,
+            "45": 0.1329787234,
+            "60": 0.0691489362,
+            "75": 0.0478723404,
+            "90": 0.0691489362,
+            "105": 0.0265957447,
+            "120": 0.0265957447
+          },
+          "mean_duration_min": 39.5745,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "none"
+          },
+          "support_spells": 49,
+          "support_agents": 48,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.3578431373,
+            "30": 0.2598039216,
+            "45": 0.2009803922,
+            "60": 0.1225490196,
+            "75": 0.0049019608,
+            "90": 0.0245098039,
+            "105": 0.0245098039,
+            "120": 0.0049019608
+          },
+          "mean_duration_min": 35.2941,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "order"
+          },
+          "support_spells": 62,
+          "support_agents": 58,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.28515625,
+            "30": 0.26953125,
+            "45": 0.17578125,
+            "60": 0.12890625,
+            "75": 0.05078125,
+            "90": 0.00390625,
+            "105": 0.01953125,
+            "120": 0.06640625
+          },
+          "mean_duration_min": 42.1875,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "warning"
+          },
+          "support_spells": 75,
+          "support_agents": 75,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.4707792208,
+            "30": 0.211038961,
+            "45": 0.1201298701,
+            "60": 0.0292207792,
+            "75": 0.0811688312,
+            "90": 0.0551948052,
+            "105": 0.0032467532,
+            "120": 0.0292207792
+          },
+          "mean_duration_min": 35.4545,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_no_phone_independent",
+            "official_signal": "info"
+          },
+          "support_spells": 26,
+          "support_agents": 26,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.1517857143,
+            "30": 0.5446428571,
+            "45": 0.1517857143,
+            "60": 0.0446428571,
+            "75": 0.0803571429,
+            "90": 0.0089285714,
+            "105": 0.0089285714,
+            "120": 0.0089285714
+          },
+          "mean_duration_min": 36.9643,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "info"
+          },
+          "support_spells": 98,
+          "support_agents": 96,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.2725,
+            "30": 0.3625,
+            "45": 0.1625,
+            "60": 0.0925,
+            "75": 0.0825,
+            "90": 0.0225,
+            "105": 0.0025,
+            "120": 0.0025
+          },
+          "mean_duration_min": 36.6,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "none"
+          },
+          "support_spells": 66,
+          "support_agents": 64,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.3125,
+            "30": 0.2830882353,
+            "45": 0.2095588235,
+            "60": 0.1507352941,
+            "75": 0.0183823529,
+            "90": 0.0183823529,
+            "105": 0.0036764706,
+            "120": 0.0036764706
+          },
+          "mean_duration_min": 35.5147,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "order"
+          },
+          "support_spells": 35,
+          "support_agents": 32,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.3040540541,
+            "30": 0.3851351351,
+            "45": 0.1418918919,
+            "60": 0.0337837838,
+            "75": 0.0608108108,
+            "90": 0.0608108108,
+            "105": 0.0067567568,
+            "120": 0.0067567568
+          },
+          "mean_duration_min": 36.0811,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "warning"
+          },
+          "support_spells": 55,
+          "support_agents": 55,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.5657894737,
+            "30": 0.1973684211,
+            "45": 0.0570175439,
+            "60": 0.0921052632,
+            "75": 0.0219298246,
+            "90": 0.0219298246,
+            "105": 0.0394736842,
+            "120": 0.0043859649
+          },
+          "mean_duration_min": 30.7895,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "info"
+          },
+          "support_spells": 436,
+          "support_agents": 416,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.2950913242,
+            "30": 0.3247716895,
+            "45": 0.2060502283,
+            "60": 0.0964611872,
+            "75": 0.0553652968,
+            "90": 0.0097031963,
+            "105": 0.0074200913,
+            "120": 0.0051369863
+          },
+          "mean_duration_min": 35.6507,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "none"
+          },
+          "support_spells": 248,
+          "support_agents": 243,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.277,
+            "30": 0.325,
+            "45": 0.225,
+            "60": 0.117,
+            "75": 0.025,
+            "90": 0.021,
+            "105": 0.009,
+            "120": 0.001
+          },
+          "mean_duration_min": 35.88,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "order"
+          },
+          "support_spells": 71,
+          "support_agents": 70,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.4965753425,
+            "30": 0.3869863014,
+            "45": 0.0856164384,
+            "60": 0.0034246575,
+            "75": 0.0034246575,
+            "90": 0.0034246575,
+            "105": 0.0034246575,
+            "120": 0.0171232877
+          },
+          "mean_duration_min": 26.0959,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "warning"
+          },
+          "support_spells": 236,
+          "support_agents": 234,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.7363445378,
+            "30": 0.1985294118,
+            "45": 0.0472689076,
+            "60": 0.0136554622,
+            "75": 0.0010504202,
+            "90": 0.0010504202,
+            "105": 0.0010504202,
+            "120": 0.0010504202
+          },
+          "mean_duration_min": 20.3571,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "info"
+          },
+          "support_spells": 164,
+          "support_agents": 156,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.3027108434,
+            "30": 0.3388554217,
+            "45": 0.2003012048,
+            "60": 0.1039156627,
+            "75": 0.0436746988,
+            "90": 0.0075301205,
+            "105": 0.0015060241,
+            "120": 0.0015060241
+          },
+          "mean_duration_min": 34.247,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "none"
+          },
+          "support_spells": 78,
+          "support_agents": 74,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.415625,
+            "30": 0.190625,
+            "45": 0.178125,
+            "60": 0.078125,
+            "75": 0.040625,
+            "90": 0.053125,
+            "105": 0.028125,
+            "120": 0.015625
+          },
+          "mean_duration_min": 37.3125,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "warning"
+          },
+          "support_spells": 64,
+          "support_agents": 63,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.6401515152,
+            "30": 0.1553030303,
+            "45": 0.125,
+            "60": 0.0643939394,
+            "75": 0.0037878788,
+            "90": 0.0037878788,
+            "105": 0.0037878788,
+            "120": 0.0037878788
+          },
+          "mean_duration_min": 25.2273,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "archetype_id": "disabled_no_vehicle_no_phone",
+            "official_signal": "info"
+          },
+          "support_spells": 26,
+          "support_agents": 26,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.0803571429,
+            "30": 0.1517857143,
+            "45": 0.0446428571,
+            "60": 0.0803571429,
+            "75": 0.0803571429,
+            "90": 0.0446428571,
+            "105": 0.1160714286,
+            "120": 0.4017857143
+          },
+          "mean_duration_min": 83.0357,
+          "median_observed_duration_min": 105.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "archetype_id": "disabled_no_vehicle_no_phone",
+            "official_signal": "order"
+          },
+          "support_spells": 74,
+          "support_agents": 55,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.3453947368,
+            "30": 0.1217105263,
+            "45": 0.1348684211,
+            "60": 0.1085526316,
+            "75": 0.0822368421,
+            "90": 0.0690789474,
+            "105": 0.0296052632,
+            "120": 0.1085526316
+          },
+          "mean_duration_min": 49.9342,
+          "median_observed_duration_min": 45.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "archetype_id": "disabled_no_vehicle_no_phone",
+            "official_signal": "warning"
+          },
+          "support_spells": 27,
+          "support_agents": 24,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.2844827586,
+            "30": 0.0775862069,
+            "45": 0.1120689655,
+            "60": 0.1465517241,
+            "75": 0.1120689655,
+            "90": 0.0431034483,
+            "105": 0.0086206897,
+            "120": 0.2155172414
+          },
+          "mean_duration_min": 59.4828,
+          "median_observed_duration_min": 60.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "order"
+          },
+          "support_spells": 94,
+          "support_agents": 54,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.4192708333,
+            "30": 0.1484375,
+            "45": 0.0963541667,
+            "60": 0.0755208333,
+            "75": 0.0651041667,
+            "90": 0.0234375,
+            "105": 0.0130208333,
+            "120": 0.1588541667
+          },
+          "mean_duration_min": 47.0313,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "disabled_no_vehicle_no_phone",
+            "official_signal": "none"
+          },
+          "support_spells": 49,
+          "support_agents": 43,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.6519607843,
+            "30": 0.1029411765,
+            "45": 0.0245098039,
+            "60": 0.0637254902,
+            "75": 0.0833333333,
+            "90": 0.0049019608,
+            "105": 0.0245098039,
+            "120": 0.0441176471
+          },
+          "mean_duration_min": 32.3529,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "info"
+          },
+          "support_spells": 86,
+          "support_agents": 84,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.7869318182,
+            "30": 0.1051136364,
+            "45": 0.0028409091,
+            "60": 0.0255681818,
+            "75": 0.0142045455,
+            "90": 0.0028409091,
+            "105": 0.0142045455,
+            "120": 0.0482954545
+          },
+          "mean_duration_min": 25.2273,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "none"
+          },
+          "support_spells": 139,
+          "support_agents": 128,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.6117021277,
+            "30": 0.2003546099,
+            "45": 0.1294326241,
+            "60": 0.0372340426,
+            "75": 0.0159574468,
+            "90": 0.0017730496,
+            "105": 0.0017730496,
+            "120": 0.0017730496
+          },
+          "mean_duration_min": 25.0,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "elderly_vehicle_phone",
+            "official_signal": "order"
+          },
+          "support_spells": 37,
+          "support_agents": 25,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.3397435897,
+            "30": 0.1602564103,
+            "45": 0.0576923077,
+            "60": 0.0320512821,
+            "75": 0.108974359,
+            "90": 0.0833333333,
+            "105": 0.0320512821,
+            "120": 0.1858974359
+          },
+          "mean_duration_min": 55.7692,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "info"
+          },
+          "support_spells": 121,
+          "support_agents": 114,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.4573170732,
+            "30": 0.2296747967,
+            "45": 0.1402439024,
+            "60": 0.0426829268,
+            "75": 0.0670731707,
+            "90": 0.0345528455,
+            "105": 0.0101626016,
+            "120": 0.0182926829
+          },
+          "mean_duration_min": 34.0244,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "none"
+          },
+          "support_spells": 227,
+          "support_agents": 203,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.5163755459,
+            "30": 0.21069869,
+            "45": 0.1364628821,
+            "60": 0.057860262,
+            "75": 0.0403930131,
+            "90": 0.0229257642,
+            "105": 0.0010917031,
+            "120": 0.0141921397
+          },
+          "mean_duration_min": 30.5895,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "no_vehicle_phone_needs_pickup",
+            "official_signal": "order"
+          },
+          "support_spells": 53,
+          "support_agents": 40,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.4954545455,
+            "30": 0.2409090909,
+            "45": 0.1681818182,
+            "60": 0.0409090909,
+            "75": 0.0045454545,
+            "90": 0.0227272727,
+            "105": 0.0045454545,
+            "120": 0.0227272727
+          },
+          "mean_duration_min": 30.2727,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_no_phone_independent",
+            "official_signal": "none"
+          },
+          "support_spells": 35,
+          "support_agents": 26,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.6013513514,
+            "30": 0.1959459459,
+            "45": 0.0878378378,
+            "60": 0.0337837838,
+            "75": 0.0067567568,
+            "90": 0.0337837838,
+            "105": 0.0337837838,
+            "120": 0.0067567568
+          },
+          "mean_duration_min": 28.7838,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "info"
+          },
+          "support_spells": 79,
+          "support_agents": 76,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.6327160494,
+            "30": 0.200617284,
+            "45": 0.0524691358,
+            "60": 0.0277777778,
+            "75": 0.0030864198,
+            "90": 0.0030864198,
+            "105": 0.0030864198,
+            "120": 0.0771604938
+          },
+          "mean_duration_min": 29.6296,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "none"
+          },
+          "support_spells": 148,
+          "support_agents": 130,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.5016666667,
+            "30": 0.295,
+            "45": 0.115,
+            "60": 0.0416666667,
+            "75": 0.0083333333,
+            "90": 0.0083333333,
+            "105": 0.015,
+            "120": 0.015
+          },
+          "mean_duration_min": 28.8,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_family_with_children",
+            "official_signal": "order"
+          },
+          "support_spells": 29,
+          "support_agents": 20,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.2016129032,
+            "30": 0.1693548387,
+            "45": 0.2338709677,
+            "60": 0.1048387097,
+            "75": 0.0403225806,
+            "90": 0.0403225806,
+            "105": 0.0080645161,
+            "120": 0.2016129032
+          },
+          "mean_duration_min": 56.6129,
+          "median_observed_duration_min": 45.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "info"
+          },
+          "support_spells": 227,
+          "support_agents": 219,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.7128820961,
+            "30": 0.1844978166,
+            "45": 0.057860262,
+            "60": 0.0098253275,
+            "75": 0.0010917031,
+            "90": 0.0054585153,
+            "105": 0.0054585153,
+            "120": 0.0229257642
+          },
+          "mean_duration_min": 23.3188,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "none"
+          },
+          "support_spells": 482,
+          "support_agents": 443,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.638946281,
+            "30": 0.2339876033,
+            "45": 0.0769628099,
+            "60": 0.0232438017,
+            "75": 0.0170454545,
+            "90": 0.006714876,
+            "105": 0.0025826446,
+            "120": 0.0005165289
+          },
+          "mean_duration_min": 23.6777,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "order"
+          },
+          "support_spells": 108,
+          "support_agents": 82,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.2931818182,
+            "30": 0.2840909091,
+            "45": 0.1295454545,
+            "60": 0.0568181818,
+            "75": 0.0386363636,
+            "90": 0.075,
+            "105": 0.0113636364,
+            "120": 0.1113636364
+          },
+          "mean_duration_min": 46.3636,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_independent",
+            "official_signal": "warning"
+          },
+          "support_spells": 26,
+          "support_agents": 26,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.6160714286,
+            "30": 0.2232142857,
+            "45": 0.0089285714,
+            "60": 0.0089285714,
+            "75": 0.0446428571,
+            "90": 0.0446428571,
+            "105": 0.0446428571,
+            "120": 0.0089285714
+          },
+          "mean_duration_min": 30.0,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "info"
+          },
+          "support_spells": 74,
+          "support_agents": 72,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.8059210526,
+            "30": 0.1217105263,
+            "45": 0.0164473684,
+            "60": 0.0032894737,
+            "75": 0.0164473684,
+            "90": 0.0032894737,
+            "105": 0.0164473684,
+            "120": 0.0164473684
+          },
+          "mean_duration_min": 21.9079,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "none"
+          },
+          "support_spells": 192,
+          "support_agents": 144,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.6353092784,
+            "30": 0.2229381443,
+            "45": 0.0425257732,
+            "60": 0.0476804124,
+            "75": 0.0167525773,
+            "90": 0.0115979381,
+            "105": 0.0115979381,
+            "120": 0.0115979381
+          },
+          "mean_duration_min": 25.9021,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vulnerable_vehicle_no_phone",
+            "official_signal": "order"
+          },
+          "support_spells": 48,
+          "support_agents": 37,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.245,
+            "30": 0.105,
+            "45": 0.065,
+            "60": 0.125,
+            "75": 0.065,
+            "90": 0.105,
+            "105": 0.065,
+            "120": 0.225
+          },
+          "mean_duration_min": 65.4,
+          "median_observed_duration_min": 60.0
+        }
+      ]
+    },
+    {
+      "level": "D2_SIGNAL_STATE",
+      "fields": [
+        "selected_action",
+        "official_signal",
+        "psych_state_before"
+      ],
+      "minimum_spells": 30,
+      "minimum_agents": 12,
+      "minimum_source_runs": 2,
+      "cells": [
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 4048,
+          "support_agents": 3845,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4652469136,
+            "30": 0.2047530864,
+            "45": 0.1321604938,
+            "60": 0.0869753086,
+            "75": 0.0306790123,
+            "90": 0.0415432099,
+            "105": 0.0136419753,
+            "120": 0.025
+          },
+          "mean_duration_min": 34.7593,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 219,
+          "support_agents": 209,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.5938914027,
+            "30": 0.25,
+            "45": 0.0961538462,
+            "60": 0.0237556561,
+            "75": 0.0147058824,
+            "90": 0.0056561086,
+            "105": 0.0056561086,
+            "120": 0.0101809955
+          },
+          "mean_duration_min": 25.5882,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 448,
+          "support_agents": 448,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.2427777778,
+            "30": 0.2561111111,
+            "45": 0.2783333333,
+            "60": 0.0961111111,
+            "75": 0.0983333333,
+            "90": 0.0183333333,
+            "105": 0.005,
+            "120": 0.005
+          },
+          "mean_duration_min": 39.7667,
+          "median_observed_duration_min": 37.5
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "official_signal": "info",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 481,
+          "support_agents": 468,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.3338509317,
+            "30": 0.4311594203,
+            "45": 0.1019668737,
+            "60": 0.0936853002,
+            "75": 0.0191511387,
+            "90": 0.0087991718,
+            "105": 0.0067287785,
+            "120": 0.0046583851
+          },
+          "mean_duration_min": 31.646,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 221,
+          "support_agents": 219,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.3015695067,
+            "30": 0.2029147982,
+            "45": 0.2343049327,
+            "60": 0.1670403587,
+            "75": 0.0414798206,
+            "90": 0.0369955157,
+            "105": 0.0100896861,
+            "120": 0.0056053812
+          },
+          "mean_duration_min": 39.3498,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 320,
+          "support_agents": 309,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.3486024845,
+            "30": 0.3361801242,
+            "45": 0.1933229814,
+            "60": 0.0690993789,
+            "75": 0.0163043478,
+            "90": 0.0194099379,
+            "105": 0.0131987578,
+            "120": 0.0038819876
+          },
+          "mean_duration_min": 32.9814,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "official_signal": "order",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 33,
+          "support_agents": 33,
+          "support_source_runs": 4,
+          "duration_min_probabilities": {
+            "15": 0.3214285714,
+            "30": 0.2642857143,
+            "45": 0.2357142857,
+            "60": 0.0642857143,
+            "75": 0.0642857143,
+            "90": 0.0357142857,
+            "105": 0.0071428571,
+            "120": 0.0071428571
+          },
+          "mean_duration_min": 36.8571,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 187,
+          "support_agents": 177,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.4669312169,
+            "30": 0.3399470899,
+            "45": 0.0912698413,
+            "60": 0.0330687831,
+            "75": 0.0119047619,
+            "90": 0.0119047619,
+            "105": 0.0066137566,
+            "120": 0.0383597884
+          },
+          "mean_duration_min": 30.5556,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "official_signal": "warning",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 161,
+          "support_agents": 161,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.6579754601,
+            "30": 0.2469325153,
+            "45": 0.0628834356,
+            "60": 0.0260736196,
+            "75": 0.0015337423,
+            "90": 0.0015337423,
+            "105": 0.0015337423,
+            "120": 0.0015337423
+          },
+          "mean_duration_min": 22.2699,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "official_signal": "warning",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 324,
+          "support_agents": 323,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.7062883436,
+            "30": 0.148006135,
+            "45": 0.0682515337,
+            "60": 0.0283742331,
+            "75": 0.0253067485,
+            "90": 0.0161042945,
+            "105": 0.0038343558,
+            "120": 0.0038343558
+          },
+          "mean_duration_min": 24.0184,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "official_signal": "warning",
+            "psych_state_before": "confused"
+          },
+          "support_spells": 41,
+          "support_agents": 41,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.5406976744,
+            "30": 0.2848837209,
+            "45": 0.0523255814,
+            "60": 0.0290697674,
+            "75": 0.0290697674,
+            "90": 0.0058139535,
+            "105": 0.0290697674,
+            "120": 0.0290697674
+          },
+          "mean_duration_min": 30.0,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "official_signal": "order",
+            "psych_state_before": "confused"
+          },
+          "support_spells": 32,
+          "support_agents": 26,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.4485294118,
+            "30": 0.1544117647,
+            "45": 0.125,
+            "60": 0.0661764706,
+            "75": 0.0661764706,
+            "90": 0.0661764706,
+            "105": 0.0073529412,
+            "120": 0.0661764706
+          },
+          "mean_duration_min": 40.5882,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 99,
+          "support_agents": 71,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.4282178218,
+            "30": 0.1608910891,
+            "45": 0.1113861386,
+            "60": 0.0618811881,
+            "75": 0.0816831683,
+            "90": 0.0420792079,
+            "105": 0.0222772277,
+            "120": 0.0915841584
+          },
+          "mean_duration_min": 43.2178,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "official_signal": "info",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 484,
+          "support_agents": 484,
+          "support_source_runs": 6,
+          "duration_min_probabilities": {
+            "15": 0.6877572016,
+            "30": 0.1733539095,
+            "45": 0.0643004115,
+            "60": 0.0149176955,
+            "75": 0.0149176955,
+            "90": 0.0108024691,
+            "105": 0.008744856,
+            "120": 0.0252057613
+          },
+          "mean_duration_min": 25.3395,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "official_signal": "info",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 126,
+          "support_agents": 123,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.673828125,
+            "30": 0.181640625,
+            "45": 0.033203125,
+            "60": 0.033203125,
+            "75": 0.025390625,
+            "90": 0.009765625,
+            "105": 0.009765625,
+            "120": 0.033203125
+          },
+          "mean_duration_min": 26.8359,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "official_signal": "none",
+            "psych_state_before": "calm"
+          },
+          "support_spells": 941,
+          "support_agents": 920,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.5898727466,
+            "30": 0.2314422057,
+            "45": 0.09252386,
+            "60": 0.0363202545,
+            "75": 0.0257158006,
+            "90": 0.0098091198,
+            "105": 0.0076882291,
+            "120": 0.0066277837
+          },
+          "mean_duration_min": 26.5483,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "official_signal": "none",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 278,
+          "support_agents": 262,
+          "support_source_runs": 3,
+          "duration_min_probabilities": {
+            "15": 0.6616071429,
+            "30": 0.2008928571,
+            "45": 0.0723214286,
+            "60": 0.0330357143,
+            "75": 0.0080357143,
+            "90": 0.0116071429,
+            "105": 0.0008928571,
+            "120": 0.0116071429
+          },
+          "mean_duration_min": 24.3214,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "official_signal": "none",
+            "psych_state_before": "confused"
+          },
+          "support_spells": 51,
+          "support_agents": 49,
+          "support_source_runs": 2,
+          "duration_min_probabilities": {
+            "15": 0.4575471698,
+            "30": 0.25,
+            "45": 0.1556603774,
+            "60": 0.0990566038,
+            "75": 0.0235849057,
+            "90": 0.0047169811,
+            "105": 0.0047169811,
+            "120": 0.0047169811
+          },
+          "mean_duration_min": 30.566,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "official_signal": "order",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 44,
+          "support_agents": 44,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.2663043478,
+            "30": 0.1358695652,
+            "45": 0.1358695652,
+            "60": 0.0923913043,
+            "75": 0.0706521739,
+            "90": 0.0923913043,
+            "105": 0.0489130435,
+            "120": 0.1576086957
+          },
+          "mean_duration_min": 57.3913,
+          "median_observed_duration_min": 45.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "official_signal": "order",
+            "psych_state_before": "confused"
+          },
+          "support_spells": 49,
+          "support_agents": 42,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.4558823529,
+            "30": 0.2009803922,
+            "45": 0.1029411765,
+            "60": 0.0637254902,
+            "75": 0.0441176471,
+            "90": 0.0637254902,
+            "105": 0.0049019608,
+            "120": 0.0637254902
+          },
+          "mean_duration_min": 38.5294,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "official_signal": "order",
+            "psych_state_before": "distressed"
+          },
+          "support_spells": 188,
+          "support_agents": 163,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.3171052632,
+            "30": 0.2434210526,
+            "45": 0.1381578947,
+            "60": 0.0644736842,
+            "75": 0.0381578947,
+            "90": 0.0592105263,
+            "105": 0.0065789474,
+            "120": 0.1328947368
+          },
+          "mean_duration_min": 46.9737,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "official_signal": "warning",
+            "psych_state_before": "concerned"
+          },
+          "support_spells": 69,
+          "support_agents": 68,
+          "support_source_runs": 7,
+          "duration_min_probabilities": {
+            "15": 0.5950704225,
+            "30": 0.1725352113,
+            "45": 0.0176056338,
+            "60": 0.0598591549,
+            "75": 0.0457746479,
+            "90": 0.0176056338,
+            "105": 0.0176056338,
+            "120": 0.073943662
+          },
+          "mean_duration_min": 34.2254,
+          "median_observed_duration_min": 15.0
+        }
+      ]
+    },
+    {
+      "level": "D3_ARCHETYPE",
+      "fields": [
+        "selected_action",
+        "archetype_id"
+      ],
+      "minimum_spells": 40,
+      "minimum_agents": 16,
+      "minimum_source_runs": 2,
+      "cells": [
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "disabled_no_vehicle_no_phone"
+          },
+          "support_spells": 181,
+          "support_agents": 166,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.3510928962,
+            "30": 0.1816939891,
+            "45": 0.0614754098,
+            "60": 0.0505464481,
+            "75": 0.056010929,
+            "90": 0.0833333333,
+            "105": 0.056010929,
+            "120": 0.1598360656
+          },
+          "mean_duration_min": 53.2787,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "elderly_vehicle_phone"
+          },
+          "support_spells": 651,
+          "support_agents": 599,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4460183767,
+            "30": 0.2117151608,
+            "45": 0.1412710567,
+            "60": 0.1473966309,
+            "75": 0.0218223583,
+            "90": 0.0264165391,
+            "105": 0.0034456355,
+            "120": 0.001914242
+          },
+          "mean_duration_min": 32.8484,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "no_vehicle_phone_needs_pickup"
+          },
+          "support_spells": 521,
+          "support_agents": 450,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4842256214,
+            "30": 0.2356596558,
+            "45": 0.1419694073,
+            "60": 0.0999043977,
+            "75": 0.0157743786,
+            "90": 0.0138623327,
+            "105": 0.0043021033,
+            "120": 0.0043021033
+          },
+          "mean_duration_min": 30.1147,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vehicle_no_phone_independent"
+          },
+          "support_spells": 112,
+          "support_agents": 92,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.3618421053,
+            "30": 0.1776315789,
+            "45": 0.0811403509,
+            "60": 0.0548245614,
+            "75": 0.0811403509,
+            "90": 0.0899122807,
+            "105": 0.0372807018,
+            "120": 0.1162280702
+          },
+          "mean_duration_min": 49.7368,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vehicle_phone_family_with_children"
+          },
+          "support_spells": 497,
+          "support_agents": 450,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.5335671343,
+            "30": 0.2029058116,
+            "45": 0.1487975952,
+            "60": 0.0626252505,
+            "75": 0.0185370741,
+            "90": 0.0245490982,
+            "105": 0.0065130261,
+            "120": 0.00250501
+          },
+          "mean_duration_min": 29.1283,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vehicle_phone_independent"
+          },
+          "support_spells": 1732,
+          "support_agents": 1556,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.5105247982,
+            "30": 0.2071799308,
+            "45": 0.1397058824,
+            "60": 0.0791522491,
+            "75": 0.0220588235,
+            "90": 0.0341695502,
+            "105": 0.005911188,
+            "120": 0.0012975779
+          },
+          "mean_duration_min": 30.4152,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "MONITOR",
+            "archetype_id": "vulnerable_vehicle_no_phone"
+          },
+          "support_spells": 656,
+          "support_agents": 543,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4198328267,
+            "30": 0.1873100304,
+            "45": 0.0885258359,
+            "60": 0.0444528875,
+            "75": 0.0611702128,
+            "90": 0.0748480243,
+            "105": 0.039893617,
+            "120": 0.0839665653
+          },
+          "mean_duration_min": 44.1565,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "disabled_no_vehicle_no_phone"
+          },
+          "support_spells": 50,
+          "support_agents": 39,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.6394230769,
+            "30": 0.1971153846,
+            "45": 0.1009615385,
+            "60": 0.0048076923,
+            "75": 0.0240384615,
+            "90": 0.0240384615,
+            "105": 0.0048076923,
+            "120": 0.0048076923
+          },
+          "mean_duration_min": 25.3846,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "elderly_vehicle_phone"
+          },
+          "support_spells": 365,
+          "support_agents": 329,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.439373297,
+            "30": 0.2895095368,
+            "45": 0.1205722071,
+            "60": 0.0769754768,
+            "75": 0.0415531335,
+            "90": 0.0143051771,
+            "105": 0.0061307902,
+            "120": 0.0115803815
+          },
+          "mean_duration_min": 31.7575,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "no_vehicle_phone_needs_pickup"
+          },
+          "support_spells": 231,
+          "support_agents": 198,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.3787553648,
+            "30": 0.2542918455,
+            "45": 0.1555793991,
+            "60": 0.0826180258,
+            "75": 0.0482832618,
+            "90": 0.0354077253,
+            "105": 0.0139484979,
+            "120": 0.0311158798
+          },
+          "mean_duration_min": 37.2747,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_no_phone_independent"
+          },
+          "support_spells": 46,
+          "support_agents": 44,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.3385416667,
+            "30": 0.4010416667,
+            "45": 0.171875,
+            "60": 0.0260416667,
+            "75": 0.046875,
+            "90": 0.0052083333,
+            "105": 0.0052083333,
+            "120": 0.0052083333
+          },
+          "mean_duration_min": 31.5625,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_family_with_children"
+          },
+          "support_spells": 254,
+          "support_agents": 235,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.3564453125,
+            "30": 0.3134765625,
+            "45": 0.1494140625,
+            "60": 0.0986328125,
+            "75": 0.0478515625,
+            "90": 0.0244140625,
+            "105": 0.0087890625,
+            "120": 0.0009765625
+          },
+          "mean_duration_min": 34.2188,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vehicle_phone_independent"
+          },
+          "support_spells": 991,
+          "support_agents": 909,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4121349446,
+            "30": 0.3003524673,
+            "45": 0.1644008056,
+            "60": 0.0747734139,
+            "75": 0.0304632427,
+            "90": 0.0093152064,
+            "105": 0.0052870091,
+            "120": 0.0032729104
+          },
+          "mean_duration_min": 31.148,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE",
+            "archetype_id": "vulnerable_vehicle_no_phone"
+          },
+          "support_spells": 323,
+          "support_agents": 295,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.41,
+            "30": 0.2746153846,
+            "45": 0.1730769231,
+            "60": 0.0838461538,
+            "75": 0.0315384615,
+            "90": 0.0161538462,
+            "105": 0.0069230769,
+            "120": 0.0038461538
+          },
+          "mean_duration_min": 32.2154,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "archetype_id": "disabled_no_vehicle_no_phone"
+          },
+          "support_spells": 144,
+          "support_agents": 93,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.2893835616,
+            "30": 0.1523972603,
+            "45": 0.1181506849,
+            "60": 0.0976027397,
+            "75": 0.0770547945,
+            "90": 0.0496575342,
+            "105": 0.0359589041,
+            "120": 0.1797945205
+          },
+          "mean_duration_min": 55.6849,
+          "median_observed_duration_min": 45.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP",
+            "archetype_id": "no_vehicle_phone_needs_pickup"
+          },
+          "support_spells": 133,
+          "support_agents": 82,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.4018518519,
+            "30": 0.15,
+            "45": 0.0907407407,
+            "60": 0.0685185185,
+            "75": 0.0537037037,
+            "90": 0.0388888889,
+            "105": 0.0240740741,
+            "120": 0.1722222222
+          },
+          "mean_duration_min": 49.4444,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "disabled_no_vehicle_no_phone"
+          },
+          "support_spells": 82,
+          "support_agents": 70,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.681547619,
+            "30": 0.1339285714,
+            "45": 0.0148809524,
+            "60": 0.0505952381,
+            "75": 0.0505952381,
+            "90": 0.0148809524,
+            "105": 0.0267857143,
+            "120": 0.0267857143
+          },
+          "mean_duration_min": 29.1071,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "elderly_vehicle_phone"
+          },
+          "support_spells": 276,
+          "support_agents": 237,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.6411870504,
+            "30": 0.1627697842,
+            "45": 0.0728417266,
+            "60": 0.0332733813,
+            "75": 0.0260791367,
+            "90": 0.0116906475,
+            "105": 0.0080935252,
+            "120": 0.0440647482
+          },
+          "mean_duration_min": 28.9209,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "no_vehicle_phone_needs_pickup"
+          },
+          "support_spells": 421,
+          "support_agents": 335,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4970449173,
+            "30": 0.2157210402,
+            "45": 0.1424349882,
+            "60": 0.054964539,
+            "75": 0.043144208,
+            "90": 0.0265957447,
+            "105": 0.0029550827,
+            "120": 0.0171394799
+          },
+          "mean_duration_min": 31.6312,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_no_phone_independent"
+          },
+          "support_spells": 51,
+          "support_agents": 39,
+          "support_source_runs": 5,
+          "duration_min_probabilities": {
+            "15": 0.6273584906,
+            "30": 0.1933962264,
+            "45": 0.0990566038,
+            "60": 0.0235849057,
+            "75": 0.0047169811,
+            "90": 0.0235849057,
+            "105": 0.0235849057,
+            "120": 0.0047169811
+          },
+          "mean_duration_min": 26.6038,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_family_with_children"
+          },
+          "support_spells": 272,
+          "support_agents": 226,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.522810219,
+            "30": 0.2527372263,
+            "45": 0.1067518248,
+            "60": 0.0410583942,
+            "75": 0.0082116788,
+            "90": 0.0082116788,
+            "105": 0.0082116788,
+            "120": 0.0520072993
+          },
+          "mean_duration_min": 31.1496,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vehicle_phone_independent"
+          },
+          "support_spells": 843,
+          "support_agents": 730,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.6168639053,
+            "30": 0.2275147929,
+            "45": 0.076035503,
+            "60": 0.0227810651,
+            "75": 0.0156804734,
+            "90": 0.0156804734,
+            "105": 0.0050295858,
+            "120": 0.0204142012
+          },
+          "mean_duration_min": 26.432,
+          "median_observed_duration_min": 15.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION",
+            "archetype_id": "vulnerable_vehicle_no_phone"
+          },
+          "support_spells": 335,
+          "support_agents": 258,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.6090504451,
+            "30": 0.1787833828,
+            "45": 0.0393175074,
+            "60": 0.0452522255,
+            "75": 0.0244807122,
+            "90": 0.0215133531,
+            "105": 0.0185459941,
+            "120": 0.0630563798
+          },
+          "mean_duration_min": 32.27,
+          "median_observed_duration_min": 15.0
+        }
+      ]
+    },
+    {
+      "level": "D4_ACTION_GLOBAL",
+      "fields": [
+        "selected_action"
+      ],
+      "minimum_spells": 50,
+      "minimum_agents": 20,
+      "minimum_source_runs": 2,
+      "cells": [
+        {
+          "context": {
+            "selected_action": "MONITOR"
+          },
+          "support_spells": 4350,
+          "support_agents": 3856,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4770795037,
+            "30": 0.2061695772,
+            "45": 0.1287339154,
+            "60": 0.0827780331,
+            "75": 0.0294692096,
+            "90": 0.0388901654,
+            "105": 0.0131548713,
+            "120": 0.0237247243
+          },
+          "mean_duration_min": 34.0395,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "PREPARE"
+          },
+          "support_spells": 2260,
+          "support_agents": 2049,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.4116931919,
+            "30": 0.2923297966,
+            "45": 0.1548408488,
+            "60": 0.0770335986,
+            "75": 0.0359195402,
+            "90": 0.0151414677,
+            "105": 0.0062997347,
+            "120": 0.0067418214
+          },
+          "mean_duration_min": 32.0623,
+          "median_observed_duration_min": 30.0
+        },
+        {
+          "context": {
+            "selected_action": "REQUEST_PICKUP"
+          },
+          "support_spells": 277,
+          "support_agents": 175,
+          "support_source_runs": 8,
+          "duration_min_probabilities": {
+            "15": 0.3449820789,
+            "30": 0.1514336918,
+            "45": 0.1048387097,
+            "60": 0.0833333333,
+            "75": 0.0654121864,
+            "90": 0.04390681,
+            "105": 0.0295698925,
+            "120": 0.1765232975
+          },
+          "mean_duration_min": 52.5806,
+          "median_observed_duration_min": 45.0
+        },
+        {
+          "context": {
+            "selected_action": "WAIT_COORDINATION"
+          },
+          "support_spells": 2280,
+          "support_agents": 1895,
+          "support_source_runs": 9,
+          "duration_min_probabilities": {
+            "15": 0.5903812445,
+            "30": 0.2095749343,
+            "45": 0.0842462752,
+            "60": 0.0360429448,
+            "75": 0.0228965819,
+            "90": 0.0167616126,
+            "105": 0.0079973707,
+            "120": 0.0320990359
+          },
+          "mean_duration_min": 29.014,
+          "median_observed_duration_min": 15.0
+        }
+      ]
+    }
+  ]
+}

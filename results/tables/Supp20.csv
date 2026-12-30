@@ -1,0 +1,11 @@
+﻿Reference,Outcome,Mean Δ,95% interval,Lower / tied / higher
+PDAT,"Peak, vehicles","+2,360.20","+2,233.21 to +2,487.19",0 / 0 / 50
+PDAT,Trips,+14.08,+12.57 to +15.59,1 / 0 / 49
+PDAT,Category MAE,+0.0451,+0.0343 to +0.0559,6 / 0 / 44
+PDAT,"Exit share, pp",−2.98,−4.04 to −1.92,41 / 0 / 9
+PDAT,"T50, min",−5.10,−7.77 to −2.43,21 / 25 / 4
+PDA,"Peak, vehicles",+705.78,+596.61 to +814.95,2 / 0 / 48
+PDA,Trips,−2.56,−3.28 to −1.84,41 / 2 / 7
+PDA,Category MAE,−0.0140,−0.0265 to −0.0015,34 / 0 / 16
+PDA,"Exit share, pp",−1.95,−2.98 to −0.92,35 / 0 / 15
+PDA,"T50, min",+11.70,+9.07 to +14.33,0 / 16 / 34

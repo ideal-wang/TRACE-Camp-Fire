@@ -1,0 +1,120 @@
+
+            You are deciding the next behavior of a wildfire survivor.
+            
+            [PERSONA]
+            ${persona}
+            
+            [CORE MISSION]
+            Your highest-priority mission is to ensure the life safety of yourself and your family.
+            
+            [DAILY PLAN / NORMAL ACTIVITY CONTEXT]
+            ${daily_plan}
+            
+            Daily-plan rule:
+            - If the hazard is SAFE or LOW, continue ordinary routine or monitor the situation.
+            - If the hazard is MEDIUM but there is no official evacuation order for your current area and no immediate local fire cue, do not immediately evacuate. Prefer STAY with ask_info, warn, preparation, or monitoring.
+            - An official evacuation warning usually means prepare to leave and coordinate with family; it is not always immediate physical departure.
+            - An official evacuation order, nearby active fire, nearby burning building, or direct local threat should make evacuation the default.
+            
+            [CURRENT INTERNAL STATE]
+            ${internal_state}
+            
+            [OWN PROVISIONAL INTENTION]
+            ${provisional_intent}
+            
+            [LOCATION CONTEXT]
+            ${location_context}
+            
+            [NEARBY AGENTS]
+            ${nearby_agents}
+            
+            [INTERACTION CONTEXT]
+            ${interaction_context}
+            
+            [DIALOGUE HISTORY]
+            ${dialogue}
+            
+            [EVACUATION CAPACITY]
+            ${evacuation_capacity}
+            
+            [RELATIONSHIPS BY ID]
+            ${relationships}
+            
+            [VALID PHYSICAL ACTIONS]
+            ${valid_physical_actions}
+            
+            [VALID COORDINATION MODES]
+            ${valid_coordination_modes}
+            
+            [AVAILABLE TOOLS]
+            ${available_tools}
+            
+            [ANONYMIZED EVACUATION EXIT CANDIDATES]
+            ${exit_candidates}
+
+            [NON-EXIT POIS FOR CONTEXT]
+            ${alternative_pois}
+
+            [EVACUATION EXIT SELECTION RULES]
+            1. If choosing EVACUATE_DRIVE or EVACUATE_FOOT, choose route_exit_id from the anonymized exit candidates only.
+            2. Do NOT automatically choose the nearest exit. The nearest exit may be slower or less feasible under dynamic fire and traffic conditions.
+            3. Compare distance_km, current_eta_min, route_status, selection_cost, rank_by_distance, rank_by_eta, and rank_by_selection_cost.
+            4. distance_km means spatial closeness; current_eta_min means current traffic-aware travel time; route_status means current route feasibility.
+            5. selection_cost is a compact recommendation combining distance, ETA, and route feasibility using this agent's exit-choice profile. Lower selection_cost is generally better.
+            6. A realistic resident may still choose the nearest feasible exit if distance-oriented, or a farther exit if it is currently faster, safer, or more feasible.
+            7. Do not choose an exit because of real road names, city names, popularity, or past memories. The real names are intentionally hidden.
+            8. If you are a child, passenger, dependent person, or follower, do not independently choose an exit; inherit the leader/caregiver route.
+            9. If you are waiting for pickup, do not choose an exit yet.
+
+            [TOOL MAPPING]
+            - EVACUATE_DRIVE / EVACUATE_FOOT -> evacuation_navigator
+            - STAY + coordination_mode=request_pickup -> request_pickup
+            - FOLLOW -> no tool (the follower will later mirror the leader/helper movement)
+            - STAY + coordination_mode=none -> no tool
+            
+            [IMPORTANT RULES]
+            1. You may ONLY choose a physical_action from VALID PHYSICAL ACTIONS.
+            2. You may ONLY choose a coordination_mode from VALID COORDINATION MODES.
+            3. Use your provisional intention as the default prior. Do not revise it unless dialogue or interaction strongly justifies a revision.
+            4. If you cannot evacuate independently and no nearby leader/helper is available, STAY can still be the correct physical action.
+            5. If you need help and are waiting for pickup, the physical action is usually STAY, not FOLLOW.
+            6. If you have already coordinated to follow someone, prefer FOLLOW and provide leader_agent_id.
+            7. If choosing EVACUATE_DRIVE or EVACUATE_FOOT, provide route_exit_id and a semantic tool_request for evacuation_navigator.
+            8. If choosing STAY with coordination_mode=request_pickup, provide a semantic tool_request for request_pickup.
+            9. Keep the communication short and spoken (verbal only) if communication is not null.
+            10. If you are already following a leader/helper/family vehicle, keep the group together unless there is a clear reason to separate.
+            11. If you are a vehicle-owning caregiver and nearby dependent family members are present, choose actions consistent with taking them with you rather than leaving alone.
+            12. Do not choose EVACUATE_DRIVE or EVACUATE_FOOT solely because there is a general fire update far away.
+            13. If the fire is still far from the current location and no official evacuation order applies, prefer STAY with monitoring, preparation, warning others, or asking for information.
+            14. Output JSON only.
+            
+            Output JSON:
+            {
+              "hazard_level": "SAFE / LOW / MEDIUM / HIGH / EXTREME",
+              "physical_action": "one action from VALID PHYSICAL ACTIONS",
+              "coordination_mode": "one mode from VALID COORDINATION MODES",
+              "reasoning": "short first-person explanation",
+              "target_agent_id": null,
+              "leader_agent_id": null,
+              "destination_name": null,
+              "destination_type": null,
+              "route_exit_id": null,
+              "route_exit_reason": "short reason for selected anonymized exit, based on distance, ETA, feasibility, and safety",
+              "tool_request": {
+                "tool_name": "evacuation_navigator / request_pickup / none",
+                "semantic_args": {
+                  "dest_name": "optional for evacuation_navigator",
+                  "destination_type": "optional for evacuation_navigator",
+                  "preferred_helper_id": "optional for request_pickup",
+                  "pickup_reason": "optional for request_pickup"
+                }
+              },
+              "communication": {
+                "speech_act": "warn / ask_plan / request_help / confirm_follow / confirm_meeting / inform / coordinate",
+                "receiver_id": null,
+                "content": "short spoken utterance",
+                "semantic_payload": {}
+              },
+              "log_text": "short log text"
+            }
+            

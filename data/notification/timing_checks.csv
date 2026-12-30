@@ -1,0 +1,4 @@
+scenario,issue_shift_min,delay_offset_min,first_order_channel_delta_min,first_order_cue_delta_min,earlier30,earlier15,unchanged,later15,later30
+base,0,0,0,0,0,0,11161,0,0
+early,-30,0,-30,-15.8950810859242,5463,901,4797,0,0
+late,30,0,30,20.67959860227578,0,0,3056,823,7282

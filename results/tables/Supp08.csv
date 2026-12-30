@@ -1,0 +1,10 @@
+﻿Cohort,Min,N,Waiting,On board,At exit,No request
+Official,30,100.62,0.84,9.58,90.20,0.00
+Official,45,100.62,1.20,11.18,88.24,0.00
+Official,75,100.62,2.14,14.42,84.06,0.00
+"Official, no car",30,99.66,0.42,9.28,89.96,0.00
+"Official, no car",45,99.66,0.68,10.94,88.04,0.00
+"Official, no car",75,99.66,1.48,14.20,83.98,0.00
+All without cars,30,767.00,2.44,92.92,671.20,0.44
+All without cars,45,767.00,2.62,94.42,669.52,0.44
+All without cars,75,767.00,3.54,99.30,663.72,0.44

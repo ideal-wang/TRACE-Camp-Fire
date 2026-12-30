@@ -1,0 +1,6 @@
+﻿Scenario family,Baseline,Perturbation
+Government notification,Modeled start times of the ten Paradise notices,Shift notification start times 30 min earlier or later.
+Regional departure delays,Model-generated vehicle release times,"Delay departures by 0, 15, 15 and 30 min in the eastern, central, southern and western areas, respectively."
+Official pickup response,Effective response time of 45 min,Shorten the effective response time to 30 min or extend it to 75 min.
+Road closures,Recorded category-6/7 chronology,"Shift all 92 closure records by −30 or +30 min, or remove category-6 blockages as a diagnostic scenario."
+Main-road supply,Effective-lane multiplier of 1.00,"Increase both flow capacity and nominal storage by 10%, 20%, 30% or 50% on nine designated main roads."

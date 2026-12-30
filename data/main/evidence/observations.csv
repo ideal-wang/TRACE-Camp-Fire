@@ -1,0 +1,1675 @@
+view,minute,site,road,grade
+intersection,30,P048,Pearson Rd,1
+intersection,30,P049,Pearson Rd,1
+intersection,75,P012,Pentz Rd,2
+intersection,75,P039,Pearson Rd,2
+intersection,90,P011,Pentz Rd,1
+intersection,90,P074,Skyway,1
+intersection,90,P075,Skyway,1
+intersection,90,P076,Skyway,1
+intersection,90,P077,Skyway,1
+intersection,90,P078,Skyway,1
+intersection,90,P079,Skyway,1
+intersection,90,P080,Skyway,1
+intersection,90,P081,Skyway,1
+intersection,90,P082,Skyway,1
+intersection,90,P083,Skyway,1
+intersection,90,P084,Skyway,1
+intersection,90,P085,Skyway,1
+intersection,90,P086,Skyway,1
+intersection,90,P087,Skyway,1
+intersection,105,P004,Pentz Rd,1
+intersection,105,P005,Pentz Rd,1
+intersection,105,P006,Pentz Rd,1
+intersection,105,P007,Pentz Rd,2
+intersection,105,P010,Pentz Rd,2
+intersection,105,P053,Clark Rd,4
+intersection,105,P054,Clark Rd,4
+intersection,105,P056,Clark Rd,1
+intersection,105,P057,Clark Rd,4
+intersection,105,P058,Clark Rd,4
+intersection,105,P062,Clark Rd,2
+intersection,105,P063,Clark Rd,2
+intersection,120,P006,Pentz Rd,2
+intersection,120,P007,Pentz Rd,2
+intersection,120,P010,Pentz Rd,2
+intersection,120,P011,Pentz Rd,3
+intersection,120,P012,Pentz Rd,2
+intersection,120,P013,Pentz Rd,1
+intersection,120,P014,Pentz Rd,1
+intersection,120,P020,Wagstaff Rd,4
+intersection,120,P021,Wagstaff Rd,2
+intersection,120,P027,Bille Rd,4
+intersection,120,P028,Bille Rd,4
+intersection,120,P029,Bille Rd,4
+intersection,120,P030,Bille Rd,4
+intersection,120,P036,Elliott Rd,4
+intersection,120,P039,Pearson Rd,2
+intersection,120,P041,Pearson Rd,2
+intersection,120,P042,Pearson Rd,2
+intersection,120,P043,Pearson Rd,2
+intersection,120,P044,Pearson Rd,2
+intersection,120,P045,Pearson Rd,2
+intersection,120,P046,Pearson Rd,2
+intersection,120,P047,Pearson Rd,2
+intersection,120,P052,Clark Rd,2
+intersection,120,P053,Clark Rd,4
+intersection,120,P054,Clark Rd,4
+intersection,120,P055,Clark Rd,4
+intersection,120,P056,Clark Rd,4
+intersection,120,P057,Clark Rd,4
+intersection,120,P059,Clark Rd,4
+intersection,120,P060,Clark Rd,4
+intersection,120,P074,Skyway,2
+intersection,120,P075,Skyway,4
+intersection,120,P076,Skyway,5
+intersection,120,P080,Skyway,2
+intersection,135,P006,Pentz Rd,4
+intersection,135,P007,Pentz Rd,5
+intersection,135,P009,Pentz Rd,4
+intersection,135,P010,Pentz Rd,2
+intersection,135,P011,Pentz Rd,5
+intersection,135,P012,Pentz Rd,4
+intersection,135,P013,Pentz Rd,2
+intersection,135,P014,Pentz Rd,2
+intersection,135,P020,Wagstaff Rd,4
+intersection,135,P021,Wagstaff Rd,2
+intersection,135,P024,Bille Rd,4
+intersection,135,P025,Bille Rd,4
+intersection,135,P026,Bille Rd,4
+intersection,135,P027,Bille Rd,4
+intersection,135,P028,Bille Rd,4
+intersection,135,P029,Bille Rd,4
+intersection,135,P030,Bille Rd,4
+intersection,135,P036,Elliott Rd,4
+intersection,135,P039,Pearson Rd,4
+intersection,135,P040,Pearson Rd,4
+intersection,135,P041,Pearson Rd,4
+intersection,135,P043,Pearson Rd,4
+intersection,135,P046,Pearson Rd,4
+intersection,135,P051,Clark Rd,4
+intersection,135,P052,Clark Rd,2
+intersection,135,P054,Clark Rd,4
+intersection,135,P055,Clark Rd,4
+intersection,135,P056,Clark Rd,4
+intersection,135,P057,Clark Rd,4
+intersection,135,P058,Clark Rd,4
+intersection,135,P059,Clark Rd,4
+intersection,135,P060,Clark Rd,4
+intersection,135,P085,Skyway,2
+intersection,135,P094,Neal Rd,2
+intersection,150,P003,Pentz Rd,4
+intersection,150,P004,Pentz Rd,4
+intersection,150,P005,Pentz Rd,4
+intersection,150,P006,Pentz Rd,4
+intersection,150,P007,Pentz Rd,5
+intersection,150,P009,Pentz Rd,4
+intersection,150,P010,Pentz Rd,4
+intersection,150,P011,Pentz Rd,5
+intersection,150,P012,Pentz Rd,4
+intersection,150,P013,Pentz Rd,4
+intersection,150,P014,Pentz Rd,4
+intersection,150,P020,Wagstaff Rd,4
+intersection,150,P021,Wagstaff Rd,4
+intersection,150,P022,Wagstaff Rd,4
+intersection,150,P024,Bille Rd,4
+intersection,150,P025,Bille Rd,4
+intersection,150,P026,Bille Rd,4
+intersection,150,P027,Bille Rd,4
+intersection,150,P028,Bille Rd,4
+intersection,150,P029,Bille Rd,4
+intersection,150,P030,Bille Rd,4
+intersection,150,P036,Elliott Rd,4
+intersection,150,P038,Elliott Rd,4
+intersection,150,P039,Pearson Rd,4
+intersection,150,P040,Pearson Rd,4
+intersection,150,P041,Pearson Rd,4
+intersection,150,P042,Pearson Rd,4
+intersection,150,P043,Pearson Rd,4
+intersection,150,P046,Pearson Rd,4
+intersection,150,P047,Pearson Rd,2
+intersection,150,P049,Pearson Rd,2
+intersection,150,P051,Clark Rd,4
+intersection,150,P052,Clark Rd,2
+intersection,150,P053,Clark Rd,4
+intersection,150,P054,Clark Rd,4
+intersection,150,P055,Clark Rd,4
+intersection,150,P059,Clark Rd,4
+intersection,150,P060,Clark Rd,2
+intersection,150,P061,Clark Rd,2
+intersection,150,P074,Skyway,4
+intersection,150,P075,Skyway,4
+intersection,150,P080,Skyway,4
+intersection,150,P081,Skyway,4
+intersection,150,P082,Skyway,4
+intersection,150,P083,Skyway,4
+intersection,150,P084,Skyway,2
+intersection,150,P085,Skyway,2
+intersection,150,P086,Skyway,2
+intersection,150,P102,Foster Rd,2
+intersection,150,P103,Foster Rd,2
+intersection,150,P104,Foster Rd,4
+intersection,165,P003,Pentz Rd,4
+intersection,165,P004,Pentz Rd,4
+intersection,165,P005,Pentz Rd,1
+intersection,165,P006,Pentz Rd,1
+intersection,165,P007,Pentz Rd,3
+intersection,165,P009,Pentz Rd,5
+intersection,165,P010,Pentz Rd,5
+intersection,165,P011,Pentz Rd,3
+intersection,165,P012,Pentz Rd,4
+intersection,165,P013,Pentz Rd,4
+intersection,165,P020,Wagstaff Rd,4
+intersection,165,P021,Wagstaff Rd,4
+intersection,165,P022,Wagstaff Rd,4
+intersection,165,P024,Bille Rd,4
+intersection,165,P025,Bille Rd,4
+intersection,165,P026,Bille Rd,4
+intersection,165,P027,Bille Rd,4
+intersection,165,P028,Bille Rd,4
+intersection,165,P029,Bille Rd,4
+intersection,165,P030,Bille Rd,4
+intersection,165,P035,Elliott Rd,4
+intersection,165,P036,Elliott Rd,4
+intersection,165,P039,Pearson Rd,4
+intersection,165,P040,Pearson Rd,4
+intersection,165,P041,Pearson Rd,4
+intersection,165,P042,Pearson Rd,4
+intersection,165,P043,Pearson Rd,4
+intersection,165,P051,Clark Rd,4
+intersection,165,P052,Clark Rd,2
+intersection,165,P054,Clark Rd,4
+intersection,165,P055,Clark Rd,4
+intersection,165,P056,Clark Rd,4
+intersection,165,P075,Skyway,4
+intersection,165,P076,Skyway,3
+intersection,165,P079,Skyway,4
+intersection,165,P080,Skyway,4
+intersection,165,P081,Skyway,4
+intersection,165,P082,Skyway,4
+intersection,165,P094,Neal Rd,1
+intersection,165,P095,Neal Rd,1
+intersection,180,P003,Pentz Rd,4
+intersection,180,P004,Pentz Rd,4
+intersection,180,P005,Pentz Rd,1
+intersection,180,P006,Pentz Rd,1
+intersection,180,P007,Pentz Rd,3
+intersection,180,P009,Pentz Rd,5
+intersection,180,P010,Pentz Rd,5
+intersection,180,P011,Pentz Rd,3
+intersection,180,P012,Pentz Rd,3
+intersection,180,P013,Pentz Rd,4
+intersection,180,P014,Pentz Rd,4
+intersection,180,P020,Wagstaff Rd,4
+intersection,180,P021,Wagstaff Rd,4
+intersection,180,P022,Wagstaff Rd,4
+intersection,180,P024,Bille Rd,5
+intersection,180,P025,Bille Rd,4
+intersection,180,P026,Bille Rd,4
+intersection,180,P027,Bille Rd,4
+intersection,180,P028,Bille Rd,4
+intersection,180,P029,Bille Rd,4
+intersection,180,P030,Bille Rd,4
+intersection,180,P039,Pearson Rd,3
+intersection,180,P040,Pearson Rd,5
+intersection,180,P041,Pearson Rd,5
+intersection,180,P042,Pearson Rd,5
+intersection,180,P043,Pearson Rd,4
+intersection,180,P046,Pearson Rd,4
+intersection,180,P047,Pearson Rd,2
+intersection,180,P048,Pearson Rd,2
+intersection,180,P049,Pearson Rd,2
+intersection,180,P051,Clark Rd,4
+intersection,180,P052,Clark Rd,2
+intersection,180,P054,Clark Rd,4
+intersection,180,P055,Clark Rd,4
+intersection,180,P056,Clark Rd,4
+intersection,180,P058,Clark Rd,4
+intersection,180,P059,Clark Rd,4
+intersection,180,P060,Clark Rd,4
+intersection,180,P074,Skyway,4
+intersection,180,P075,Skyway,4
+intersection,180,P076,Skyway,5
+intersection,180,P078,Skyway,5
+intersection,180,P079,Skyway,4
+intersection,180,P080,Skyway,4
+intersection,180,P081,Skyway,4
+intersection,180,P082,Skyway,4
+intersection,180,P083,Skyway,4
+intersection,180,P084,Skyway,4
+intersection,180,P086,Skyway,2
+intersection,180,P087,Skyway,2
+intersection,195,P003,Pentz Rd,4
+intersection,195,P004,Pentz Rd,1
+intersection,195,P009,Pentz Rd,5
+intersection,195,P010,Pentz Rd,5
+intersection,195,P012,Pentz Rd,5
+intersection,195,P013,Pentz Rd,4
+intersection,195,P014,Pentz Rd,4
+intersection,195,P020,Wagstaff Rd,4
+intersection,195,P021,Wagstaff Rd,5
+intersection,195,P022,Wagstaff Rd,4
+intersection,195,P024,Bille Rd,5
+intersection,195,P025,Bille Rd,5
+intersection,195,P036,Elliott Rd,4
+intersection,195,P038,Elliott Rd,4
+intersection,195,P040,Pearson Rd,5
+intersection,195,P041,Pearson Rd,5
+intersection,195,P042,Pearson Rd,5
+intersection,195,P043,Pearson Rd,4
+intersection,195,P044,Pearson Rd,4
+intersection,195,P045,Pearson Rd,4
+intersection,195,P046,Pearson Rd,4
+intersection,195,P047,Pearson Rd,2
+intersection,195,P048,Pearson Rd,2
+intersection,195,P049,Pearson Rd,2
+intersection,195,P051,Clark Rd,4
+intersection,195,P052,Clark Rd,2
+intersection,195,P054,Clark Rd,4
+intersection,195,P055,Clark Rd,4
+intersection,195,P057,Clark Rd,4
+intersection,195,P058,Clark Rd,4
+intersection,195,P059,Clark Rd,4
+intersection,195,P060,Clark Rd,4
+intersection,195,P062,Clark Rd,2
+intersection,195,P063,Clark Rd,2
+intersection,195,P064,Clark Rd,2
+intersection,195,P074,Skyway,4
+intersection,195,P075,Skyway,4
+intersection,195,P076,Skyway,5
+intersection,195,P079,Skyway,4
+intersection,195,P080,Skyway,4
+intersection,195,P083,Skyway,4
+intersection,195,P085,Skyway,4
+intersection,210,P003,Pentz Rd,4
+intersection,210,P009,Pentz Rd,5
+intersection,210,P010,Pentz Rd,3
+intersection,210,P011,Pentz Rd,3
+intersection,210,P012,Pentz Rd,3
+intersection,210,P020,Wagstaff Rd,4
+intersection,210,P021,Wagstaff Rd,5
+intersection,210,P022,Wagstaff Rd,4
+intersection,210,P024,Bille Rd,5
+intersection,210,P036,Elliott Rd,4
+intersection,210,P037,Elliott Rd,4
+intersection,210,P038,Elliott Rd,4
+intersection,210,P040,Pearson Rd,5
+intersection,210,P041,Pearson Rd,5
+intersection,210,P042,Pearson Rd,5
+intersection,210,P043,Pearson Rd,4
+intersection,210,P044,Pearson Rd,4
+intersection,210,P045,Pearson Rd,4
+intersection,210,P046,Pearson Rd,4
+intersection,210,P047,Pearson Rd,4
+intersection,210,P048,Pearson Rd,4
+intersection,210,P049,Pearson Rd,4
+intersection,210,P051,Clark Rd,4
+intersection,210,P052,Clark Rd,2
+intersection,210,P054,Clark Rd,4
+intersection,210,P055,Clark Rd,4
+intersection,210,P056,Clark Rd,4
+intersection,210,P057,Clark Rd,4
+intersection,210,P058,Clark Rd,4
+intersection,210,P059,Clark Rd,4
+intersection,210,P060,Clark Rd,2
+intersection,210,P061,Clark Rd,2
+intersection,210,P062,Clark Rd,3
+intersection,210,P063,Clark Rd,3
+intersection,210,P064,Clark Rd,2
+intersection,210,P074,Skyway,4
+intersection,210,P075,Skyway,4
+intersection,210,P076,Skyway,5
+intersection,210,P078,Skyway,5
+intersection,210,P079,Skyway,4
+intersection,210,P080,Skyway,4
+intersection,210,P081,Skyway,4
+intersection,210,P082,Skyway,4
+intersection,210,P083,Skyway,4
+intersection,210,P084,Skyway,4
+intersection,210,P085,Skyway,4
+intersection,210,P086,Skyway,4
+intersection,210,P087,Skyway,4
+intersection,210,P094,Neal Rd,2
+intersection,210,P095,Neal Rd,2
+intersection,210,P096,Neal Rd,2
+intersection,225,P003,Pentz Rd,4
+intersection,225,P009,Pentz Rd,5
+intersection,225,P011,Pentz Rd,3
+intersection,225,P012,Pentz Rd,3
+intersection,225,P020,Wagstaff Rd,2
+intersection,225,P021,Wagstaff Rd,3
+intersection,225,P022,Wagstaff Rd,4
+intersection,225,P024,Bille Rd,5
+intersection,225,P028,Bille Rd,4
+intersection,225,P029,Bille Rd,4
+intersection,225,P030,Bille Rd,4
+intersection,225,P038,Elliott Rd,4
+intersection,225,P040,Pearson Rd,3
+intersection,225,P041,Pearson Rd,5
+intersection,225,P042,Pearson Rd,5
+intersection,225,P043,Pearson Rd,4
+intersection,225,P044,Pearson Rd,4
+intersection,225,P045,Pearson Rd,4
+intersection,225,P046,Pearson Rd,4
+intersection,225,P048,Pearson Rd,4
+intersection,225,P049,Pearson Rd,4
+intersection,225,P051,Clark Rd,4
+intersection,225,P052,Clark Rd,2
+intersection,225,P058,Clark Rd,4
+intersection,225,P059,Clark Rd,4
+intersection,225,P062,Clark Rd,3
+intersection,225,P063,Clark Rd,3
+intersection,225,P064,Clark Rd,2
+intersection,225,P074,Skyway,4
+intersection,225,P075,Skyway,4
+intersection,225,P079,Skyway,4
+intersection,225,P080,Skyway,4
+intersection,225,P081,Skyway,4
+intersection,225,P082,Skyway,4
+intersection,225,P083,Skyway,4
+intersection,225,P084,Skyway,4
+intersection,225,P085,Skyway,4
+intersection,225,P086,Skyway,5
+intersection,225,P087,Skyway,5
+intersection,225,P094,Neal Rd,2
+intersection,225,P095,Neal Rd,4
+intersection,225,P096,Neal Rd,4
+intersection,225,P101,Foster Rd,2
+intersection,225,P102,Foster Rd,2
+intersection,225,P103,Foster Rd,4
+intersection,225,P104,Foster Rd,4
+intersection,240,P003,Pentz Rd,4
+intersection,240,P009,Pentz Rd,5
+intersection,240,P010,Pentz Rd,3
+intersection,240,P011,Pentz Rd,3
+intersection,240,P012,Pentz Rd,3
+intersection,240,P013,Pentz Rd,3
+intersection,240,P020,Wagstaff Rd,1
+intersection,240,P024,Bille Rd,5
+intersection,240,P029,Bille Rd,4
+intersection,240,P030,Bille Rd,4
+intersection,240,P031,Bille Rd,4
+intersection,240,P040,Pearson Rd,3
+intersection,240,P043,Pearson Rd,4
+intersection,240,P044,Pearson Rd,4
+intersection,240,P045,Pearson Rd,4
+intersection,240,P046,Pearson Rd,4
+intersection,240,P047,Pearson Rd,4
+intersection,240,P048,Pearson Rd,4
+intersection,240,P051,Clark Rd,4
+intersection,240,P052,Clark Rd,2
+intersection,240,P054,Clark Rd,1
+intersection,240,P055,Clark Rd,1
+intersection,240,P056,Clark Rd,4
+intersection,240,P057,Clark Rd,4
+intersection,240,P058,Clark Rd,4
+intersection,240,P074,Skyway,4
+intersection,240,P075,Skyway,4
+intersection,240,P078,Skyway,5
+intersection,240,P079,Skyway,4
+intersection,240,P080,Skyway,4
+intersection,240,P086,Skyway,5
+intersection,240,P087,Skyway,3
+intersection,240,P094,Neal Rd,2
+intersection,240,P095,Neal Rd,4
+intersection,240,P096,Neal Rd,4
+intersection,240,P101,Foster Rd,4
+intersection,240,P102,Foster Rd,2
+intersection,240,P103,Foster Rd,4
+intersection,240,P104,Foster Rd,4
+intersection,255,P003,Pentz Rd,4
+intersection,255,P009,Pentz Rd,4
+intersection,255,P011,Pentz Rd,3
+intersection,255,P012,Pentz Rd,3
+intersection,255,P013,Pentz Rd,3
+intersection,255,P020,Wagstaff Rd,1
+intersection,255,P021,Wagstaff Rd,1
+intersection,255,P022,Wagstaff Rd,1
+intersection,255,P024,Bille Rd,4
+intersection,255,P027,Bille Rd,1
+intersection,255,P029,Bille Rd,4
+intersection,255,P030,Bille Rd,4
+intersection,255,P031,Bille Rd,4
+intersection,255,P036,Elliott Rd,4
+intersection,255,P038,Elliott Rd,4
+intersection,255,P040,Pearson Rd,3
+intersection,255,P041,Pearson Rd,3
+intersection,255,P042,Pearson Rd,3
+intersection,255,P043,Pearson Rd,3
+intersection,255,P044,Pearson Rd,4
+intersection,255,P045,Pearson Rd,4
+intersection,255,P046,Pearson Rd,4
+intersection,255,P047,Pearson Rd,4
+intersection,255,P051,Clark Rd,4
+intersection,255,P052,Clark Rd,2
+intersection,255,P054,Clark Rd,1
+intersection,255,P055,Clark Rd,1
+intersection,255,P056,Clark Rd,4
+intersection,255,P057,Clark Rd,4
+intersection,255,P058,Clark Rd,4
+intersection,255,P059,Clark Rd,4
+intersection,255,P060,Clark Rd,4
+intersection,255,P061,Clark Rd,2
+intersection,255,P062,Clark Rd,3
+intersection,255,P063,Clark Rd,3
+intersection,255,P064,Clark Rd,3
+intersection,255,P074,Skyway,4
+intersection,255,P079,Skyway,4
+intersection,255,P082,Skyway,4
+intersection,255,P083,Skyway,4
+intersection,255,P084,Skyway,4
+intersection,255,P085,Skyway,4
+intersection,255,P086,Skyway,5
+intersection,255,P087,Skyway,3
+intersection,255,P094,Neal Rd,2
+intersection,255,P096,Neal Rd,4
+intersection,255,P101,Foster Rd,4
+intersection,255,P102,Foster Rd,4
+intersection,255,P103,Foster Rd,4
+intersection,255,P104,Foster Rd,4
+intersection,270,P003,Pentz Rd,4
+intersection,270,P007,Pentz Rd,3
+intersection,270,P009,Pentz Rd,4
+intersection,270,P010,Pentz Rd,3
+intersection,270,P020,Wagstaff Rd,1
+intersection,270,P021,Wagstaff Rd,1
+intersection,270,P022,Wagstaff Rd,1
+intersection,270,P024,Bille Rd,4
+intersection,270,P029,Bille Rd,4
+intersection,270,P030,Bille Rd,4
+intersection,270,P031,Bille Rd,4
+intersection,270,P032,Bille Rd,4
+intersection,270,P033,Bille Rd,4
+intersection,270,P036,Elliott Rd,4
+intersection,270,P037,Elliott Rd,4
+intersection,270,P038,Elliott Rd,4
+intersection,270,P044,Pearson Rd,1
+intersection,270,P045,Pearson Rd,4
+intersection,270,P046,Pearson Rd,4
+intersection,270,P047,Pearson Rd,4
+intersection,270,P048,Pearson Rd,4
+intersection,270,P049,Pearson Rd,4
+intersection,270,P051,Clark Rd,4
+intersection,270,P052,Clark Rd,4
+intersection,270,P054,Clark Rd,1
+intersection,270,P055,Clark Rd,1
+intersection,270,P056,Clark Rd,1
+intersection,270,P057,Clark Rd,4
+intersection,270,P058,Clark Rd,4
+intersection,270,P059,Clark Rd,4
+intersection,270,P060,Clark Rd,4
+intersection,270,P061,Clark Rd,2
+intersection,270,P062,Clark Rd,3
+intersection,270,P063,Clark Rd,3
+intersection,270,P074,Skyway,4
+intersection,270,P079,Skyway,4
+intersection,270,P080,Skyway,4
+intersection,270,P083,Skyway,4
+intersection,270,P084,Skyway,4
+intersection,270,P085,Skyway,4
+intersection,270,P086,Skyway,5
+intersection,270,P087,Skyway,3
+intersection,270,P094,Neal Rd,4
+intersection,270,P095,Neal Rd,4
+intersection,270,P096,Neal Rd,4
+intersection,270,P103,Foster Rd,4
+intersection,270,P104,Foster Rd,4
+intersection,285,P003,Pentz Rd,1
+intersection,285,P009,Pentz Rd,4
+intersection,285,P010,Pentz Rd,3
+intersection,285,P020,Wagstaff Rd,2
+intersection,285,P021,Wagstaff Rd,2
+intersection,285,P024,Bille Rd,4
+intersection,285,P027,Bille Rd,1
+intersection,285,P028,Bille Rd,4
+intersection,285,P029,Bille Rd,4
+intersection,285,P030,Bille Rd,4
+intersection,285,P031,Bille Rd,4
+intersection,285,P032,Bille Rd,4
+intersection,285,P033,Bille Rd,4
+intersection,285,P036,Elliott Rd,1
+intersection,285,P037,Elliott Rd,1
+intersection,285,P038,Elliott Rd,4
+intersection,285,P044,Pearson Rd,1
+intersection,285,P051,Clark Rd,4
+intersection,285,P052,Clark Rd,2
+intersection,285,P057,Clark Rd,1
+intersection,285,P058,Clark Rd,1
+intersection,285,P062,Clark Rd,4
+intersection,285,P074,Skyway,1
+intersection,285,P078,Skyway,5
+intersection,285,P079,Skyway,4
+intersection,285,P080,Skyway,4
+intersection,285,P081,Skyway,4
+intersection,285,P082,Skyway,4
+intersection,285,P083,Skyway,4
+intersection,285,P084,Skyway,4
+intersection,285,P085,Skyway,4
+intersection,285,P086,Skyway,3
+intersection,285,P087,Skyway,3
+intersection,285,P094,Neal Rd,4
+intersection,285,P095,Neal Rd,4
+intersection,285,P096,Neal Rd,4
+intersection,300,P009,Pentz Rd,4
+intersection,300,P020,Wagstaff Rd,1
+intersection,300,P024,Bille Rd,4
+intersection,300,P027,Bille Rd,1
+intersection,300,P029,Bille Rd,4
+intersection,300,P030,Bille Rd,4
+intersection,300,P036,Elliott Rd,1
+intersection,300,P037,Elliott Rd,1
+intersection,300,P046,Pearson Rd,4
+intersection,300,P047,Pearson Rd,4
+intersection,300,P048,Pearson Rd,4
+intersection,300,P049,Pearson Rd,4
+intersection,300,P051,Clark Rd,4
+intersection,300,P052,Clark Rd,2
+intersection,300,P054,Clark Rd,1
+intersection,300,P055,Clark Rd,1
+intersection,300,P056,Clark Rd,1
+intersection,300,P057,Clark Rd,1
+intersection,300,P058,Clark Rd,1
+intersection,300,P059,Clark Rd,4
+intersection,300,P076,Skyway,5
+intersection,300,P079,Skyway,4
+intersection,300,P080,Skyway,4
+intersection,300,P083,Skyway,4
+intersection,300,P084,Skyway,4
+intersection,300,P085,Skyway,4
+intersection,300,P086,Skyway,3
+intersection,300,P087,Skyway,3
+intersection,300,P094,Neal Rd,4
+intersection,300,P095,Neal Rd,4
+intersection,300,P096,Neal Rd,4
+intersection,300,P101,Foster Rd,4
+intersection,300,P102,Foster Rd,4
+intersection,300,P103,Foster Rd,4
+intersection,300,P104,Foster Rd,4
+intersection,315,P009,Pentz Rd,4
+intersection,315,P024,Bille Rd,4
+intersection,315,P027,Bille Rd,1
+intersection,315,P028,Bille Rd,1
+intersection,315,P029,Bille Rd,1
+intersection,315,P040,Pearson Rd,3
+intersection,315,P041,Pearson Rd,3
+intersection,315,P042,Pearson Rd,3
+intersection,315,P046,Pearson Rd,2
+intersection,315,P047,Pearson Rd,4
+intersection,315,P048,Pearson Rd,4
+intersection,315,P049,Pearson Rd,4
+intersection,315,P051,Clark Rd,4
+intersection,315,P054,Clark Rd,1
+intersection,315,P055,Clark Rd,1
+intersection,315,P059,Clark Rd,2
+intersection,315,P080,Skyway,4
+intersection,315,P082,Skyway,4
+intersection,315,P083,Skyway,4
+intersection,315,P084,Skyway,4
+intersection,315,P085,Skyway,4
+intersection,315,P095,Neal Rd,4
+intersection,330,P003,Pentz Rd,1
+intersection,330,P009,Pentz Rd,2
+intersection,330,P014,Pentz Rd,3
+intersection,330,P020,Wagstaff Rd,2
+intersection,330,P024,Bille Rd,2
+intersection,330,P027,Bille Rd,1
+intersection,330,P028,Bille Rd,1
+intersection,330,P029,Bille Rd,1
+intersection,330,P030,Bille Rd,1
+intersection,330,P040,Pearson Rd,3
+intersection,330,P041,Pearson Rd,3
+intersection,330,P042,Pearson Rd,3
+intersection,330,P046,Pearson Rd,1
+intersection,330,P047,Pearson Rd,4
+intersection,330,P048,Pearson Rd,4
+intersection,330,P049,Pearson Rd,4
+intersection,330,P054,Clark Rd,1
+intersection,330,P055,Clark Rd,1
+intersection,330,P056,Clark Rd,1
+intersection,330,P059,Clark Rd,1
+intersection,330,P074,Skyway,1
+intersection,330,P079,Skyway,5
+intersection,330,P080,Skyway,2
+intersection,330,P083,Skyway,4
+intersection,330,P084,Skyway,4
+intersection,330,P085,Skyway,4
+intersection,330,P094,Neal Rd,4
+intersection,330,P095,Neal Rd,4
+intersection,330,P096,Neal Rd,5
+intersection,345,P003,Pentz Rd,1
+intersection,345,P020,Wagstaff Rd,1
+intersection,345,P021,Wagstaff Rd,1
+intersection,345,P024,Bille Rd,1
+intersection,345,P027,Bille Rd,1
+intersection,345,P028,Bille Rd,1
+intersection,345,P029,Bille Rd,1
+intersection,345,P030,Bille Rd,1
+intersection,345,P038,Elliott Rd,1
+intersection,345,P046,Pearson Rd,1
+intersection,345,P047,Pearson Rd,4
+intersection,345,P048,Pearson Rd,4
+intersection,345,P049,Pearson Rd,4
+intersection,345,P054,Clark Rd,1
+intersection,345,P055,Clark Rd,1
+intersection,345,P056,Clark Rd,1
+intersection,345,P057,Clark Rd,1
+intersection,345,P058,Clark Rd,1
+intersection,345,P059,Clark Rd,1
+intersection,345,P060,Clark Rd,2
+intersection,345,P061,Clark Rd,2
+intersection,345,P062,Clark Rd,3
+intersection,345,P063,Clark Rd,3
+intersection,345,P064,Clark Rd,2
+intersection,345,P077,Skyway,2
+intersection,345,P078,Skyway,5
+intersection,345,P079,Skyway,5
+intersection,345,P080,Skyway,1
+intersection,345,P084,Skyway,4
+intersection,345,P094,Neal Rd,4
+intersection,345,P095,Neal Rd,4
+intersection,345,P096,Neal Rd,5
+intersection,360,P004,Pentz Rd,3
+intersection,360,P005,Pentz Rd,3
+intersection,360,P047,Pearson Rd,4
+intersection,360,P048,Pearson Rd,4
+intersection,360,P049,Pearson Rd,4
+intersection,360,P054,Clark Rd,1
+intersection,360,P055,Clark Rd,1
+intersection,360,P059,Clark Rd,1
+intersection,360,P060,Clark Rd,2
+intersection,360,P061,Clark Rd,3
+intersection,360,P062,Clark Rd,3
+intersection,360,P063,Clark Rd,3
+intersection,360,P064,Clark Rd,3
+intersection,360,P078,Skyway,5
+intersection,360,P084,Skyway,4
+intersection,360,P085,Skyway,4
+intersection,360,P095,Neal Rd,5
+intersection,360,P096,Neal Rd,5
+intersection,375,P061,Clark Rd,2
+intersection,375,P062,Clark Rd,3
+intersection,375,P063,Clark Rd,3
+intersection,375,P082,Skyway,4
+intersection,375,P084,Skyway,4
+intersection,375,P085,Skyway,4
+intersection,375,P086,Skyway,4
+intersection,390,P054,Clark Rd,2
+intersection,390,P061,Clark Rd,3
+intersection,390,P062,Clark Rd,3
+intersection,390,P063,Clark Rd,3
+intersection,390,P064,Clark Rd,2
+intersection,390,P079,Skyway,1
+intersection,405,P049,Pearson Rd,2
+intersection,405,P064,Clark Rd,2
+intersection,405,P079,Skyway,1
+intersection,405,P080,Skyway,1
+intersection,405,P083,Skyway,1
+intersection,405,P084,Skyway,2
+intersection,405,P085,Skyway,2
+intersection,405,P086,Skyway,3
+intersection,405,P096,Neal Rd,1
+intersection,420,P049,Pearson Rd,1
+intersection,420,P064,Clark Rd,2
+intersection,420,P084,Skyway,1
+intersection,420,P085,Skyway,2
+intersection,420,P086,Skyway,3
+intersection,420,P087,Skyway,2
+intersection,435,P005,Pentz Rd,3
+intersection,435,P024,Bille Rd,1
+intersection,435,P049,Pearson Rd,1
+intersection,435,P084,Skyway,1
+intersection,450,P045,Pearson Rd,1
+intersection,450,P061,Clark Rd,2
+intersection,450,P062,Clark Rd,3
+intersection,450,P063,Clark Rd,3
+intersection,450,P064,Clark Rd,2
+intersection,450,P081,Skyway,1
+intersection,450,P086,Skyway,3
+segment,30,PEARSON_09,Pearson Rd,1
+segment,30,PEARSON_10,Pearson Rd,1
+segment,75,PEARSON_01,Pearson Rd,2
+segment,75,PENTZ_09,Pentz Rd,2
+segment,75,PENTZ_10,Pentz Rd,2
+segment,90,PENTZ_05,Pentz Rd,1
+segment,90,PENTZ_06,Pentz Rd,1
+segment,90,PENTZ_08,Pentz Rd,1
+segment,90,PENTZ_09,Pentz Rd,1
+segment,90,SKYWAY_04,Skyway,1
+segment,90,SKYWAY_05,Skyway,1
+segment,90,SKYWAY_06,Skyway,1
+segment,90,SKYWAY_07,Skyway,1
+segment,90,SKYWAY_08,Skyway,1
+segment,90,SKYWAY_09,Skyway,1
+segment,90,SKYWAY_10,Skyway,1
+segment,90,SKYWAY_11,Skyway,1
+segment,90,SKYWAY_12,Skyway,1
+segment,90,SKYWAY_13,Skyway,1
+segment,90,SKYWAY_14,Skyway,1
+segment,90,SKYWAY_15,Skyway,1
+segment,90,SKYWAY_16,Skyway,1
+segment,105,CLARK_02,Clark Rd,4
+segment,105,CLARK_03,Clark Rd,4
+segment,105,CLARK_04,Clark Rd,4
+segment,105,CLARK_05,Clark Rd,1
+segment,105,CLARK_06,Clark Rd,4
+segment,105,CLARK_07,Clark Rd,4
+segment,105,CLARK_08,Clark Rd,4
+segment,105,CLARK_11,Clark Rd,2
+segment,105,CLARK_12,Clark Rd,2
+segment,105,CLARK_13,Clark Rd,2
+segment,105,PENTZ_01,Pentz Rd,1
+segment,105,PENTZ_02,Pentz Rd,1
+segment,105,PENTZ_03,Pentz Rd,1
+segment,105,PENTZ_04,Pentz Rd,2
+segment,105,PENTZ_05,Pentz Rd,4
+segment,105,PENTZ_06,Pentz Rd,4
+segment,105,PENTZ_07,Pentz Rd,2
+segment,105,PENTZ_08,Pentz Rd,2
+segment,105,WAGSTAFF_01,Wagstaff Rd,2
+segment,120,BILLE_03,Bille Rd,4
+segment,120,BILLE_04,Bille Rd,4
+segment,120,BILLE_05,Bille Rd,4
+segment,120,BILLE_06,Bille Rd,4
+segment,120,BILLE_07,Bille Rd,4
+segment,120,CLARK_01,Clark Rd,2
+segment,120,CLARK_02,Clark Rd,4
+segment,120,CLARK_03,Clark Rd,4
+segment,120,CLARK_04,Clark Rd,4
+segment,120,CLARK_05,Clark Rd,4
+segment,120,CLARK_06,Clark Rd,4
+segment,120,CLARK_07,Clark Rd,4
+segment,120,CLARK_08,Clark Rd,4
+segment,120,CLARK_09,Clark Rd,4
+segment,120,CLARK_10,Clark Rd,4
+segment,120,ELLIOTT_02,Elliott Rd,4
+segment,120,ELLIOTT_03,Elliott Rd,4
+segment,120,PEARSON_01,Pearson Rd,2
+segment,120,PEARSON_02,Pearson Rd,2
+segment,120,PEARSON_03,Pearson Rd,2
+segment,120,PEARSON_04,Pearson Rd,2
+segment,120,PEARSON_05,Pearson Rd,2
+segment,120,PEARSON_06,Pearson Rd,2
+segment,120,PEARSON_07,Pearson Rd,2
+segment,120,PEARSON_08,Pearson Rd,2
+segment,120,PEARSON_09,Pearson Rd,2
+segment,120,PENTZ_03,Pentz Rd,2
+segment,120,PENTZ_04,Pentz Rd,2
+segment,120,PENTZ_05,Pentz Rd,4
+segment,120,PENTZ_06,Pentz Rd,4
+segment,120,PENTZ_07,Pentz Rd,2
+segment,120,PENTZ_08,Pentz Rd,3
+segment,120,PENTZ_09,Pentz Rd,3
+segment,120,PENTZ_10,Pentz Rd,2
+segment,120,PENTZ_11,Pentz Rd,1
+segment,120,SKYWAY_04,Skyway,4
+segment,120,SKYWAY_05,Skyway,5
+segment,120,SKYWAY_06,Skyway,5
+segment,120,SKYWAY_09,Skyway,2
+segment,120,SKYWAY_10,Skyway,2
+segment,120,WAGSTAFF_01,Wagstaff Rd,4
+segment,120,WAGSTAFF_02,Wagstaff Rd,4
+segment,120,WAGSTAFF_03,Wagstaff Rd,2
+segment,135,BILLE_01,Bille Rd,4
+segment,135,BILLE_02,Bille Rd,4
+segment,135,BILLE_03,Bille Rd,4
+segment,135,BILLE_04,Bille Rd,4
+segment,135,BILLE_05,Bille Rd,4
+segment,135,BILLE_06,Bille Rd,4
+segment,135,BILLE_07,Bille Rd,4
+segment,135,CLARK_01,Clark Rd,4
+segment,135,CLARK_02,Clark Rd,2
+segment,135,CLARK_03,Clark Rd,4
+segment,135,CLARK_04,Clark Rd,4
+segment,135,CLARK_05,Clark Rd,4
+segment,135,CLARK_06,Clark Rd,4
+segment,135,CLARK_07,Clark Rd,4
+segment,135,CLARK_08,Clark Rd,4
+segment,135,CLARK_09,Clark Rd,4
+segment,135,CLARK_10,Clark Rd,4
+segment,135,ELLIOTT_02,Elliott Rd,4
+segment,135,ELLIOTT_03,Elliott Rd,4
+segment,135,NEAL_01,Neal Rd,2
+segment,135,PEARSON_01,Pearson Rd,4
+segment,135,PEARSON_02,Pearson Rd,4
+segment,135,PEARSON_03,Pearson Rd,4
+segment,135,PEARSON_04,Pearson Rd,4
+segment,135,PEARSON_05,Pearson Rd,4
+segment,135,PEARSON_07,Pearson Rd,4
+segment,135,PEARSON_08,Pearson Rd,4
+segment,135,PENTZ_03,Pentz Rd,4
+segment,135,PENTZ_04,Pentz Rd,5
+segment,135,PENTZ_05,Pentz Rd,5
+segment,135,PENTZ_06,Pentz Rd,4
+segment,135,PENTZ_07,Pentz Rd,4
+segment,135,PENTZ_08,Pentz Rd,5
+segment,135,PENTZ_09,Pentz Rd,5
+segment,135,PENTZ_10,Pentz Rd,4
+segment,135,PENTZ_11,Pentz Rd,2
+segment,135,SKYWAY_14,Skyway,2
+segment,135,SKYWAY_15,Skyway,2
+segment,135,WAGSTAFF_01,Wagstaff Rd,4
+segment,135,WAGSTAFF_02,Wagstaff Rd,4
+segment,135,WAGSTAFF_03,Wagstaff Rd,2
+segment,150,BILLE_01,Bille Rd,4
+segment,150,BILLE_02,Bille Rd,4
+segment,150,BILLE_03,Bille Rd,4
+segment,150,BILLE_04,Bille Rd,4
+segment,150,BILLE_05,Bille Rd,4
+segment,150,BILLE_06,Bille Rd,4
+segment,150,BILLE_07,Bille Rd,4
+segment,150,CLARK_01,Clark Rd,4
+segment,150,CLARK_02,Clark Rd,4
+segment,150,CLARK_03,Clark Rd,4
+segment,150,CLARK_04,Clark Rd,4
+segment,150,CLARK_05,Clark Rd,4
+segment,150,CLARK_08,Clark Rd,4
+segment,150,CLARK_09,Clark Rd,4
+segment,150,CLARK_10,Clark Rd,2
+segment,150,CLARK_11,Clark Rd,2
+segment,150,ELLIOTT_02,Elliott Rd,4
+segment,150,ELLIOTT_03,Elliott Rd,4
+segment,150,ELLIOTT_04,Elliott Rd,4
+segment,150,FOSTER_01,Foster Rd,2
+segment,150,FOSTER_02,Foster Rd,2
+segment,150,PEARSON_01,Pearson Rd,4
+segment,150,PEARSON_02,Pearson Rd,4
+segment,150,PEARSON_03,Pearson Rd,4
+segment,150,PEARSON_04,Pearson Rd,4
+segment,150,PEARSON_05,Pearson Rd,4
+segment,150,PEARSON_07,Pearson Rd,4
+segment,150,PEARSON_08,Pearson Rd,4
+segment,150,PEARSON_09,Pearson Rd,2
+segment,150,PEARSON_10,Pearson Rd,2
+segment,150,PENTZ_01,Pentz Rd,4
+segment,150,PENTZ_02,Pentz Rd,4
+segment,150,PENTZ_03,Pentz Rd,4
+segment,150,PENTZ_04,Pentz Rd,5
+segment,150,PENTZ_05,Pentz Rd,5
+segment,150,PENTZ_06,Pentz Rd,5
+segment,150,PENTZ_07,Pentz Rd,4
+segment,150,PENTZ_08,Pentz Rd,5
+segment,150,PENTZ_09,Pentz Rd,5
+segment,150,PENTZ_10,Pentz Rd,4
+segment,150,PENTZ_11,Pentz Rd,4
+segment,150,SKYWAY_04,Skyway,4
+segment,150,SKYWAY_05,Skyway,4
+segment,150,SKYWAY_09,Skyway,4
+segment,150,SKYWAY_10,Skyway,4
+segment,150,SKYWAY_11,Skyway,4
+segment,150,SKYWAY_12,Skyway,4
+segment,150,SKYWAY_13,Skyway,4
+segment,150,SKYWAY_14,Skyway,2
+segment,150,SKYWAY_15,Skyway,2
+segment,150,SKYWAY_16,Skyway,2
+segment,150,WAGSTAFF_01,Wagstaff Rd,5
+segment,150,WAGSTAFF_02,Wagstaff Rd,4
+segment,150,WAGSTAFF_03,Wagstaff Rd,4
+segment,150,WAGSTAFF_04,Wagstaff Rd,4
+segment,165,BILLE_01,Bille Rd,4
+segment,165,BILLE_02,Bille Rd,4
+segment,165,BILLE_03,Bille Rd,4
+segment,165,BILLE_04,Bille Rd,4
+segment,165,BILLE_05,Bille Rd,4
+segment,165,BILLE_06,Bille Rd,4
+segment,165,BILLE_07,Bille Rd,4
+segment,165,CLARK_01,Clark Rd,4
+segment,165,CLARK_02,Clark Rd,2
+segment,165,CLARK_03,Clark Rd,4
+segment,165,CLARK_04,Clark Rd,4
+segment,165,CLARK_05,Clark Rd,4
+segment,165,CLARK_06,Clark Rd,4
+segment,165,ELLIOTT_01,Elliott Rd,4
+segment,165,ELLIOTT_02,Elliott Rd,4
+segment,165,ELLIOTT_03,Elliott Rd,4
+segment,165,NEAL_01,Neal Rd,1
+segment,165,NEAL_02,Neal Rd,1
+segment,165,PEARSON_01,Pearson Rd,4
+segment,165,PEARSON_02,Pearson Rd,4
+segment,165,PEARSON_03,Pearson Rd,4
+segment,165,PEARSON_04,Pearson Rd,4
+segment,165,PEARSON_05,Pearson Rd,4
+segment,165,PENTZ_01,Pentz Rd,4
+segment,165,PENTZ_02,Pentz Rd,4
+segment,165,PENTZ_03,Pentz Rd,1
+segment,165,PENTZ_04,Pentz Rd,3
+segment,165,PENTZ_05,Pentz Rd,5
+segment,165,PENTZ_06,Pentz Rd,5
+segment,165,PENTZ_07,Pentz Rd,5
+segment,165,PENTZ_08,Pentz Rd,5
+segment,165,PENTZ_09,Pentz Rd,4
+segment,165,PENTZ_10,Pentz Rd,4
+segment,165,PENTZ_11,Pentz Rd,4
+segment,165,SKYWAY_04,Skyway,4
+segment,165,SKYWAY_05,Skyway,4
+segment,165,SKYWAY_06,Skyway,3
+segment,165,SKYWAY_08,Skyway,4
+segment,165,SKYWAY_09,Skyway,4
+segment,165,SKYWAY_10,Skyway,4
+segment,165,SKYWAY_11,Skyway,4
+segment,165,SKYWAY_12,Skyway,4
+segment,165,WAGSTAFF_01,Wagstaff Rd,5
+segment,165,WAGSTAFF_02,Wagstaff Rd,4
+segment,165,WAGSTAFF_03,Wagstaff Rd,4
+segment,165,WAGSTAFF_04,Wagstaff Rd,4
+segment,180,BILLE_01,Bille Rd,5
+segment,180,BILLE_02,Bille Rd,4
+segment,180,BILLE_03,Bille Rd,4
+segment,180,BILLE_04,Bille Rd,4
+segment,180,BILLE_05,Bille Rd,4
+segment,180,BILLE_06,Bille Rd,4
+segment,180,BILLE_07,Bille Rd,4
+segment,180,CLARK_01,Clark Rd,4
+segment,180,CLARK_02,Clark Rd,2
+segment,180,CLARK_03,Clark Rd,4
+segment,180,CLARK_04,Clark Rd,4
+segment,180,CLARK_05,Clark Rd,4
+segment,180,CLARK_06,Clark Rd,4
+segment,180,CLARK_07,Clark Rd,4
+segment,180,CLARK_08,Clark Rd,4
+segment,180,CLARK_09,Clark Rd,4
+segment,180,CLARK_10,Clark Rd,4
+segment,180,PEARSON_01,Pearson Rd,5
+segment,180,PEARSON_02,Pearson Rd,5
+segment,180,PEARSON_03,Pearson Rd,5
+segment,180,PEARSON_04,Pearson Rd,5
+segment,180,PEARSON_05,Pearson Rd,4
+segment,180,PEARSON_07,Pearson Rd,4
+segment,180,PEARSON_08,Pearson Rd,4
+segment,180,PEARSON_09,Pearson Rd,2
+segment,180,PEARSON_10,Pearson Rd,2
+segment,180,PENTZ_01,Pentz Rd,4
+segment,180,PENTZ_02,Pentz Rd,4
+segment,180,PENTZ_03,Pentz Rd,1
+segment,180,PENTZ_04,Pentz Rd,3
+segment,180,PENTZ_05,Pentz Rd,3
+segment,180,PENTZ_06,Pentz Rd,5
+segment,180,PENTZ_07,Pentz Rd,5
+segment,180,PENTZ_08,Pentz Rd,5
+segment,180,PENTZ_09,Pentz Rd,3
+segment,180,PENTZ_10,Pentz Rd,4
+segment,180,PENTZ_11,Pentz Rd,4
+segment,180,SKYWAY_04,Skyway,4
+segment,180,SKYWAY_05,Skyway,5
+segment,180,SKYWAY_06,Skyway,5
+segment,180,SKYWAY_07,Skyway,5
+segment,180,SKYWAY_08,Skyway,5
+segment,180,SKYWAY_09,Skyway,4
+segment,180,SKYWAY_10,Skyway,4
+segment,180,SKYWAY_11,Skyway,4
+segment,180,SKYWAY_12,Skyway,4
+segment,180,SKYWAY_13,Skyway,4
+segment,180,SKYWAY_14,Skyway,4
+segment,180,SKYWAY_15,Skyway,2
+segment,180,SKYWAY_16,Skyway,2
+segment,180,WAGSTAFF_01,Wagstaff Rd,4
+segment,180,WAGSTAFF_02,Wagstaff Rd,4
+segment,180,WAGSTAFF_03,Wagstaff Rd,4
+segment,180,WAGSTAFF_04,Wagstaff Rd,4
+segment,195,BILLE_01,Bille Rd,5
+segment,195,BILLE_02,Bille Rd,5
+segment,195,CLARK_01,Clark Rd,4
+segment,195,CLARK_02,Clark Rd,2
+segment,195,CLARK_03,Clark Rd,4
+segment,195,CLARK_04,Clark Rd,4
+segment,195,CLARK_05,Clark Rd,4
+segment,195,CLARK_06,Clark Rd,4
+segment,195,CLARK_07,Clark Rd,4
+segment,195,CLARK_08,Clark Rd,4
+segment,195,CLARK_09,Clark Rd,4
+segment,195,CLARK_10,Clark Rd,4
+segment,195,CLARK_11,Clark Rd,2
+segment,195,CLARK_12,Clark Rd,2
+segment,195,CLARK_13,Clark Rd,2
+segment,195,ELLIOTT_02,Elliott Rd,4
+segment,195,ELLIOTT_03,Elliott Rd,4
+segment,195,ELLIOTT_04,Elliott Rd,4
+segment,195,PEARSON_01,Pearson Rd,5
+segment,195,PEARSON_02,Pearson Rd,5
+segment,195,PEARSON_03,Pearson Rd,5
+segment,195,PEARSON_04,Pearson Rd,5
+segment,195,PEARSON_05,Pearson Rd,4
+segment,195,PEARSON_06,Pearson Rd,4
+segment,195,PEARSON_07,Pearson Rd,4
+segment,195,PEARSON_08,Pearson Rd,4
+segment,195,PEARSON_09,Pearson Rd,2
+segment,195,PEARSON_10,Pearson Rd,2
+segment,195,PENTZ_01,Pentz Rd,4
+segment,195,PENTZ_02,Pentz Rd,1
+segment,195,PENTZ_06,Pentz Rd,5
+segment,195,PENTZ_07,Pentz Rd,5
+segment,195,PENTZ_08,Pentz Rd,5
+segment,195,PENTZ_09,Pentz Rd,5
+segment,195,PENTZ_10,Pentz Rd,5
+segment,195,PENTZ_11,Pentz Rd,4
+segment,195,SKYWAY_04,Skyway,4
+segment,195,SKYWAY_05,Skyway,5
+segment,195,SKYWAY_06,Skyway,5
+segment,195,SKYWAY_08,Skyway,4
+segment,195,SKYWAY_09,Skyway,4
+segment,195,SKYWAY_10,Skyway,4
+segment,195,SKYWAY_12,Skyway,4
+segment,195,SKYWAY_13,Skyway,4
+segment,195,SKYWAY_14,Skyway,4
+segment,195,SKYWAY_15,Skyway,4
+segment,195,WAGSTAFF_01,Wagstaff Rd,4
+segment,195,WAGSTAFF_02,Wagstaff Rd,5
+segment,195,WAGSTAFF_03,Wagstaff Rd,5
+segment,195,WAGSTAFF_04,Wagstaff Rd,4
+segment,210,BILLE_01,Bille Rd,5
+segment,210,CLARK_01,Clark Rd,4
+segment,210,CLARK_02,Clark Rd,2
+segment,210,CLARK_03,Clark Rd,4
+segment,210,CLARK_04,Clark Rd,4
+segment,210,CLARK_05,Clark Rd,4
+segment,210,CLARK_06,Clark Rd,4
+segment,210,CLARK_07,Clark Rd,4
+segment,210,CLARK_08,Clark Rd,4
+segment,210,CLARK_09,Clark Rd,4
+segment,210,CLARK_10,Clark Rd,2
+segment,210,CLARK_11,Clark Rd,3
+segment,210,CLARK_12,Clark Rd,3
+segment,210,CLARK_13,Clark Rd,3
+segment,210,ELLIOTT_02,Elliott Rd,4
+segment,210,ELLIOTT_03,Elliott Rd,4
+segment,210,ELLIOTT_04,Elliott Rd,4
+segment,210,NEAL_01,Neal Rd,2
+segment,210,NEAL_02,Neal Rd,2
+segment,210,PEARSON_01,Pearson Rd,5
+segment,210,PEARSON_02,Pearson Rd,5
+segment,210,PEARSON_03,Pearson Rd,5
+segment,210,PEARSON_04,Pearson Rd,5
+segment,210,PEARSON_05,Pearson Rd,4
+segment,210,PEARSON_06,Pearson Rd,4
+segment,210,PEARSON_07,Pearson Rd,4
+segment,210,PEARSON_08,Pearson Rd,4
+segment,210,PEARSON_09,Pearson Rd,4
+segment,210,PEARSON_10,Pearson Rd,4
+segment,210,PENTZ_01,Pentz Rd,4
+segment,210,PENTZ_05,Pentz Rd,3
+segment,210,PENTZ_06,Pentz Rd,5
+segment,210,PENTZ_07,Pentz Rd,5
+segment,210,PENTZ_08,Pentz Rd,3
+segment,210,PENTZ_09,Pentz Rd,3
+segment,210,PENTZ_10,Pentz Rd,3
+segment,210,SKYWAY_04,Skyway,4
+segment,210,SKYWAY_05,Skyway,5
+segment,210,SKYWAY_06,Skyway,5
+segment,210,SKYWAY_07,Skyway,5
+segment,210,SKYWAY_08,Skyway,5
+segment,210,SKYWAY_09,Skyway,4
+segment,210,SKYWAY_10,Skyway,4
+segment,210,SKYWAY_11,Skyway,4
+segment,210,SKYWAY_12,Skyway,4
+segment,210,SKYWAY_13,Skyway,4
+segment,210,SKYWAY_14,Skyway,4
+segment,210,SKYWAY_15,Skyway,4
+segment,210,SKYWAY_16,Skyway,4
+segment,210,WAGSTAFF_01,Wagstaff Rd,4
+segment,210,WAGSTAFF_02,Wagstaff Rd,5
+segment,210,WAGSTAFF_03,Wagstaff Rd,5
+segment,210,WAGSTAFF_04,Wagstaff Rd,4
+segment,225,BILLE_01,Bille Rd,5
+segment,225,BILLE_04,Bille Rd,4
+segment,225,BILLE_05,Bille Rd,4
+segment,225,BILLE_06,Bille Rd,4
+segment,225,BILLE_07,Bille Rd,4
+segment,225,CLARK_01,Clark Rd,4
+segment,225,CLARK_02,Clark Rd,2
+segment,225,CLARK_07,Clark Rd,4
+segment,225,CLARK_08,Clark Rd,4
+segment,225,CLARK_09,Clark Rd,4
+segment,225,CLARK_11,Clark Rd,3
+segment,225,CLARK_12,Clark Rd,3
+segment,225,CLARK_13,Clark Rd,3
+segment,225,ELLIOTT_04,Elliott Rd,4
+segment,225,FOSTER_01,Foster Rd,2
+segment,225,FOSTER_02,Foster Rd,4
+segment,225,NEAL_01,Neal Rd,4
+segment,225,NEAL_02,Neal Rd,4
+segment,225,PEARSON_01,Pearson Rd,3
+segment,225,PEARSON_02,Pearson Rd,5
+segment,225,PEARSON_03,Pearson Rd,5
+segment,225,PEARSON_04,Pearson Rd,5
+segment,225,PEARSON_05,Pearson Rd,4
+segment,225,PEARSON_06,Pearson Rd,4
+segment,225,PEARSON_07,Pearson Rd,4
+segment,225,PEARSON_08,Pearson Rd,4
+segment,225,PEARSON_09,Pearson Rd,4
+segment,225,PEARSON_10,Pearson Rd,4
+segment,225,PENTZ_01,Pentz Rd,4
+segment,225,PENTZ_06,Pentz Rd,5
+segment,225,PENTZ_07,Pentz Rd,5
+segment,225,PENTZ_08,Pentz Rd,3
+segment,225,PENTZ_09,Pentz Rd,3
+segment,225,PENTZ_10,Pentz Rd,3
+segment,225,SKYWAY_04,Skyway,4
+segment,225,SKYWAY_05,Skyway,4
+segment,225,SKYWAY_08,Skyway,4
+segment,225,SKYWAY_09,Skyway,4
+segment,225,SKYWAY_10,Skyway,4
+segment,225,SKYWAY_11,Skyway,4
+segment,225,SKYWAY_12,Skyway,4
+segment,225,SKYWAY_13,Skyway,4
+segment,225,SKYWAY_14,Skyway,4
+segment,225,SKYWAY_15,Skyway,5
+segment,225,SKYWAY_16,Skyway,5
+segment,225,WAGSTAFF_01,Wagstaff Rd,2
+segment,225,WAGSTAFF_02,Wagstaff Rd,3
+segment,225,WAGSTAFF_03,Wagstaff Rd,4
+segment,225,WAGSTAFF_04,Wagstaff Rd,4
+segment,240,BILLE_01,Bille Rd,5
+segment,240,BILLE_05,Bille Rd,4
+segment,240,BILLE_06,Bille Rd,4
+segment,240,BILLE_07,Bille Rd,4
+segment,240,BILLE_08,Bille Rd,4
+segment,240,CLARK_01,Clark Rd,4
+segment,240,CLARK_02,Clark Rd,2
+segment,240,CLARK_03,Clark Rd,1
+segment,240,CLARK_04,Clark Rd,1
+segment,240,CLARK_05,Clark Rd,4
+segment,240,CLARK_06,Clark Rd,4
+segment,240,CLARK_07,Clark Rd,4
+segment,240,CLARK_08,Clark Rd,4
+segment,240,FOSTER_01,Foster Rd,4
+segment,240,FOSTER_02,Foster Rd,4
+segment,240,NEAL_01,Neal Rd,4
+segment,240,NEAL_02,Neal Rd,4
+segment,240,PEARSON_01,Pearson Rd,3
+segment,240,PEARSON_02,Pearson Rd,3
+segment,240,PEARSON_04,Pearson Rd,4
+segment,240,PEARSON_05,Pearson Rd,4
+segment,240,PEARSON_06,Pearson Rd,4
+segment,240,PEARSON_07,Pearson Rd,4
+segment,240,PEARSON_08,Pearson Rd,4
+segment,240,PEARSON_09,Pearson Rd,4
+segment,240,PEARSON_10,Pearson Rd,4
+segment,240,PENTZ_01,Pentz Rd,4
+segment,240,PENTZ_06,Pentz Rd,5
+segment,240,PENTZ_07,Pentz Rd,5
+segment,240,PENTZ_08,Pentz Rd,3
+segment,240,PENTZ_09,Pentz Rd,3
+segment,240,PENTZ_10,Pentz Rd,3
+segment,240,PENTZ_11,Pentz Rd,3
+segment,240,SKYWAY_04,Skyway,4
+segment,240,SKYWAY_05,Skyway,4
+segment,240,SKYWAY_07,Skyway,5
+segment,240,SKYWAY_08,Skyway,5
+segment,240,SKYWAY_09,Skyway,4
+segment,240,SKYWAY_10,Skyway,4
+segment,240,SKYWAY_15,Skyway,5
+segment,240,SKYWAY_16,Skyway,5
+segment,240,WAGSTAFF_01,Wagstaff Rd,1
+segment,240,WAGSTAFF_02,Wagstaff Rd,1
+segment,255,BILLE_01,Bille Rd,4
+segment,255,BILLE_03,Bille Rd,1
+segment,255,BILLE_04,Bille Rd,1
+segment,255,BILLE_05,Bille Rd,4
+segment,255,BILLE_06,Bille Rd,4
+segment,255,BILLE_07,Bille Rd,4
+segment,255,BILLE_08,Bille Rd,4
+segment,255,CLARK_01,Clark Rd,4
+segment,255,CLARK_02,Clark Rd,2
+segment,255,CLARK_03,Clark Rd,1
+segment,255,CLARK_04,Clark Rd,1
+segment,255,CLARK_05,Clark Rd,4
+segment,255,CLARK_06,Clark Rd,4
+segment,255,CLARK_07,Clark Rd,4
+segment,255,CLARK_08,Clark Rd,4
+segment,255,CLARK_09,Clark Rd,4
+segment,255,CLARK_10,Clark Rd,4
+segment,255,CLARK_11,Clark Rd,3
+segment,255,CLARK_12,Clark Rd,3
+segment,255,CLARK_13,Clark Rd,3
+segment,255,ELLIOTT_02,Elliott Rd,4
+segment,255,ELLIOTT_03,Elliott Rd,4
+segment,255,ELLIOTT_04,Elliott Rd,4
+segment,255,FOSTER_01,Foster Rd,4
+segment,255,FOSTER_02,Foster Rd,4
+segment,255,NEAL_01,Neal Rd,2
+segment,255,NEAL_02,Neal Rd,4
+segment,255,PEARSON_01,Pearson Rd,3
+segment,255,PEARSON_02,Pearson Rd,3
+segment,255,PEARSON_03,Pearson Rd,3
+segment,255,PEARSON_04,Pearson Rd,3
+segment,255,PEARSON_05,Pearson Rd,4
+segment,255,PEARSON_06,Pearson Rd,4
+segment,255,PEARSON_07,Pearson Rd,4
+segment,255,PEARSON_08,Pearson Rd,4
+segment,255,PEARSON_09,Pearson Rd,4
+segment,255,PENTZ_01,Pentz Rd,4
+segment,255,PENTZ_06,Pentz Rd,4
+segment,255,PENTZ_07,Pentz Rd,4
+segment,255,PENTZ_08,Pentz Rd,3
+segment,255,PENTZ_09,Pentz Rd,3
+segment,255,PENTZ_10,Pentz Rd,3
+segment,255,PENTZ_11,Pentz Rd,3
+segment,255,SKYWAY_04,Skyway,4
+segment,255,SKYWAY_08,Skyway,4
+segment,255,SKYWAY_09,Skyway,4
+segment,255,SKYWAY_11,Skyway,4
+segment,255,SKYWAY_12,Skyway,4
+segment,255,SKYWAY_13,Skyway,4
+segment,255,SKYWAY_14,Skyway,4
+segment,255,SKYWAY_15,Skyway,5
+segment,255,SKYWAY_16,Skyway,5
+segment,255,WAGSTAFF_01,Wagstaff Rd,1
+segment,255,WAGSTAFF_02,Wagstaff Rd,1
+segment,255,WAGSTAFF_03,Wagstaff Rd,1
+segment,255,WAGSTAFF_04,Wagstaff Rd,1
+segment,270,BILLE_01,Bille Rd,4
+segment,270,BILLE_05,Bille Rd,4
+segment,270,BILLE_06,Bille Rd,4
+segment,270,BILLE_07,Bille Rd,4
+segment,270,BILLE_08,Bille Rd,4
+segment,270,BILLE_09,Bille Rd,4
+segment,270,CLARK_01,Clark Rd,4
+segment,270,CLARK_02,Clark Rd,4
+segment,270,CLARK_03,Clark Rd,1
+segment,270,CLARK_04,Clark Rd,1
+segment,270,CLARK_05,Clark Rd,1
+segment,270,CLARK_06,Clark Rd,4
+segment,270,CLARK_07,Clark Rd,4
+segment,270,CLARK_08,Clark Rd,4
+segment,270,CLARK_09,Clark Rd,4
+segment,270,CLARK_10,Clark Rd,4
+segment,270,CLARK_11,Clark Rd,3
+segment,270,CLARK_12,Clark Rd,3
+segment,270,CLARK_13,Clark Rd,3
+segment,270,ELLIOTT_02,Elliott Rd,4
+segment,270,ELLIOTT_03,Elliott Rd,4
+segment,270,ELLIOTT_04,Elliott Rd,4
+segment,270,FOSTER_02,Foster Rd,4
+segment,270,NEAL_01,Neal Rd,4
+segment,270,NEAL_02,Neal Rd,4
+segment,270,PEARSON_05,Pearson Rd,1
+segment,270,PEARSON_06,Pearson Rd,4
+segment,270,PEARSON_07,Pearson Rd,4
+segment,270,PEARSON_08,Pearson Rd,4
+segment,270,PEARSON_09,Pearson Rd,4
+segment,270,PEARSON_10,Pearson Rd,4
+segment,270,PENTZ_01,Pentz Rd,4
+segment,270,PENTZ_04,Pentz Rd,3
+segment,270,PENTZ_05,Pentz Rd,3
+segment,270,PENTZ_06,Pentz Rd,4
+segment,270,PENTZ_07,Pentz Rd,4
+segment,270,PENTZ_08,Pentz Rd,3
+segment,270,SKYWAY_04,Skyway,4
+segment,270,SKYWAY_08,Skyway,4
+segment,270,SKYWAY_09,Skyway,4
+segment,270,SKYWAY_10,Skyway,4
+segment,270,SKYWAY_12,Skyway,4
+segment,270,SKYWAY_13,Skyway,4
+segment,270,SKYWAY_14,Skyway,4
+segment,270,SKYWAY_15,Skyway,5
+segment,270,SKYWAY_16,Skyway,5
+segment,270,WAGSTAFF_01,Wagstaff Rd,1
+segment,270,WAGSTAFF_02,Wagstaff Rd,1
+segment,270,WAGSTAFF_03,Wagstaff Rd,1
+segment,270,WAGSTAFF_04,Wagstaff Rd,1
+segment,285,BILLE_01,Bille Rd,4
+segment,285,BILLE_03,Bille Rd,1
+segment,285,BILLE_04,Bille Rd,4
+segment,285,BILLE_05,Bille Rd,4
+segment,285,BILLE_06,Bille Rd,4
+segment,285,BILLE_07,Bille Rd,4
+segment,285,BILLE_08,Bille Rd,4
+segment,285,BILLE_09,Bille Rd,4
+segment,285,CLARK_01,Clark Rd,4
+segment,285,CLARK_02,Clark Rd,2
+segment,285,CLARK_06,Clark Rd,1
+segment,285,CLARK_07,Clark Rd,1
+segment,285,CLARK_08,Clark Rd,1
+segment,285,CLARK_11,Clark Rd,4
+segment,285,CLARK_12,Clark Rd,4
+segment,285,ELLIOTT_02,Elliott Rd,1
+segment,285,ELLIOTT_03,Elliott Rd,1
+segment,285,ELLIOTT_04,Elliott Rd,4
+segment,285,NEAL_01,Neal Rd,4
+segment,285,NEAL_02,Neal Rd,4
+segment,285,PEARSON_05,Pearson Rd,1
+segment,285,PEARSON_06,Pearson Rd,1
+segment,285,PENTZ_01,Pentz Rd,1
+segment,285,PENTZ_06,Pentz Rd,4
+segment,285,PENTZ_07,Pentz Rd,4
+segment,285,PENTZ_08,Pentz Rd,3
+segment,285,SKYWAY_04,Skyway,1
+segment,285,SKYWAY_07,Skyway,5
+segment,285,SKYWAY_08,Skyway,5
+segment,285,SKYWAY_09,Skyway,4
+segment,285,SKYWAY_10,Skyway,4
+segment,285,SKYWAY_11,Skyway,4
+segment,285,SKYWAY_12,Skyway,4
+segment,285,SKYWAY_13,Skyway,4
+segment,285,SKYWAY_14,Skyway,4
+segment,285,SKYWAY_15,Skyway,4
+segment,285,SKYWAY_16,Skyway,3
+segment,285,WAGSTAFF_01,Wagstaff Rd,2
+segment,285,WAGSTAFF_02,Wagstaff Rd,2
+segment,285,WAGSTAFF_03,Wagstaff Rd,2
+segment,300,BILLE_01,Bille Rd,4
+segment,300,BILLE_03,Bille Rd,1
+segment,300,BILLE_04,Bille Rd,1
+segment,300,BILLE_05,Bille Rd,4
+segment,300,BILLE_06,Bille Rd,4
+segment,300,BILLE_07,Bille Rd,4
+segment,300,CLARK_01,Clark Rd,4
+segment,300,CLARK_02,Clark Rd,2
+segment,300,CLARK_03,Clark Rd,1
+segment,300,CLARK_04,Clark Rd,1
+segment,300,CLARK_05,Clark Rd,1
+segment,300,CLARK_06,Clark Rd,1
+segment,300,CLARK_07,Clark Rd,1
+segment,300,CLARK_08,Clark Rd,4
+segment,300,CLARK_09,Clark Rd,4
+segment,300,ELLIOTT_02,Elliott Rd,1
+segment,300,ELLIOTT_03,Elliott Rd,1
+segment,300,ELLIOTT_04,Elliott Rd,1
+segment,300,FOSTER_01,Foster Rd,4
+segment,300,FOSTER_02,Foster Rd,4
+segment,300,NEAL_01,Neal Rd,4
+segment,300,NEAL_02,Neal Rd,4
+segment,300,PEARSON_07,Pearson Rd,4
+segment,300,PEARSON_08,Pearson Rd,4
+segment,300,PEARSON_09,Pearson Rd,4
+segment,300,PEARSON_10,Pearson Rd,4
+segment,300,PENTZ_05,Pentz Rd,3
+segment,300,PENTZ_06,Pentz Rd,4
+segment,300,PENTZ_07,Pentz Rd,4
+segment,300,SKYWAY_05,Skyway,5
+segment,300,SKYWAY_06,Skyway,5
+segment,300,SKYWAY_08,Skyway,4
+segment,300,SKYWAY_09,Skyway,4
+segment,300,SKYWAY_10,Skyway,4
+segment,300,SKYWAY_12,Skyway,4
+segment,300,SKYWAY_13,Skyway,4
+segment,300,SKYWAY_14,Skyway,4
+segment,300,SKYWAY_15,Skyway,4
+segment,300,SKYWAY_16,Skyway,3
+segment,300,WAGSTAFF_01,Wagstaff Rd,1
+segment,300,WAGSTAFF_02,Wagstaff Rd,1
+segment,315,BILLE_01,Bille Rd,4
+segment,315,BILLE_03,Bille Rd,1
+segment,315,BILLE_04,Bille Rd,1
+segment,315,BILLE_05,Bille Rd,1
+segment,315,BILLE_06,Bille Rd,1
+segment,315,CLARK_01,Clark Rd,4
+segment,315,CLARK_03,Clark Rd,1
+segment,315,CLARK_04,Clark Rd,1
+segment,315,CLARK_05,Clark Rd,1
+segment,315,CLARK_08,Clark Rd,2
+segment,315,CLARK_09,Clark Rd,2
+segment,315,NEAL_01,Neal Rd,4
+segment,315,NEAL_02,Neal Rd,4
+segment,315,PEARSON_01,Pearson Rd,3
+segment,315,PEARSON_02,Pearson Rd,3
+segment,315,PEARSON_03,Pearson Rd,3
+segment,315,PEARSON_04,Pearson Rd,3
+segment,315,PEARSON_07,Pearson Rd,2
+segment,315,PEARSON_08,Pearson Rd,4
+segment,315,PEARSON_09,Pearson Rd,4
+segment,315,PEARSON_10,Pearson Rd,4
+segment,315,PENTZ_06,Pentz Rd,4
+segment,315,PENTZ_07,Pentz Rd,4
+segment,315,SKYWAY_09,Skyway,4
+segment,315,SKYWAY_10,Skyway,4
+segment,315,SKYWAY_11,Skyway,4
+segment,315,SKYWAY_12,Skyway,4
+segment,315,SKYWAY_13,Skyway,4
+segment,315,SKYWAY_14,Skyway,4
+segment,315,SKYWAY_15,Skyway,4
+segment,330,BILLE_01,Bille Rd,2
+segment,330,BILLE_03,Bille Rd,1
+segment,330,BILLE_04,Bille Rd,1
+segment,330,BILLE_05,Bille Rd,1
+segment,330,BILLE_06,Bille Rd,1
+segment,330,BILLE_07,Bille Rd,1
+segment,330,CLARK_03,Clark Rd,1
+segment,330,CLARK_04,Clark Rd,1
+segment,330,CLARK_05,Clark Rd,1
+segment,330,CLARK_06,Clark Rd,1
+segment,330,CLARK_08,Clark Rd,1
+segment,330,CLARK_09,Clark Rd,1
+segment,330,NEAL_01,Neal Rd,4
+segment,330,NEAL_02,Neal Rd,5
+segment,330,PEARSON_01,Pearson Rd,3
+segment,330,PEARSON_02,Pearson Rd,3
+segment,330,PEARSON_03,Pearson Rd,3
+segment,330,PEARSON_04,Pearson Rd,3
+segment,330,PEARSON_07,Pearson Rd,1
+segment,330,PEARSON_08,Pearson Rd,4
+segment,330,PEARSON_09,Pearson Rd,4
+segment,330,PEARSON_10,Pearson Rd,4
+segment,330,PENTZ_01,Pentz Rd,1
+segment,330,PENTZ_06,Pentz Rd,2
+segment,330,PENTZ_07,Pentz Rd,2
+segment,330,PENTZ_11,Pentz Rd,3
+segment,330,SKYWAY_04,Skyway,1
+segment,330,SKYWAY_08,Skyway,5
+segment,330,SKYWAY_09,Skyway,5
+segment,330,SKYWAY_10,Skyway,2
+segment,330,SKYWAY_12,Skyway,4
+segment,330,SKYWAY_13,Skyway,4
+segment,330,SKYWAY_14,Skyway,4
+segment,330,SKYWAY_15,Skyway,4
+segment,330,WAGSTAFF_01,Wagstaff Rd,2
+segment,330,WAGSTAFF_02,Wagstaff Rd,2
+segment,345,BILLE_01,Bille Rd,1
+segment,345,BILLE_03,Bille Rd,1
+segment,345,BILLE_04,Bille Rd,1
+segment,345,BILLE_05,Bille Rd,1
+segment,345,BILLE_06,Bille Rd,1
+segment,345,BILLE_07,Bille Rd,1
+segment,345,CLARK_03,Clark Rd,1
+segment,345,CLARK_04,Clark Rd,1
+segment,345,CLARK_05,Clark Rd,1
+segment,345,CLARK_06,Clark Rd,1
+segment,345,CLARK_07,Clark Rd,1
+segment,345,CLARK_08,Clark Rd,1
+segment,345,CLARK_09,Clark Rd,2
+segment,345,CLARK_10,Clark Rd,2
+segment,345,CLARK_11,Clark Rd,3
+segment,345,CLARK_12,Clark Rd,3
+segment,345,CLARK_13,Clark Rd,3
+segment,345,ELLIOTT_04,Elliott Rd,1
+segment,345,NEAL_01,Neal Rd,4
+segment,345,NEAL_02,Neal Rd,5
+segment,345,PEARSON_07,Pearson Rd,1
+segment,345,PEARSON_08,Pearson Rd,4
+segment,345,PEARSON_09,Pearson Rd,4
+segment,345,PEARSON_10,Pearson Rd,4
+segment,345,PENTZ_01,Pentz Rd,1
+segment,345,SKYWAY_06,Skyway,2
+segment,345,SKYWAY_07,Skyway,5
+segment,345,SKYWAY_08,Skyway,5
+segment,345,SKYWAY_09,Skyway,5
+segment,345,SKYWAY_10,Skyway,1
+segment,345,SKYWAY_13,Skyway,4
+segment,345,SKYWAY_14,Skyway,4
+segment,345,WAGSTAFF_01,Wagstaff Rd,1
+segment,345,WAGSTAFF_02,Wagstaff Rd,1
+segment,345,WAGSTAFF_03,Wagstaff Rd,1
+segment,360,CLARK_03,Clark Rd,1
+segment,360,CLARK_04,Clark Rd,1
+segment,360,CLARK_05,Clark Rd,1
+segment,360,CLARK_08,Clark Rd,1
+segment,360,CLARK_09,Clark Rd,2
+segment,360,CLARK_10,Clark Rd,3
+segment,360,CLARK_11,Clark Rd,3
+segment,360,CLARK_12,Clark Rd,3
+segment,360,CLARK_13,Clark Rd,3
+segment,360,NEAL_01,Neal Rd,5
+segment,360,NEAL_02,Neal Rd,5
+segment,360,PEARSON_08,Pearson Rd,4
+segment,360,PEARSON_09,Pearson Rd,4
+segment,360,PEARSON_10,Pearson Rd,4
+segment,360,PENTZ_01,Pentz Rd,3
+segment,360,PENTZ_02,Pentz Rd,3
+segment,360,PENTZ_03,Pentz Rd,3
+segment,360,SKYWAY_07,Skyway,5
+segment,360,SKYWAY_08,Skyway,5
+segment,360,SKYWAY_13,Skyway,4
+segment,360,SKYWAY_14,Skyway,4
+segment,360,SKYWAY_15,Skyway,4
+segment,375,CLARK_10,Clark Rd,2
+segment,375,CLARK_11,Clark Rd,3
+segment,375,CLARK_12,Clark Rd,3
+segment,375,CLARK_13,Clark Rd,3
+segment,375,SKYWAY_11,Skyway,4
+segment,375,SKYWAY_12,Skyway,4
+segment,375,SKYWAY_13,Skyway,4
+segment,375,SKYWAY_14,Skyway,4
+segment,375,SKYWAY_15,Skyway,4
+segment,375,SKYWAY_16,Skyway,4
+segment,390,CLARK_03,Clark Rd,2
+segment,390,CLARK_04,Clark Rd,2
+segment,390,CLARK_10,Clark Rd,3
+segment,390,CLARK_11,Clark Rd,3
+segment,390,CLARK_12,Clark Rd,3
+segment,390,CLARK_13,Clark Rd,3
+segment,390,SKYWAY_08,Skyway,1
+segment,390,SKYWAY_09,Skyway,1
+segment,405,CLARK_13,Clark Rd,2
+segment,405,NEAL_02,Neal Rd,1
+segment,405,PEARSON_10,Pearson Rd,2
+segment,405,PENTZ_05,Pentz Rd,3
+segment,405,PENTZ_06,Pentz Rd,3
+segment,405,SKYWAY_08,Skyway,1
+segment,405,SKYWAY_09,Skyway,1
+segment,405,SKYWAY_10,Skyway,1
+segment,405,SKYWAY_12,Skyway,1
+segment,405,SKYWAY_13,Skyway,2
+segment,405,SKYWAY_14,Skyway,2
+segment,405,SKYWAY_15,Skyway,3
+segment,405,SKYWAY_16,Skyway,3
+segment,420,CLARK_13,Clark Rd,2
+segment,420,PEARSON_10,Pearson Rd,1
+segment,420,SKYWAY_13,Skyway,1
+segment,420,SKYWAY_14,Skyway,2
+segment,420,SKYWAY_15,Skyway,3
+segment,420,SKYWAY_16,Skyway,3
+segment,435,BILLE_01,Bille Rd,1
+segment,435,PEARSON_10,Pearson Rd,1
+segment,435,PENTZ_02,Pentz Rd,3
+segment,435,PENTZ_03,Pentz Rd,3
+segment,435,SKYWAY_13,Skyway,1
+segment,435,SKYWAY_14,Skyway,1
+segment,450,CLARK_10,Clark Rd,2
+segment,450,CLARK_11,Clark Rd,3
+segment,450,CLARK_12,Clark Rd,3
+segment,450,CLARK_13,Clark Rd,3
+segment,450,PEARSON_06,Pearson Rd,1
+segment,450,PEARSON_07,Pearson Rd,1
+segment,450,SKYWAY_10,Skyway,1
+segment,450,SKYWAY_11,Skyway,1
+segment,450,SKYWAY_15,Skyway,3
+segment,450,SKYWAY_16,Skyway,3
+corridor,30,Pearson Rd,Pearson Rd,1
+corridor,75,Pearson Rd,Pearson Rd,2
+corridor,75,Pentz Rd,Pentz Rd,2
+corridor,90,Pentz Rd,Pentz Rd,1
+corridor,90,Skyway,Skyway,1
+corridor,105,Clark Rd,Clark Rd,4
+corridor,105,Pentz Rd,Pentz Rd,4
+corridor,105,Wagstaff Rd,Wagstaff Rd,2
+corridor,120,Bille Rd,Bille Rd,4
+corridor,120,Clark Rd,Clark Rd,4
+corridor,120,Elliott Rd,Elliott Rd,4
+corridor,120,Pearson Rd,Pearson Rd,2
+corridor,120,Pentz Rd,Pentz Rd,4
+corridor,120,Skyway,Skyway,5
+corridor,120,Wagstaff Rd,Wagstaff Rd,4
+corridor,135,Bille Rd,Bille Rd,4
+corridor,135,Clark Rd,Clark Rd,4
+corridor,135,Elliott Rd,Elliott Rd,4
+corridor,135,Neal Rd,Neal Rd,2
+corridor,135,Pearson Rd,Pearson Rd,4
+corridor,135,Pentz Rd,Pentz Rd,5
+corridor,135,Skyway,Skyway,2
+corridor,135,Wagstaff Rd,Wagstaff Rd,4
+corridor,150,Bille Rd,Bille Rd,4
+corridor,150,Clark Rd,Clark Rd,4
+corridor,150,Elliott Rd,Elliott Rd,4
+corridor,150,Foster Rd,Foster Rd,2
+corridor,150,Pearson Rd,Pearson Rd,4
+corridor,150,Pentz Rd,Pentz Rd,5
+corridor,150,Wagstaff Rd,Wagstaff Rd,5
+corridor,165,Bille Rd,Bille Rd,4
+corridor,165,Clark Rd,Clark Rd,4
+corridor,165,Elliott Rd,Elliott Rd,4
+corridor,165,Neal Rd,Neal Rd,1
+corridor,165,Pearson Rd,Pearson Rd,4
+corridor,165,Pentz Rd,Pentz Rd,5
+corridor,165,Skyway,Skyway,4
+corridor,165,Wagstaff Rd,Wagstaff Rd,5
+corridor,180,Bille Rd,Bille Rd,5
+corridor,180,Clark Rd,Clark Rd,4
+corridor,180,Pearson Rd,Pearson Rd,5
+corridor,180,Pentz Rd,Pentz Rd,5
+corridor,180,Skyway,Skyway,5
+corridor,180,Wagstaff Rd,Wagstaff Rd,4
+corridor,195,Bille Rd,Bille Rd,5
+corridor,195,Clark Rd,Clark Rd,4
+corridor,195,Elliott Rd,Elliott Rd,4
+corridor,195,Pearson Rd,Pearson Rd,5
+corridor,195,Pentz Rd,Pentz Rd,5
+corridor,195,Skyway,Skyway,5
+corridor,195,Wagstaff Rd,Wagstaff Rd,5
+corridor,210,Clark Rd,Clark Rd,4
+corridor,210,Elliott Rd,Elliott Rd,4
+corridor,210,Neal Rd,Neal Rd,2
+corridor,210,Pearson Rd,Pearson Rd,5
+corridor,210,Pentz Rd,Pentz Rd,5
+corridor,210,Skyway,Skyway,5
+corridor,210,Wagstaff Rd,Wagstaff Rd,5
+corridor,225,Elliott Rd,Elliott Rd,4
+corridor,225,Foster Rd,Foster Rd,4
+corridor,225,Neal Rd,Neal Rd,4
+corridor,225,Pearson Rd,Pearson Rd,5
+corridor,225,Pentz Rd,Pentz Rd,5
+corridor,225,Skyway,Skyway,5
+corridor,225,Wagstaff Rd,Wagstaff Rd,4
+corridor,240,Foster Rd,Foster Rd,4
+corridor,240,Neal Rd,Neal Rd,4
+corridor,240,Pearson Rd,Pearson Rd,4
+corridor,240,Pentz Rd,Pentz Rd,5
+corridor,240,Skyway,Skyway,5
+corridor,240,Wagstaff Rd,Wagstaff Rd,1
+corridor,255,Clark Rd,Clark Rd,4
+corridor,255,Elliott Rd,Elliott Rd,4
+corridor,255,Foster Rd,Foster Rd,4
+corridor,255,Neal Rd,Neal Rd,4
+corridor,255,Pearson Rd,Pearson Rd,4
+corridor,255,Pentz Rd,Pentz Rd,4
+corridor,255,Wagstaff Rd,Wagstaff Rd,1
+corridor,270,Clark Rd,Clark Rd,4
+corridor,270,Elliott Rd,Elliott Rd,4
+corridor,270,Foster Rd,Foster Rd,4
+corridor,270,Neal Rd,Neal Rd,4
+corridor,270,Pearson Rd,Pearson Rd,4
+corridor,270,Pentz Rd,Pentz Rd,4
+corridor,270,Wagstaff Rd,Wagstaff Rd,1
+corridor,285,Elliott Rd,Elliott Rd,4
+corridor,285,Neal Rd,Neal Rd,4
+corridor,285,Pentz Rd,Pentz Rd,4
+corridor,285,Wagstaff Rd,Wagstaff Rd,2
+corridor,300,Elliott Rd,Elliott Rd,1
+corridor,300,Foster Rd,Foster Rd,4
+corridor,300,Neal Rd,Neal Rd,4
+corridor,300,Pearson Rd,Pearson Rd,4
+corridor,300,Wagstaff Rd,Wagstaff Rd,1
+corridor,315,Neal Rd,Neal Rd,4
+corridor,315,Pearson Rd,Pearson Rd,4
+corridor,315,Pentz Rd,Pentz Rd,4
+corridor,330,Neal Rd,Neal Rd,5
+corridor,330,Wagstaff Rd,Wagstaff Rd,2
+corridor,345,Elliott Rd,Elliott Rd,1
+corridor,345,Neal Rd,Neal Rd,5
+corridor,345,Pearson Rd,Pearson Rd,4
+corridor,345,Wagstaff Rd,Wagstaff Rd,1
+corridor,360,Neal Rd,Neal Rd,5
+corridor,360,Pentz Rd,Pentz Rd,3
+corridor,405,Neal Rd,Neal Rd,1
+corridor,405,Pearson Rd,Pearson Rd,2
+corridor,405,Pentz Rd,Pentz Rd,3
+corridor,435,Pentz Rd,Pentz Rd,3
+corridor,450,Pearson Rd,Pearson Rd,1

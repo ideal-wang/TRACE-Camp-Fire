@@ -1,0 +1,66 @@
+{
+  "dynamic": {
+    "version": "dynamic_llm_policy_v0.4",
+    "source": "inputs/transitions.csv.gz",
+    "dynamic_llm_weight": 0.15,
+    "psychology_llm_weight": 1.0,
+    "action_llm_weight": 0.0,
+    "min_cell_samples": 20,
+    "state_update_mode": "replace_llm_transition",
+    "state_update": "Apply the conditional mean LLM state delta directly from the prior state; the handcrafted numerical psychology updater is bypassed.",
+    "unmatched_state_fallback": "hold_previous_state",
+    "empirical_awareness_forces_allow": false,
+    "context_fields": [
+      "archetype_id",
+      "semantic_area_id",
+      "hazard_level",
+      "official_signal",
+      "neighbor_alarm",
+      "psych_state_before",
+      "time_bin",
+      "hazard_elapsed_bin",
+      "official_elapsed_bin",
+      "previous_action_before",
+      "current_action_before",
+      "current_coordination_before",
+      "has_vehicle",
+      "has_smartphone"
+    ],
+    "action_update": "Convert conditional LLM evacuation and preparation probabilities into an auditable readiness increment, then apply a bounded probability- and weight-scaled reduction to preparation steps at initialization.",
+    "action_pressure_cap": 3.0,
+    "action_preparation_max_reduction_steps": 2,
+    "action_preparation_mapping": "round(max_reduction_steps * action_llm_weight * evacuation_probability), capped by baseline preparation steps"
+  },
+  "pda": {
+    "version": "sequential_action_policy_v0.5",
+    "mode": "active",
+    "profile_path": "action_table.json",
+    "schema_path": "action_schema.json",
+    "global_seed": 20260721,
+    "pedestrian_mode_enabled": false,
+    "fallback": "unmodified_v0.4_rule_state_machine",
+    "selection": "seeded_categorical_sample_after_legal_mask",
+    "scope": "pre_departure_household_decisions"
+  },
+  "pdat": {
+    "version": "sequential_action_policy_v0.5.1",
+    "mode": "active",
+    "profile_path": "action_table.json",
+    "schema_path": "action_schema.json",
+    "global_seed": 20260721,
+    "pedestrian_mode_enabled": false,
+    "fallback": "unmodified_v0.4_rule_state_machine",
+    "selection": "seeded_categorical_sample_after_legal_mask",
+    "scope": "pre_departure_household_decisions",
+    "duration_mode": "semi_markov",
+    "duration_profile_path": "duration_table.json",
+    "duration_persistent_actions": [
+      "MONITOR",
+      "PREPARE",
+      "WAIT_COORDINATION",
+      "REQUEST_PICKUP"
+    ],
+    "duration_scale": 1.0,
+    "duration_scale_by_action": {}
+  }
+}

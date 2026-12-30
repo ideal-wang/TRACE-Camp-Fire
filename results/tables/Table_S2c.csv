@@ -1,0 +1,8 @@
+﻿Code,Road conditions,Cause or context,Records
+1,No traffic or free flow,"No fire hazard to the road, even in smoke or darkness.",111
+2,Traffic slowed,Traffic congestion.,100
+3,Traffic slowed or obstructed,"Fire, downed power lines or poor visibility.",72
+4,"Very heavy traffic, gridlock or a standstill",Traffic congestion.,388
+5,Very heavy or stopped traffic,"Fire, downed power lines or poor visibility.",55
+6,Road closed or blocked,"Downed lines, fallen trees, debris or a closure imposed by law enforcement.",61
+7,Road closed or blocked,Active fire was the primary cause.,31

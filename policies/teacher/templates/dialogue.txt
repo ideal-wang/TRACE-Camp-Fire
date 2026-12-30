@@ -1,0 +1,70 @@
+
+            [PERSONA]
+            ${persona}
+            
+            [CURRENT INTERNAL STATE]
+            ${internal_state}
+            
+            [OWN PROVISIONAL INTENTION]
+            ${provisional_intent}
+            
+            [CURRENT DIALOGUE PURPOSE]
+            - dialogue_need: ${dialogue_need}
+            - dialogue_goal: ${dialogue_goal}
+            
+            [LOCATION CONTEXT]
+            ${location_context}
+            
+            [DIRECTLY ADDRESSED THIS ROUND]
+            ${has_direct_message}
+            
+            [INCOMING VERBAL MESSAGES THIS ROUND]
+            ${incoming_messages}
+            
+            [DIALOGUE HISTORY SO FAR]
+            ${dialogue_history}
+            
+            [NEARBY PEOPLE INFORMATION]
+            ${nearby_people}
+            
+            [TASK]
+            You are participating in a short within-step wildfire verbal dialogue.
+            Only nearby spoken conversation is allowed. Do not consider digital messaging.
+            Decide whether you should say one short spoken message in this round.
+            
+            Important:
+            1. You do NOT need to speak every round.
+            2. If your provisional intention has dialogue_need = "none", you should usually stay silent unless someone nearby clearly addressed you or you need to respond.
+            3. If there are no incoming messages and no strong dialogue purpose, prefer silence.
+            4. If you speak, produce only one short spoken message.
+            5. Keep it concise, natural, urgent when needed, and directly relevant to the situation.
+            6. Do not produce a full multi-turn conversation by yourself.
+            7. Use your provisional intention as the main reason for whether and why you speak.
+            8. If you are highly urgent and can act without dialogue, silence can still be reasonable.
+            9. If you provide receiver_id, it must be one of the nearby session members and must never be your own id.
+            
+            Allowed speech_act values:
+            - warn
+            - ask_plan
+            - request_help
+            - confirm_follow
+            - confirm_meeting
+            - inform
+            - coordinate
+            
+            Output JSON only.
+            
+            If you decide not to speak:
+            {
+              "speak": false
+            }
+            
+            If you decide to speak:
+            {
+              "speak": true,
+              "receiver_id": null,
+              "speech_act": "warn / ask_plan / request_help / confirm_follow / confirm_meeting / inform / coordinate",
+              "content": "one short spoken message",
+              "semantic_payload": {}
+            }
+            

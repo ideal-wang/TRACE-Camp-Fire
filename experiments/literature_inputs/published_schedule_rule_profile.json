@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "version": "published_schedule_rule_profile_v1",
+    "purpose": "Compatibility profile for published baseline behavior outputs generated outside the project decision engine.",
+    "evidence_boundary": "This profile does not claim that the project psychology or sequential action state machine belongs to the reproduced papers."
+  },
+  "global_defaults": {
+    "pressure_weights": {
+      "general_info": 0.0,
+      "official_warning": 0.0,
+      "official_order": 0.0,
+      "neighbor_warning": 0.0,
+      "fire_within_5km": 0.0,
+      "fire_within_2km": 0.0,
+      "fire_within_1km": 0.0,
+      "adjacent_fire": 0.0,
+      "burning_building_within_500m": 0.0
+    },
+    "preparation_time_model": {
+      "mode": "empirical_total_awareness_to_departure",
+      "start_at_empirical_awareness": true,
+      "minimum_min": 0.0,
+      "maximum_min": 600.0
+    },
+    "dynamic_llm_policy": {
+      "mode": "off"
+    },
+    "sequential_action_policy": {
+      "mode": "off"
+    }
+  },
+  "archetypes": {}
+}

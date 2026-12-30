@@ -1,0 +1,49 @@
+{
+  "schema": "TRACE-PDAT-issue-v2",
+  "date": "2018-11-08",
+  "time_zone": "America/Los_Angeles",
+  "geometry": "native",
+  "policy": "pdat",
+  "shifts_min": {
+    "early": -30,
+    "base": 0,
+    "late": 30
+  },
+  "anchor": "Modeled start times include operational requests. The eastern order starts at 07:46, before CodeRED initiation at 07:57.",
+  "warnings": [
+    "07:32",
+    "08:01",
+    "08:14"
+  ],
+  "orders": [
+    "07:46",
+    "08:03",
+    "08:13",
+    "08:32",
+    "08:49",
+    "09:04",
+    "12:48"
+  ],
+  "fixed_info": [
+    "06:51",
+    "07:26",
+    "08:02",
+    "09:06"
+  ],
+  "fixed_outside": [
+    "06:55",
+    "07:13",
+    "07:22",
+    "07:37"
+  ],
+  "jitter_key": "(household_id, unshifted_time, order_jitter or general_jitter)",
+  "tie_break": "shifted posting time, then original event order",
+  "delay_offsets_min": {
+    "general": 0,
+    "order": 0
+  },
+  "arms": {
+    "warning_issue_early30": "early",
+    "warning_issue_late30": "late"
+  }
+}

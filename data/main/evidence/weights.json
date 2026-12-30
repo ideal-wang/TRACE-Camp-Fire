@@ -1,0 +1,7 @@
+{
+  "intersection_nonblock_mae": 0.25,
+  "segment_nonblock_mae": 0.25,
+  "corridor_nonblock_mae": 0.15,
+  "calibration_road_nonblock_mae": 0.15,
+  "holdout_road_nonblock_mae": 0.2
+}

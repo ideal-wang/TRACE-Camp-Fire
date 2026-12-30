@@ -1,0 +1,7 @@
+﻿Study family and source,Variants,Mechanism and adaptation to Paradise
+Grajdura et al. (2022),1,Awareness and departure regressions generated household schedules with feasible travel modes. Published coefficients were retained and unavailable covariates were imputed.
+I-ABWEM — Siam et al. (2022),2,Notification was set at 06:30. Participation and mode choice were paired with either zero delay or a Rayleigh-distributed delay before departure. The Rayleigh scale was assumed where unreported.
+Beloglazov et al. (2016),4,One dynamic and three static departure triggers used case-specific visibility and warning inputs. All four used the same procedure to generate vehicle demand.
+Roxborough — Gwynne et al. (2023),2,Gate observations and self-reports from a drill supplied alternative preparation times. Both configurations applied these delays from 06:30 and assumed that all households participated.
+AgentSoz — Singh et al. (2023),1,"Individual belief–desire–intention archetypes were mapped to household representatives to specify thresholds, delays and travel modes. Only this literature-derived configuration included official pickup."
+WiSE E-PIF — Pishahang et al. (2025),1,Vulnerability-dependent waiting used a mean delay for each 300 m cell and an agent-specific exponential wait. Trips used the common feasibility rules and road model.

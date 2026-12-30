@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "version": "destination_choice_nist_calibrated_v1",
+    "status": "provisional_training_fit_with_explicit_time_semantics",
+    "note": "Area priors preserve the prior alpha-0.50 training candidate. Time exponents are explicit and route-risk aversion changes impedance sensitivity; neither is claimed as incident ground truth."
+  },
+  "exit_names": [
+    "Skyway_West_to_Chico",
+    "Neal_Rd_South",
+    "Clark_Rd_South",
+    "Pentz_Rd_South",
+    "Pentz_Rd_North"
+  ],
+  "profile_distance_exponents": {
+    "distance_oriented": 1.2,
+    "balanced": 0.6,
+    "time_risk_oriented": 0.35
+  },
+  "profile_time_exponents": {
+    "distance_oriented": 1.2,
+    "balanced": 0.6,
+    "time_risk_oriented": 0.35
+  },
+  "route_risk_exponent_multiplier": {
+    "minimum": 0.5,
+    "maximum": 1.5
+  },
+  "default_profile": "balanced",
+  "archetype_profile_rules": [
+    {
+      "contains": "elderly",
+      "profile": "time_risk_oriented"
+    },
+    {
+      "contains": "disabled",
+      "profile": "time_risk_oriented"
+    },
+    {
+      "contains": "vulnerable",
+      "profile": "time_risk_oriented"
+    },
+    {
+      "contains": "family",
+      "profile": "balanced"
+    },
+    {
+      "contains": "no_vehicle",
+      "profile": "time_risk_oriented"
+    },
+    {
+      "contains": "no_phone",
+      "profile": "distance_oriented"
+    }
+  ],
+  "area_exit_priors": {
+    "western_paradise_skyway": {
+      "Skyway_West_to_Chico": 0.615,
+      "Neal_Rd_South": 0.18,
+      "Clark_Rd_South": 0.13,
+      "Pentz_Rd_South": 0.05,
+      "Pentz_Rd_North": 0.025
+    },
+    "central_paradise": {
+      "Skyway_West_to_Chico": 0.27,
+      "Neal_Rd_South": 0.22,
+      "Clark_Rd_South": 0.28,
+      "Pentz_Rd_South": 0.175,
+      "Pentz_Rd_North": 0.055
+    },
+    "southern_paradise_clark": {
+      "Skyway_West_to_Chico": 0.135,
+      "Neal_Rd_South": 0.225,
+      "Clark_Rd_South": 0.485,
+      "Pentz_Rd_South": 0.125,
+      "Pentz_Rd_North": 0.03
+    },
+    "eastern_paradise_pentz": {
+      "Skyway_West_to_Chico": 0.09,
+      "Neal_Rd_South": 0.045,
+      "Clark_Rd_South": 0.27,
+      "Pentz_Rd_South": 0.455,
+      "Pentz_Rd_North": 0.14
+    },
+    "UNKNOWN": {
+      "Skyway_West_to_Chico": 0.235,
+      "Neal_Rd_South": 0.185,
+      "Clark_Rd_South": 0.27,
+      "Pentz_Rd_South": 0.21,
+      "Pentz_Rd_North": 0.1
+    }
+  },
+  "destination_prior_shift_alpha": 0.5
+}

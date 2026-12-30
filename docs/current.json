@@ -1,0 +1,16 @@
+{
+  "version": "v5",
+  "primary": "data/main/evidence/runs.csv",
+  "time_series": "data/main/evidence/time_runs.csv",
+  "supplement": "data/series/tables",
+  "main_cases": 250,
+  "supplement_cases": 1601,
+  "shared_main_pdat_and_intervention_baseline": 50,
+  "matched_identifiers": 50,
+  "policy": "transfer",
+  "additional_vehicle_seed": "paired",
+  "fixed_replay_roster": 15488,
+  "shared_references": [
+    "PDAT and the intervention baseline share the same 50 road runs. The control batch retains its own reference."
+  ]
+}

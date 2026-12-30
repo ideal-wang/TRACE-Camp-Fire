@@ -1,0 +1,10 @@
+﻿Analysis,Cases,Reference and interpretation
+"Illustration, Fig. 4",Subset of main,PDAT 20260721. The maps and curves use this single run.
+"Traffic, Fig. 5",Subset of main,Rule and PDAT. Match 726 locations and times within each run.
+"Progression, Figs. 6–7a",5 × 50 = 250,"Rule, P, PD, PDA and PDAT generate their own trips. Average run-specific peaks."
+"Replay, Fig. 7b",1 + 2 × 50 = 101,"PD 20260721 once, plus 50 PDA and 50 PDAT timing substitutions on the same roster."
+"Adaptations, Fig. S1",11 × 50 = 550,Reuse 50 Rule and 50 PDAT runs from the main series. Normalize to paired Rule.
+"Interventions, Figs. 8–9",13 × 50 = 650,One baseline and 12 changes per identifier. The baseline shares the main PDAT road runs. Mean baseline exit share is 91.28%.
+"Controls, Fig. 7c",3 × 50 = 150,Compare both simplifications with the full PDAT run in the same batch.
+"Counting, S8b",2 × 50 = 100,Interval-based PDA and PDAT versus their main onset-based counterparts.
+"Interruption, S8c",1 × 50 = 50,Immediate-danger interruption versus main PDAT and main PDA.

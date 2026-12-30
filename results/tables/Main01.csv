@@ -1,0 +1,6 @@
+﻿Arm,P,D,A,T,Primary contrast,Changes introduced
+Rule,×,×,×,×,Reference,Rule-based behavioral configuration
+P,✔,×,×,×,P versus Rule,Psychological-state transitions and a change in the preparation trigger
+PD,✔,✔,×,×,PD versus P,Destination preferences
+PDA,✔,✔,✔,×,PDA versus PD,Activity choice
+PDAT,✔,✔,✔,✔,PDAT versus PDA,Activity duration and persistence

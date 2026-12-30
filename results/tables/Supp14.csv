@@ -1,0 +1,6 @@
+﻿View,Weight,Scoring convention
+Intersections,0.25,"Common cut points of 1, 2, 3 and 233 across 726 observations in each run."
+Segments,0.25,"838 records. Of 550 adaptations, 35 used cut points other than 1/2/3/216. The alternatives were 4/9/16/32 (35 runs)."
+Corridors,0.15,"110 records. Of 550 adaptations, 13 used cut points other than 1/2/3/216. The alternatives were 1/2/4/7 (2 runs), 1/4/9/16 (2 runs), 2/5/10/18 (1 runs), 4/9/16/32 (8 runs)."
+Calibration roads,0.15,"Clark, Elliott, Foster, Pearson, Pentz and Wagstaff roads (456 scored observations)."
+Diagnostic roads,0.20,"Bille Road (81), Neal Road (33) and Skyway (156). Bille and Neal also contributed to earlier calibration."

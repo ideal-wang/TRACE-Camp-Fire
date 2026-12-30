@@ -1,0 +1,317 @@
+{
+  "schema_id": "sequential_action_policy_v05",
+  "version": "0.5.0",
+  "status": "FROZEN_RUNTIME_IMPLEMENTED",
+  "frozen_at": "2026-07-23",
+  "scope": {
+    "included": "Pre-departure decisions while the rule-based agent is not yet on the road.",
+    "excluded": [
+      "Route choice",
+      "Road movement",
+      "Road capacity and queueing",
+      "NIST road-block execution",
+      "Post-departure action reversal"
+    ],
+    "teacher_scope_filter": {
+      "column": "current_action_before",
+      "equals": "STAY"
+    }
+  },
+  "action_vocabulary": [
+    {
+      "token": "MONITOR",
+      "meaning": "Continue observing or assessing without beginning preparation.",
+      "executable": true
+    },
+    {
+      "token": "PREPARE",
+      "meaning": "Begin or continue evacuation preparation.",
+      "executable": true
+    },
+    {
+      "token": "WAIT_COORDINATION",
+      "meaning": "Wait to regroup, coordinate, or obtain additional information.",
+      "executable": true
+    },
+    {
+      "token": "REQUEST_PICKUP",
+      "meaning": "Request transport and enter the pickup-waiting workflow.",
+      "executable": true
+    },
+    {
+      "token": "DEPART_DRIVE",
+      "meaning": "Attempt immediate departure as a driver.",
+      "executable": true
+    },
+    {
+      "token": "DEPART_AS_PASSENGER",
+      "meaning": "Attempt departure as a passenger; requires an available pickup vehicle.",
+      "executable": true
+    },
+    {
+      "token": "DEPART_FOOT",
+      "meaning": "Attempt pedestrian departure.",
+      "executable": false,
+      "runtime_note": "Teacher token retained for fidelity. The current traffic simulator has no calibrated pedestrian flow, so the executor backs off to REQUEST_PICKUP unless pedestrian mode is explicitly enabled."
+    },
+    {
+      "token": "FOLLOW_DEPARTURE",
+      "meaning": "Follow another person's departure cue; the executor resolves driver/passenger/pickup mode.",
+      "executable": true
+    },
+    {
+      "token": "ABSTAIN",
+      "meaning": "No supported teacher action; invoke the rule-based fallback.",
+      "executable": false
+    }
+  ],
+  "teacher_label_mapping": {
+    "priority_order": [
+      "OUT_OF_SCOPE_ENROUTE",
+      "REQUEST_PICKUP",
+      "DEPART_DRIVE",
+      "DEPART_AS_PASSENGER",
+      "DEPART_FOOT",
+      "FOLLOW_DEPARTURE",
+      "PREPARE",
+      "WAIT_COORDINATION",
+      "MONITOR",
+      "ABSTAIN"
+    ],
+    "rules": [
+      {
+        "token": "OUT_OF_SCOPE_ENROUTE",
+        "when": "current_action_before != STAY"
+      },
+      {
+        "token": "REQUEST_PICKUP",
+        "when": "coordination_mode in {request_pickup,pickup} and has_vehicle == false"
+      },
+      {
+        "token": "DEPART_DRIVE",
+        "when": "physical_action == EVACUATE_DRIVE and has_vehicle == true"
+      },
+      {
+        "token": "DEPART_AS_PASSENGER",
+        "when": "physical_action == EVACUATE_DRIVE and has_vehicle == false"
+      },
+      {
+        "token": "DEPART_FOOT",
+        "when": "physical_action == EVACUATE_FOOT"
+      },
+      {
+        "token": "FOLLOW_DEPARTURE",
+        "when": "physical_action == FOLLOW"
+      },
+      {
+        "token": "PREPARE",
+        "when": "intent_type == EVAC_PREPARE or (intent_type == EVACUATE_NOW and physical_action in {STAY,blank})"
+      },
+      {
+        "token": "WAIT_COORDINATION",
+        "when": "intent_type in {WAIT_COORDINATION,REGROUP_FAMILY,REGOUP_FAMILY} or (intent_type == REQUEST_HELP and has_vehicle == true)"
+      },
+      {
+        "token": "REQUEST_PICKUP",
+        "when": "intent_type == REQUEST_HELP and has_vehicle == false"
+      },
+      {
+        "token": "MONITOR",
+        "when": "intent_type in {ASSESS,ASK_INFO,FOLLOW_OTHERS,SHELTER_TEMP} or physical_action in {STAY,blank}"
+      },
+      {
+        "token": "ABSTAIN",
+        "when": "otherwise"
+      }
+    ]
+  },
+  "context_fields": [
+    "archetype_id",
+    "semantic_area_id",
+    "hazard_level",
+    "official_signal",
+    "neighbor_alarm",
+    "psych_state_before",
+    "time_bin",
+    "hazard_elapsed_bin",
+    "official_elapsed_bin",
+    "previous_teacher_action",
+    "has_vehicle",
+    "has_smartphone"
+  ],
+  "hierarchical_backoff": [
+    {
+      "level": "L0_EXACT",
+      "fields": [
+        "archetype_id",
+        "semantic_area_id",
+        "hazard_level",
+        "official_signal",
+        "neighbor_alarm",
+        "psych_state_before",
+        "time_bin",
+        "hazard_elapsed_bin",
+        "official_elapsed_bin",
+        "previous_teacher_action",
+        "has_vehicle",
+        "has_smartphone"
+      ],
+      "minimum_rows": 20,
+      "minimum_agents": 8,
+      "minimum_source_runs": 2
+    },
+    {
+      "level": "L1_NO_AREA",
+      "fields": [
+        "archetype_id",
+        "hazard_level",
+        "official_signal",
+        "neighbor_alarm",
+        "psych_state_before",
+        "time_bin",
+        "hazard_elapsed_bin",
+        "official_elapsed_bin",
+        "previous_teacher_action",
+        "has_vehicle",
+        "has_smartphone"
+      ],
+      "minimum_rows": 20,
+      "minimum_agents": 8,
+      "minimum_source_runs": 2
+    },
+    {
+      "level": "L2_CORE_CONTEXT",
+      "fields": [
+        "hazard_level",
+        "official_signal",
+        "neighbor_alarm",
+        "psych_state_before",
+        "time_bin",
+        "previous_teacher_action",
+        "has_vehicle"
+      ],
+      "minimum_rows": 24,
+      "minimum_agents": 10,
+      "minimum_source_runs": 2
+    },
+    {
+      "level": "L3_STATE_HISTORY",
+      "fields": [
+        "hazard_level",
+        "official_signal",
+        "psych_state_before",
+        "previous_teacher_action",
+        "has_vehicle"
+      ],
+      "minimum_rows": 30,
+      "minimum_agents": 12,
+      "minimum_source_runs": 2
+    },
+    {
+      "level": "L4_CAPABILITY",
+      "fields": [
+        "hazard_level",
+        "official_signal",
+        "previous_teacher_action",
+        "has_vehicle"
+      ],
+      "minimum_rows": 40,
+      "minimum_agents": 16,
+      "minimum_source_runs": 2
+    },
+    {
+      "level": "L5_GLOBAL_HISTORY",
+      "fields": [
+        "previous_teacher_action",
+        "has_vehicle"
+      ],
+      "minimum_rows": 50,
+      "minimum_agents": 20,
+      "minimum_source_runs": 2
+    }
+  ],
+  "legal_transition_graph": {
+    "UNAWARE": {
+      "MONITOR": "UNAWARE",
+      "ABSTAIN": "RULE_FALLBACK"
+    },
+    "AWARE": {
+      "MONITOR": "AWARE",
+      "PREPARE": "PREPARING",
+      "WAIT_COORDINATION": "CONCERNED",
+      "REQUEST_PICKUP": "WAITING_FOR_PICKUP",
+      "DEPART_DRIVE": "DEPARTED_IF_EXECUTOR_GATES_PASS",
+      "DEPART_AS_PASSENGER": "WAITING_FOR_PICKUP_OR_DEPARTED_IF_PICKUP_READY",
+      "DEPART_FOOT": "REQUEST_PICKUP_UNLESS_PEDESTRIAN_MODE_ENABLED",
+      "FOLLOW_DEPARTURE": "EXECUTOR_RESOLVES_MODE",
+      "ABSTAIN": "RULE_FALLBACK"
+    },
+    "CONCERNED": {
+      "MONITOR": "CONCERNED",
+      "PREPARE": "PREPARING",
+      "WAIT_COORDINATION": "CONCERNED",
+      "REQUEST_PICKUP": "WAITING_FOR_PICKUP",
+      "DEPART_DRIVE": "DEPARTED_IF_EXECUTOR_GATES_PASS",
+      "DEPART_AS_PASSENGER": "WAITING_FOR_PICKUP_OR_DEPARTED_IF_PICKUP_READY",
+      "DEPART_FOOT": "REQUEST_PICKUP_UNLESS_PEDESTRIAN_MODE_ENABLED",
+      "FOLLOW_DEPARTURE": "EXECUTOR_RESOLVES_MODE",
+      "ABSTAIN": "RULE_FALLBACK"
+    },
+    "PREPARING": {
+      "MONITOR": "PREPARING_WITH_PROGRESS_PAUSED",
+      "PREPARE": "PREPARING_WITH_ONE_STEP_PROGRESS",
+      "WAIT_COORDINATION": "PREPARING_WITH_PROGRESS_PAUSED",
+      "REQUEST_PICKUP": "WAITING_FOR_PICKUP",
+      "DEPART_DRIVE": "DEPARTED_IF_EXECUTOR_GATES_PASS",
+      "DEPART_AS_PASSENGER": "WAITING_FOR_PICKUP_OR_DEPARTED_IF_PICKUP_READY",
+      "DEPART_FOOT": "REQUEST_PICKUP_UNLESS_PEDESTRIAN_MODE_ENABLED",
+      "FOLLOW_DEPARTURE": "EXECUTOR_RESOLVES_MODE",
+      "ABSTAIN": "RULE_FALLBACK"
+    },
+    "WAITING_FOR_PICKUP": {
+      "MONITOR": "WAITING_FOR_PICKUP",
+      "PREPARE": "WAITING_FOR_PICKUP",
+      "WAIT_COORDINATION": "WAITING_FOR_PICKUP",
+      "REQUEST_PICKUP": "WAITING_FOR_PICKUP",
+      "DEPART_DRIVE": "DEPARTED_IF_VEHICLE_BECOMES_AVAILABLE",
+      "DEPART_AS_PASSENGER": "DEPARTED_IF_PICKUP_READY",
+      "DEPART_FOOT": "WAITING_FOR_PICKUP_UNLESS_PEDESTRIAN_MODE_ENABLED",
+      "FOLLOW_DEPARTURE": "DEPARTED_IF_PICKUP_READY",
+      "ABSTAIN": "RULE_FALLBACK"
+    },
+    "DEPARTED_OR_TERMINAL": {
+      "*": "ACTION_POLICY_NOT_CALLED"
+    }
+  },
+  "executor_gates": [
+    "An agent must be aware before a non-MONITOR action can execute.",
+    "DEPART_DRIVE requires an available vehicle.",
+    "DEPART_AS_PASSENGER requires an assigned and ready pickup vehicle.",
+    "REQUEST_PICKUP is valid only when pickup is required or no vehicle is available.",
+    "DEPART_FOOT is disabled until pedestrian movement is calibrated.",
+    "NIST road blocks, road capacity, queueing, fire exposure, pickup execution, and terminal statuses cannot be overridden by this policy.",
+    "Once departed, the pre-departure action policy cannot reverse the agent to STAY or PREPARING."
+  ],
+  "fallback": {
+    "on_no_supported_cell": "ABSTAIN",
+    "on_illegal_action": "ABSTAIN",
+    "on_failed_executor_gate": "Use the nearest legal waiting action, otherwise invoke the unmodified rule-based decision.",
+    "rule_parameters_unchanged": true
+  },
+  "runtime_selection": {
+    "mode": "seeded_categorical_sample_after_legal_mask",
+    "reason": "The distilled object is a conditional action distribution. Top-1 selection suppresses low-frequency but meaningful actions such as pickup requests and following.",
+    "reproducibility_key": [
+      "global_seed",
+      "agent_id",
+      "decision_step"
+    ],
+    "procedure": [
+      "Look up the most specific supported backoff cell.",
+      "Set illegal or physically impossible action probabilities to zero.",
+      "Renormalize the remaining probabilities.",
+      "Draw once from the renormalized distribution using the reproducibility key.",
+      "If no probability remains, invoke ABSTAIN and the unchanged rule-based fallback."
+    ]
+  }
+}

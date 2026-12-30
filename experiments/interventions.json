@@ -1,0 +1,104 @@
+{
+  "warning_issue_early30": {
+    "family": "warning_issue",
+    "issue_shift_min": -30
+  },
+  "warning_issue_late30": {
+    "family": "warning_issue",
+    "issue_shift_min": 30
+  },
+  "staged_east_first": {
+    "family": "staged_release",
+    "area_release_delay_min": {
+      "eastern_paradise_pentz": 0,
+      "central_paradise": 15,
+      "southern_paradise_clark": 15,
+      "western_paradise_skyway": 30
+    }
+  },
+  "block_early30": {
+    "family": "block_timing",
+    "block_shift_min": -30
+  },
+  "block_late30": {
+    "family": "block_timing",
+    "block_shift_min": 30
+  },
+  "pickup_fast": {
+    "family": "official_assistance",
+    "official_response_delay_min": 22.5
+  },
+  "pickup_slow": {
+    "family": "official_assistance",
+    "official_response_delay_min": 67.5
+  },
+  "class6_blockage_prevented": {
+    "family": "block_prevention",
+    "removed_nist_category": 6,
+    "replacement_category": 1
+  },
+  "main_roads_capacity_plus_10": {
+    "family": "road_capacity_expansion",
+    "capacity_increase_percent": 10,
+    "effective_lane_multiplier": 1.1,
+    "roads": [
+      "Skyway",
+      "Pentz Road",
+      "Clark Road",
+      "Bille Road",
+      "Pearson Road",
+      "Wagstaff Road",
+      "Elliott Road",
+      "Neal Road",
+      "Foster Road"
+    ]
+  },
+  "main_roads_capacity_plus_20": {
+    "family": "road_capacity_expansion",
+    "capacity_increase_percent": 20,
+    "effective_lane_multiplier": 1.2,
+    "roads": [
+      "Skyway",
+      "Pentz Road",
+      "Clark Road",
+      "Bille Road",
+      "Pearson Road",
+      "Wagstaff Road",
+      "Elliott Road",
+      "Neal Road",
+      "Foster Road"
+    ]
+  },
+  "main_roads_capacity_plus_30": {
+    "family": "road_capacity_expansion",
+    "capacity_increase_percent": 30,
+    "effective_lane_multiplier": 1.3,
+    "roads": [
+      "Skyway",
+      "Pentz Road",
+      "Clark Road",
+      "Bille Road",
+      "Pearson Road",
+      "Wagstaff Road",
+      "Elliott Road",
+      "Neal Road",
+      "Foster Road"
+    ]
+  },
+  "main_roads_capacity_plus_50": {
+    "family": "road_capacity_expansion",
+    "capacity_increase_percent": 50,
+    "effective_lane_multiplier": 1.5,
+    "roads": [
+      "Skyway",
+      "Pentz Road",
+      "Clark Road",
+      "Bille Road",
+      "Pearson Road",
+      "Wagstaff Road",
+      "Elliott Road",
+      "Neal Road",
+      "Foster Road"
+    ]
+  }
+}

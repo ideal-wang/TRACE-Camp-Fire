@@ -1,0 +1,368 @@
+{
+  "metadata": {
+    "profile": "rule",
+    "time_unit": "minutes",
+    "runtime_use": "TRACE v5 offline policy",
+    "study": "Camp Fire"
+  },
+  "global_defaults": {
+    "readiness_pressure_weights": {
+      "general_info": 0.1,
+      "official_warning": 1.0,
+      "official_order": 1.2,
+      "neighbor_warning": 0.35,
+      "fire_within_5km": 0.8,
+      "fire_within_2km": 1.4,
+      "fire_within_1km": 2.2,
+      "adjacent_fire": 2.8,
+      "burning_building_within_1km": 0.8,
+      "burning_building_within_500m": 1.8
+    },
+    "pressure_adjustment": {
+      "normalcy_suppression": 0.25,
+      "panic_gain": 0.25,
+      "confusion_penalty": 0.1
+    },
+    "immediate_evacuation_triggers": {
+      "adjacent_fire": true,
+      "fire_distance_km_lte": 1.0,
+      "burning_building_distance_km_lte": 0.5
+    },
+    "vehicle_weight": 1.0,
+    "awareness_receptivity_model": {
+      "target_mean_min_from_0600": 120.0,
+      "residual_std_min": 57.562,
+      "age65_coefficient_min": 33.855,
+      "smartphone_coefficient_min": -29.083,
+      "income_50k_coefficient_min": -23.48,
+      "source_shares": {
+        "fire_firsthand": 0.446,
+        "social_in_person_or_call": 0.434,
+        "online_tv_radio": 0.107,
+        "official_notice": 0.013
+      },
+      "source_coefficients_min": {
+        "fire_firsthand": -19.936,
+        "social_in_person_or_call": -7.053,
+        "online_tv_radio": 0.0,
+        "official_notice": 0.0
+      },
+      "reference_elderly_prevalence": 0.4408,
+      "reference_smartphone_prevalence": 0.7429,
+      "reference_income_50k_prevalence": 0.4942,
+      "minimum_min_from_0600": 0.0,
+      "maximum_min_from_0600": 480.0,
+      "source": "Grajdura et al. 2021 awareness regression; prevalence centering uses the synthetic 26k population"
+    },
+    "preparation_time_model": {
+      "mode": "empirical_total_awareness_to_departure",
+      "start_at_empirical_awareness": true,
+      "base_mean_min": 99.0,
+      "gamma_shape": 0.5,
+      "minimum_min": 0.0,
+      "maximum_min": 450.0,
+      "disabled_member_add_min": 0.0,
+      "elderly_member_add_min": 0.0,
+      "child_member_add_min": 0.0,
+      "extra_member_add_min": 0.0,
+      "immediate_danger_max_min": 15.0,
+      "source": "Grajdura et al. 2021 mean preparation time and 104.707-minute preparation-regression residual SD; gamma shape 0.5 represents the observed right-skew needed for mean departure 213 and median 180"
+    }
+  },
+  "archetypes": {
+    "disabled_no_vehicle_no_phone": {
+      "description": "Mobility-limited household without private vehicle or smartphone access.",
+      "rule_defaults": {
+        "normalcy_bias": [
+          0.75,
+          0.95
+        ],
+        "risk_sensitivity": [
+          0.25,
+          0.55
+        ],
+        "trust_official": [
+          0.65,
+          0.9
+        ],
+        "social_influence": [
+          0.45,
+          0.85
+        ],
+        "general_alert_delay_min": [
+          30,
+          120
+        ],
+        "order_alert_delay_min": [
+          15,
+          60
+        ],
+        "evacuation_threshold": [
+          4.8,
+          6.0
+        ],
+        "preparation_time_min": [
+          45,
+          120
+        ],
+        "needs_pickup_probability": 0.9,
+        "route_risk_aversion": [
+          0.6,
+          0.9
+        ]
+      }
+    },
+    "no_vehicle_phone_needs_pickup": {
+      "description": "Household with smartphone access but no private evacuation vehicle.",
+      "rule_defaults": {
+        "normalcy_bias": [
+          0.55,
+          0.85
+        ],
+        "risk_sensitivity": [
+          0.35,
+          0.7
+        ],
+        "trust_official": [
+          0.7,
+          0.95
+        ],
+        "social_influence": [
+          0.45,
+          0.8
+        ],
+        "general_alert_delay_min": [
+          0,
+          15
+        ],
+        "order_alert_delay_min": [
+          0,
+          15
+        ],
+        "evacuation_threshold": [
+          4.0,
+          5.4
+        ],
+        "preparation_time_min": [
+          30,
+          90
+        ],
+        "needs_pickup_probability": 0.7,
+        "route_risk_aversion": [
+          0.55,
+          0.85
+        ]
+      }
+    },
+    "elderly_vehicle_phone": {
+      "description": "Older household with vehicle and smartphone access.",
+      "rule_defaults": {
+        "normalcy_bias": [
+          0.55,
+          0.85
+        ],
+        "risk_sensitivity": [
+          0.4,
+          0.8
+        ],
+        "trust_official": [
+          0.75,
+          0.95
+        ],
+        "social_influence": [
+          0.25,
+          0.55
+        ],
+        "general_alert_delay_min": [
+          0,
+          15
+        ],
+        "order_alert_delay_min": [
+          0,
+          15
+        ],
+        "evacuation_threshold": [
+          3.8,
+          5.2
+        ],
+        "preparation_time_min": [
+          30,
+          75
+        ],
+        "needs_pickup_probability": 0.1,
+        "route_risk_aversion": [
+          0.55,
+          0.85
+        ]
+      }
+    },
+    "vulnerable_vehicle_no_phone": {
+      "description": "Vehicle-owning vulnerable household without smartphone access.",
+      "rule_defaults": {
+        "normalcy_bias": [
+          0.65,
+          0.9
+        ],
+        "risk_sensitivity": [
+          0.3,
+          0.65
+        ],
+        "trust_official": [
+          0.65,
+          0.9
+        ],
+        "social_influence": [
+          0.4,
+          0.75
+        ],
+        "general_alert_delay_min": [
+          30,
+          120
+        ],
+        "order_alert_delay_min": [
+          15,
+          60
+        ],
+        "evacuation_threshold": [
+          4.2,
+          5.7
+        ],
+        "preparation_time_min": [
+          30,
+          90
+        ],
+        "needs_pickup_probability": 0.1,
+        "route_risk_aversion": [
+          0.45,
+          0.8
+        ]
+      }
+    },
+    "vehicle_no_phone_independent": {
+      "description": "Vehicle-owning household without smartphone access and no major mobility constraints.",
+      "rule_defaults": {
+        "normalcy_bias": [
+          0.55,
+          0.9
+        ],
+        "risk_sensitivity": [
+          0.3,
+          0.7
+        ],
+        "trust_official": [
+          0.6,
+          0.85
+        ],
+        "social_influence": [
+          0.35,
+          0.7
+        ],
+        "general_alert_delay_min": [
+          15,
+          90
+        ],
+        "order_alert_delay_min": [
+          15,
+          60
+        ],
+        "evacuation_threshold": [
+          3.9,
+          5.5
+        ],
+        "preparation_time_min": [
+          20,
+          70
+        ],
+        "needs_pickup_probability": 0.03,
+        "route_risk_aversion": [
+          0.35,
+          0.7
+        ]
+      }
+    },
+    "vehicle_phone_family_with_children": {
+      "description": "Vehicle-owning household with children and smartphone access.",
+      "rule_defaults": {
+        "normalcy_bias": [
+          0.45,
+          0.8
+        ],
+        "risk_sensitivity": [
+          0.45,
+          0.85
+        ],
+        "trust_official": [
+          0.75,
+          0.95
+        ],
+        "social_influence": [
+          0.3,
+          0.65
+        ],
+        "general_alert_delay_min": [
+          0,
+          15
+        ],
+        "order_alert_delay_min": [
+          0,
+          15
+        ],
+        "evacuation_threshold": [
+          3.6,
+          5.0
+        ],
+        "preparation_time_min": [
+          25,
+          70
+        ],
+        "needs_pickup_probability": 0.05,
+        "route_risk_aversion": [
+          0.45,
+          0.8
+        ]
+      }
+    },
+    "vehicle_phone_independent": {
+      "description": "Vehicle-owning household with phone access and no major mobility constraints.",
+      "rule_defaults": {
+        "normalcy_bias": [
+          0.45,
+          0.85
+        ],
+        "risk_sensitivity": [
+          0.35,
+          0.8
+        ],
+        "trust_official": [
+          0.7,
+          0.95
+        ],
+        "social_influence": [
+          0.2,
+          0.55
+        ],
+        "general_alert_delay_min": [
+          0,
+          15
+        ],
+        "order_alert_delay_min": [
+          0,
+          15
+        ],
+        "evacuation_threshold": [
+          3.5,
+          5.2
+        ],
+        "preparation_time_min": [
+          15,
+          60
+        ],
+        "needs_pickup_probability": 0.02,
+        "route_risk_aversion": [
+          0.3,
+          0.7
+        ]
+      }
+    }
+  }
+}

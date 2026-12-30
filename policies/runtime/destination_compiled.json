@@ -1,0 +1,142 @@
+{
+  "metadata": {
+    "version": "llm_informed_destination_profiles_v0.3",
+    "purpose": "Destination priors blended from baseline geographic priors and LLM-informed route preference records.",
+    "conditional_destination_priors": false,
+    "destination_llm_weight": 0.15,
+    "destination_area_llm_weights": {},
+    "profile_blend_mode": "linear_impedance_exponent",
+    "profile_rules_policy": "preserve calibrated baseline rules; do not prepend hard LLM overrides",
+    "runtime_use": "Read by destination_choice_model.py before road simulation."
+  },
+  "exit_names": [
+    "Skyway_West_to_Chico",
+    "Neal_Rd_South",
+    "Clark_Rd_South",
+    "Pentz_Rd_South",
+    "Pentz_Rd_North"
+  ],
+  "profile_distance_exponents": {
+    "distance_oriented": 1.2,
+    "balanced": 0.6,
+    "time_risk_oriented": 0.35
+  },
+  "profile_time_exponents": {
+    "distance_oriented": 1.2,
+    "balanced": 0.6,
+    "time_risk_oriented": 0.35
+  },
+  "route_risk_exponent_multiplier": {
+    "minimum": 0.5,
+    "maximum": 1.5
+  },
+  "default_profile": "balanced",
+  "archetype_profile_rules": [
+    {
+      "contains": "elderly",
+      "profile": "time_risk_oriented"
+    },
+    {
+      "contains": "disabled",
+      "profile": "time_risk_oriented"
+    },
+    {
+      "contains": "vulnerable",
+      "profile": "time_risk_oriented"
+    },
+    {
+      "contains": "family",
+      "profile": "balanced"
+    },
+    {
+      "contains": "no_vehicle",
+      "profile": "time_risk_oriented"
+    },
+    {
+      "contains": "no_phone",
+      "profile": "distance_oriented"
+    }
+  ],
+  "area_exit_priors": {
+    "western_paradise_skyway": {
+      "Skyway_West_to_Chico": 0.48203,
+      "Neal_Rd_South": 0.13555,
+      "Clark_Rd_South": 0.16002,
+      "Pentz_Rd_South": 0.07373,
+      "Pentz_Rd_North": 0.14866
+    },
+    "central_paradise": {
+      "Skyway_West_to_Chico": 0.2455,
+      "Neal_Rd_South": 0.16298,
+      "Clark_Rd_South": 0.26286,
+      "Pentz_Rd_South": 0.15942,
+      "Pentz_Rd_North": 0.16923
+    },
+    "southern_paradise_clark": {
+      "Skyway_West_to_Chico": 0.15294,
+      "Neal_Rd_South": 0.16639,
+      "Clark_Rd_South": 0.4034,
+      "Pentz_Rd_South": 0.12516,
+      "Pentz_Rd_North": 0.1521
+    },
+    "eastern_paradise_pentz": {
+      "Skyway_West_to_Chico": 0.1221,
+      "Neal_Rd_South": 0.04299,
+      "Clark_Rd_South": 0.25601,
+      "Pentz_Rd_South": 0.3514,
+      "Pentz_Rd_North": 0.2275
+    },
+    "UNKNOWN": {
+      "Skyway_West_to_Chico": 0.22151,
+      "Neal_Rd_South": 0.13898,
+      "Clark_Rd_South": 0.25601,
+      "Pentz_Rd_South": 0.18342,
+      "Pentz_Rd_North": 0.20008
+    }
+  },
+  "destination_prior_shift_alpha": 0.5,
+  "archetype_profile_mixtures": {
+    "disabled_no_vehicle_no_phone": {
+      "baseline_profile": "time_risk_oriented",
+      "llm_profile": "distance_oriented",
+      "llm_weight": 0.15,
+      "blend": "linear_impedance_exponent"
+    },
+    "elderly_vehicle_phone": {
+      "baseline_profile": "time_risk_oriented",
+      "llm_profile": "balanced",
+      "llm_weight": 0.15,
+      "blend": "linear_impedance_exponent"
+    },
+    "no_vehicle_phone_needs_pickup": {
+      "baseline_profile": "time_risk_oriented",
+      "llm_profile": "balanced",
+      "llm_weight": 0.15,
+      "blend": "linear_impedance_exponent"
+    },
+    "vehicle_no_phone_independent": {
+      "baseline_profile": "distance_oriented",
+      "llm_profile": "balanced",
+      "llm_weight": 0.15,
+      "blend": "linear_impedance_exponent"
+    },
+    "vehicle_phone_family_with_children": {
+      "baseline_profile": "balanced",
+      "llm_profile": "balanced",
+      "llm_weight": 0.15,
+      "blend": "linear_impedance_exponent"
+    },
+    "vehicle_phone_independent": {
+      "baseline_profile": "balanced",
+      "llm_profile": "distance_oriented",
+      "llm_weight": 0.15,
+      "blend": "linear_impedance_exponent"
+    },
+    "vulnerable_vehicle_no_phone": {
+      "baseline_profile": "time_risk_oriented",
+      "llm_profile": "distance_oriented",
+      "llm_weight": 0.15,
+      "blend": "linear_impedance_exponent"
+    }
+  }
+}

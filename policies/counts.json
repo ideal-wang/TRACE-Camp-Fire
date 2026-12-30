@@ -1,0 +1,15 @@
+{
+  "transition_rows": 88027,
+  "destination_agent_runs": 4512,
+  "action_fit_rows": 37617,
+  "all_action_spells": 16079,
+  "persistent_spells": 9922,
+  "right_censored_persistent_spells": 755,
+  "duration_fit_spells": 9167,
+  "psychology_cells": 1294,
+  "action_cells": 1086,
+  "duration_cells": 166,
+  "destination_archetypes": 7,
+  "activity_onsets": 16832,
+  "onset_action_cells": 538
+}

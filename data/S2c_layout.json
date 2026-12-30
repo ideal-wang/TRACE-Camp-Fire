@@ -1,0 +1,50 @@
+[
+  [
+    "Code",
+    "Road conditions",
+    "Cause or context",
+    "Records"
+  ],
+  [
+    "1",
+    "No traffic or free flow",
+    "No fire hazard to the road, even in smoke or darkness.",
+    null
+  ],
+  [
+    "2",
+    "Traffic slowed",
+    "Traffic congestion.",
+    null
+  ],
+  [
+    "3",
+    "Traffic slowed or obstructed",
+    "Fire, downed power lines or poor visibility.",
+    null
+  ],
+  [
+    "4",
+    "Very heavy traffic, gridlock or a standstill",
+    "Traffic congestion.",
+    null
+  ],
+  [
+    "5",
+    "Very heavy or stopped traffic",
+    "Fire, downed power lines or poor visibility.",
+    null
+  ],
+  [
+    "6",
+    "Road closed or blocked",
+    "Downed lines, fallen trees, debris or a closure imposed by law enforcement.",
+    null
+  ],
+  [
+    "7",
+    "Road closed or blocked",
+    "Active fire was the primary cause.",
+    null
+  ]
+]

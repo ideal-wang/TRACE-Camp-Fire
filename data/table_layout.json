@@ -1,0 +1,1176 @@
+[
+  [
+    [
+      [
+        "Arm",
+        "P",
+        "D",
+        "A",
+        "T",
+        "Primary contrast",
+        "Changes introduced"
+      ],
+      [
+        "Rule",
+        "×",
+        "×",
+        "×",
+        "×",
+        "Reference",
+        "Rule-based behavioral configuration"
+      ],
+      [
+        "P",
+        "✔",
+        "×",
+        "×",
+        "×",
+        "P versus Rule",
+        "Psychological-state transitions and a change in the preparation trigger"
+      ],
+      [
+        "PD",
+        "✔",
+        "✔",
+        "×",
+        "×",
+        "PD versus P",
+        "Destination preferences"
+      ],
+      [
+        "PDA",
+        "✔",
+        "✔",
+        "✔",
+        "×",
+        "PDA versus PD",
+        "Activity choice"
+      ],
+      [
+        "PDAT",
+        "✔",
+        "✔",
+        "✔",
+        "✔",
+        "PDAT versus PDA",
+        "Activity duration and persistence"
+      ]
+    ],
+    [
+      [
+        "Scenario family",
+        "Baseline",
+        "Perturbation"
+      ],
+      [
+        "Government notification",
+        "Modeled start times of the ten Paradise notices",
+        "Shift notification start times 30 min earlier or later."
+      ],
+      [
+        "Regional departure delays",
+        "Model-generated vehicle release times",
+        "Delay departures by 0, 15, 15 and 30 min in the eastern, central, southern and western areas, respectively."
+      ],
+      [
+        "Official pickup response",
+        "Effective response time of 45 min",
+        "Shorten the effective response time to 30 min or extend it to 75 min."
+      ],
+      [
+        "Road closures",
+        "Recorded category-6/7 chronology",
+        "Shift all 92 closure records by −30 or +30 min, or remove category-6 blockages as a diagnostic scenario."
+      ],
+      [
+        "Main-road supply",
+        "Effective-lane multiplier of 1.00",
+        "Increase both flow capacity and nominal storage by 10%, 20%, 30% or 50% on nine designated main roads."
+      ]
+    ]
+  ],
+  [
+    [
+      [
+        "Analysis",
+        "Cases",
+        "Reference and interpretation"
+      ],
+      [
+        "Illustration, Fig. 4",
+        null,
+        null
+      ],
+      [
+        "Traffic, Fig. 5",
+        null,
+        null
+      ],
+      [
+        "Progression, Figs. 6–7a",
+        null,
+        null
+      ],
+      [
+        "Replay, Fig. 7b",
+        null,
+        null
+      ],
+      [
+        "Adaptations, Fig. S1",
+        null,
+        null
+      ],
+      [
+        "Interventions, Figs. 8–9",
+        null,
+        null
+      ],
+      [
+        "Controls, Fig. 7c",
+        null,
+        null
+      ],
+      [
+        "Counting, S8b",
+        null,
+        null
+      ],
+      [
+        "Interruption, S8c",
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Order",
+        "First",
+        "Second",
+        "Third",
+        "Fourth",
+        "Fifth"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Transition",
+        "Change",
+        "95% interval",
+        "Lower / tied / higher",
+        "Direct¹"
+      ],
+      [
+        "Rule → P",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "P → PD",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PD → PDA",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PDA → PDAT",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PD → PDAT",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Rule → PDAT",
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Window",
+        "Records",
+        "Rule",
+        "PDAT",
+        "Constant 4",
+        "Reduction"
+      ],
+      [
+        "Full observation period",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Before 08:15",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "08:15 onward",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "08:30–12:30",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Observed state",
+        "Records",
+        "Rule",
+        "PDAT",
+        "Constant 4",
+        "Constant 3"
+      ],
+      [
+        "1  Flowing",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2  Congested",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "3  Obstructed",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "4  Stopped",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "5  Hazard-related stop",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Equal-state mean",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Schedule evaluated",
+        "Reference schedule",
+        "Mean error ratio",
+        "Descriptive 95% interval"
+      ],
+      [
+        "PDAT substitution",
+        "Original PD",
+        null,
+        null
+      ],
+      [
+        "PDAT substitution",
+        "PDA substitution",
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Schedule",
+        "Statistic",
+        "Matched",
+        "Retained",
+        "Changed",
+        "Official¹",
+        "Early"
+      ],
+      [
+        "PDA",
+        "Mean",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PDA",
+        "Min",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PDA",
+        "Max",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PDAT",
+        "Mean",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PDAT",
+        "Min",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PDAT",
+        "Max",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Cohort",
+        "Min",
+        "N",
+        "Waiting",
+        "On board",
+        "At exit",
+        "No request"
+      ],
+      [
+        "Official",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Official",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Official",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Official, no car",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Official, no car",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Official, no car",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "All without cars",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "All without cars",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "All without cars",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Process",
+        "Case specification"
+      ],
+      [
+        "Time and network",
+        "06:30–14:30 local time. Household updates every 15 min. First traffic snapshot at 06:45. The network contains 1,815 nodes, 4,013 directed links and five exits."
+      ],
+      [
+        "Access restrictions",
+        null
+      ],
+      [
+        "Private pickup",
+        "Process requests in order. A helper must have sufficient seats and a compatible release time. The eligibility distance is 1,500 m, with one assisted household per helper and a 45-minute service window."
+      ],
+      [
+        "Official pickup",
+        null
+      ],
+      [
+        "Additional vehicles",
+        "Additional drivers must be at least 16 years old. The participation rate is 0.78. Additional vehicles inherit the initial exit and release time of the base vehicle. Each additional driver leaves the base vehicle."
+      ],
+      [
+        "Initial exit",
+        "The mixing coefficient in Eq. (7) is 0.15. The household route-risk multiplier scales the combined travel-cost exponent."
+      ],
+      [
+        "Link costs",
+        "Nominal flow capacity is 1,900 vehicles per hour per effective lane. Nominal storage equals link length divided by 8 m, multiplied by effective lanes. The BPR coefficient and exponent are 0.15 and 4.0."
+      ],
+      [
+        "Supply scenarios",
+        "Multipliers of 1.10, 1.20, 1.30 and 1.50 apply jointly to nominal storage and flow capacity on nine main roads. Vehicles can enter above nominal storage."
+      ],
+      [
+        "Population targets",
+        null
+      ],
+      [
+        "Government notification",
+        "18 messages (06:51–12:48) comprise 4 updates, 4 warnings and 10 orders. Shift only the start of 3 warnings and 7 orders for Paradise by ±30 min. Add the nonnegative household delay and the same channel offset (0–10 min for general messages, 0–8 for orders). Apply the earliest eligible time, then read at the next eligible 15-min update."
+      ],
+      [
+        "Road operation",
+        "15-min updates and snapshots. At the start of each recorded window, raise routing costs on links entering the mapped nodes. Lift the restriction at the end unless renewed. Lane availability and contraflow follow nist_road_supply_timeline.csv, a separate schedule based on NIST TN 2252 (Clark Road and Skyway, Tables 19 and 20)."
+      ],
+      [
+        "Rule baseline",
+        "Grajdura et al. (2021) measured preparation time from awareness to departure. The Rule configuration uses one gamma draw per household with an assumed mean of 99 min and shape 0.5. The model clips each draw to 0–450 min, rounds it to whole minutes and converts it to the nearest 15-min step. Preparation starts at the first update at or after the assigned awareness time. Immediate danger does not shorten that delay."
+      ]
+    ],
+    [
+      [
+        "Arm",
+        "Released, %",
+        "Release time¹",
+        "Base trips",
+        "Extra trips",
+        "All trips",
+        "Peak²"
+      ],
+      [
+        "Rule",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "P",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PD",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PDA",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "PDAT",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Policy",
+        "Source statistic",
+        "Application in TRACE"
+      ],
+      [
+        "P",
+        null,
+        "Update at every decision interval, including during an activity. Clip panic to [0, 10] and the other states to [0, 1]. Retain the previous state if lookup fails."
+      ],
+      [
+        "D",
+        null,
+        "Blend the compiled and rule-based impedance exponents. Combine relative free-flow costs with the origin-specific prior before drawing the initial exit."
+      ],
+      [
+        "A",
+        null,
+        "Use the most specific supported cell. Mask ineligible choices, normalize and draw. If no cell or positive mass remains, retain the underlying rule decision."
+      ],
+      [
+        "T",
+        null,
+        "Use the starting context. The first interval counts toward duration. Without a supported duration, no timer is set and the next decision remains available."
+      ]
+    ],
+    [
+      [
+        "Stage",
+        "Matched records from the “memory” run, steps 3–9"
+      ],
+      [
+        "07:30 and 07:45",
+        null
+      ],
+      [
+        "08:00 input",
+        "The 41-year-old resident had a car and wanted to keep the family together. The prompt reported no visible fire nearby and included the message “Official evacuation order applies to your current area (Concow). Leave immediately.”"
+      ],
+      [
+        "Cognition and P",
+        null
+      ],
+      [
+        "Action prompt",
+        "“An official evacuation order, nearby active fire, nearby burning building, or direct local threat should make evacuation the default.”"
+      ],
+      [
+        "Selected JSON fields",
+        "{\"hazard_level\": \"HIGH\", \"physical_action\": \"EVACUATE_DRIVE\", \"coordination_mode\": \"none\", \"route_exit_id\": \"exit_1\"}"
+      ],
+      [
+        "Execution",
+        "The model proposed driving every 15 minutes from 08:00 to 09:00. The simulator recorded STAY for the first four steps while the resident prepared, then EVACUATE_DRIVE at 09:00."
+      ]
+    ],
+    [
+      [
+        "Quantity",
+        "Value from the linked onset-based policy"
+      ],
+      [
+        "Context",
+        null
+      ],
+      [
+        "Action choice A",
+        null
+      ],
+      [
+        "Duration T",
+        null
+      ]
+    ],
+    [
+      [
+        "View",
+        "Weight",
+        "Scoring convention"
+      ],
+      [
+        "Intersections",
+        null,
+        null
+      ],
+      [
+        "Segments",
+        null,
+        null
+      ],
+      [
+        "Corridors",
+        null,
+        null
+      ],
+      [
+        "Calibration roads",
+        null,
+        null
+      ],
+      [
+        "Diagnostic roads",
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Category 5 threshold",
+        "Rule MAE",
+        "PDAT MAE",
+        "MAE reduction"
+      ],
+      [
+        "216 vehicles",
+        null,
+        null,
+        null
+      ],
+      [
+        "233 vehicles (reference)",
+        null,
+        null,
+        null
+      ],
+      [
+        "240 vehicles",
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Change to the policy",
+        "Mean error ratio",
+        "95% interval",
+        "Release time changed"
+      ],
+      [
+        "Omit preceding action from A",
+        null,
+        null,
+        null
+      ],
+      [
+        "Condition T on activity alone",
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Control",
+        "Mean N",
+        "Mean C",
+        "Trips",
+        "Peak",
+        "MAE",
+        "Below 1"
+      ],
+      [
+        "No history",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Activity only",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Count",
+        "PDA trips",
+        "PDAT trips",
+        "PDA peak",
+        "PDAT peak",
+        "Peak Δ",
+        "Trips Δ"
+      ],
+      [
+        "Onset",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Interval",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Configuration",
+        "Released",
+        "Median¹",
+        "MAE",
+        "Score²",
+        "T50, min",
+        "Exit, %"
+      ],
+      [
+        "Onset PDA",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Onset PDAT",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Interval PDA",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Interval PDAT",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Interrupted PDAT",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Reference",
+        "Outcome",
+        "Mean Δ",
+        "95% interval",
+        "Lower / tied / higher"
+      ],
+      [
+        "PDAT",
+        "Peak, vehicles",
+        null,
+        null,
+        null
+      ],
+      [
+        "PDAT",
+        "Trips",
+        null,
+        null,
+        null
+      ],
+      [
+        "PDAT",
+        "Category MAE",
+        null,
+        null,
+        null
+      ],
+      [
+        "PDAT",
+        "Exit share, pp",
+        null,
+        null,
+        null
+      ],
+      [
+        "PDAT",
+        "T50, min",
+        null,
+        null,
+        null
+      ],
+      [
+        "PDA",
+        "Peak, vehicles",
+        null,
+        null,
+        null
+      ],
+      [
+        "PDA",
+        "Trips",
+        null,
+        null,
+        null
+      ],
+      [
+        "PDA",
+        "Category MAE",
+        null,
+        null,
+        null
+      ],
+      [
+        "PDA",
+        "Exit share, pp",
+        null,
+        null,
+        null
+      ],
+      [
+        "PDA",
+        "T50, min",
+        null,
+        null,
+        null
+      ]
+    ],
+    [
+      [
+        "Study family and source",
+        "Variants",
+        "Mechanism and adaptation to Paradise"
+      ],
+      [
+        "Grajdura et al. (2022)",
+        null,
+        "Awareness and departure regressions generated household schedules with feasible travel modes. Published coefficients were retained and unavailable covariates were imputed."
+      ],
+      [
+        "I-ABWEM — Siam et al. (2022)",
+        null,
+        "Notification was set at 06:30. Participation and mode choice were paired with either zero delay or a Rayleigh-distributed delay before departure. The Rayleigh scale was assumed where unreported."
+      ],
+      [
+        "Beloglazov et al. (2016)",
+        null,
+        "One dynamic and three static departure triggers used case-specific visibility and warning inputs. All four used the same procedure to generate vehicle demand."
+      ],
+      [
+        "Roxborough — Gwynne et al. (2023)",
+        null,
+        "Gate observations and self-reports from a drill supplied alternative preparation times. Both configurations applied these delays from 06:30 and assumed that all households participated."
+      ],
+      [
+        "AgentSoz — Singh et al. (2023)",
+        null,
+        "Individual belief–desire–intention archetypes were mapped to household representatives to specify thresholds, delays and travel modes. Only this literature-derived configuration included official pickup."
+      ],
+      [
+        "WiSE E-PIF — Pishahang et al. (2025)",
+        null,
+        "Vulnerability-dependent waiting used a mean delay for each 300 m cell and an agent-specific exponential wait. Trips used the common feasibility rules and road model."
+      ]
+    ],
+    [
+      [
+        "Scenario",
+        "Exit, %",
+        "Δ pp",
+        "95% interval, pp",
+        "Δ T50",
+        "Δ peak",
+        "Gains¹"
+      ],
+      [
+        "Earlier government notification (−30 min)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Later government notification (+30 min)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Regional delays",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Earlier closures",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Later closures",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Pickup at 30 min",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Pickup at 75 min",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Remove category 6",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Supply +10%",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Supply +20%",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Supply +30%",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Supply +50%",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  ]
+]

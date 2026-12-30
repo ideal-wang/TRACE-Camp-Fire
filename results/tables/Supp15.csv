@@ -1,0 +1,4 @@
+﻿Category 5 threshold,Rule MAE,PDAT MAE,MAE reduction
+216 vehicles,1.032837,0.908953,11.99%
+233 vehicles (reference),1.030744,0.905041,12.20%
+240 vehicles,1.029945,0.903058,12.32%

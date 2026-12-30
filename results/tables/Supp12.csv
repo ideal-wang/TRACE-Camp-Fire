@@ -1,0 +1,7 @@
+﻿Stage,"Matched records from the “memory” run, steps 3–9"
+07:30 and 07:45,At both times the model returned EVAC_PREPARE as the intent and STAY as the physical action. The compiler assigned PREPARE to both intervals.
+08:00 input,The 41-year-old resident had a car and wanted to keep the family together. The prompt reported no visible fire nearby and included the message “Official evacuation order applies to your current area (Concow). Leave immediately.”
+Cognition and P,"The model set intent_type to EVACUATE_NOW and urgency to high. The changes in panic, normalcy bias and confusion contribute one observation (+3.0, −0.20, −0.05) to P."
+Action prompt,"“An official evacuation order, nearby active fire, nearby burning building, or direct local threat should make evacuation the default.”"
+Selected JSON fields,"{""hazard_level"": ""HIGH"", ""physical_action"": ""EVACUATE_DRIVE"", ""coordination_mode"": ""none"", ""route_exit_id"": ""exit_1""}"
+Execution,"The model proposed driving every 15 minutes from 08:00 to 09:00. The simulator recorded STAY for the first four steps while the resident prepared, then EVACUATE_DRIVE at 09:00."

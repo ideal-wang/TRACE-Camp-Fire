@@ -1,0 +1,71 @@
+{
+  "behavior": {
+    "end_time": "2018-11-08 14:30:00",
+    "use_fire_runtime": true,
+    "fire_observation_mode": "fast",
+    "threshold_shift": -0.25,
+    "fire_pressure_scale": 1.25,
+    "neighbor_warning_weight": 0.55,
+    "general_info_weight": 0.14,
+    "preparation_time_scale": 1.0,
+    "preparation_time_offset_min": 0,
+    "preparation_time_max_min": 450,
+    "awareness_receptivity_scale": 1.15,
+    "awareness_receptivity_offset_min": -26,
+    "general_alert_delay_scale": 1.0,
+    "general_alert_delay_offset_min": 0,
+    "order_alert_delay_scale": 1.0,
+    "order_alert_delay_offset_min": 0,
+    "social_neighbor_radius_m": 60,
+    "start_time": "2018-11-08 06:30:00",
+    "time_step_minutes": 15
+  },
+  "pickup": {
+    "enable_official_pickup": true,
+    "official_response_delay_min": 45,
+    "official_id_mode": "sequential"
+  },
+  "destination": {},
+  "road": {
+    "use_fire_runtime": true,
+    "fire_road_slowdown_mode": "literature_screening",
+    "nist_intersection_block_mode": "node_only",
+    "start_time": "2018-11-08 06:45:00",
+    "end_time": "2018-11-08 14:30:00",
+    "time_step_minutes": 15,
+    "vehicle_weight": 1.0,
+    "extra_vehicle_participation_rate": 0.78,
+    "traffic_congestion_model": "flow_bpr_with_storage_queue",
+    "vehicle_spacing_m": 8.0,
+    "flow_capacity_vph_per_lane": 1900.0,
+    "bpr_alpha": 0.15,
+    "bpr_beta": 4.0,
+    "max_drive_congestion_factor": 20.0,
+    "storage_overflow_strength": 4.0,
+    "downstream_spillback_threshold": 0.85,
+    "downstream_spillback_strength": 1.75,
+    "downstream_spillback_depth": 2,
+    "downstream_spillback_decay": 0.65,
+    "max_downstream_spillback_factor": 8.0,
+    "closed_edge_spillback_signal": 1.0,
+    "enable_vehicle_abandonment": true,
+    "abandonment_wait_threshold_min": 30.0,
+    "abandonment_max_walk_distance_m": 1000.0,
+    "dynamic_cost_replan": true,
+    "dynamic_cost_replan_relative_threshold": 0.15,
+    "minimum_replan_interval_min": 15.0,
+    "minimum_driver_age": 16,
+    "occupancy_mode": "transfer"
+  },
+  "validation": {
+    "levels": [
+      "corridor",
+      "segment",
+      "intersection"
+    ],
+    "intersection_cat2_min": 1,
+    "intersection_cat3_min": 2,
+    "intersection_cat4_min": 3,
+    "intersection_cat5_min": 233
+  }
+}

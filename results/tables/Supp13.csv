@@ -1,0 +1,4 @@
+﻿Quantity,Value from the linked onset-based policy
+Context,"Central Paradise, family with children, car and phone, low hazard, calm, no official or neighbor cue, first time and hazard intervals, no previous action. Exact A lookup. The cell contains 60 rows from 60 resident–runs in 8 runs."
+Action choice A,"Eligible labels in sampling order were monitor, prepare, wait, walk and follow. Counts were 58, 0, 2, 0 and 0. After smoothing and masking the other three labels, the probabilities were 117/125, 1/125, 5/125, 1/125 and 1/125. A draw of 0.943984 selected PREPARE."
+Duration T,"The exact type, cue and state cell contained 28 completed spells from 28 resident–runs in 4 runs. Counts for 15 through 120 min were 7, 6, 8, 6, 0, 1, 0 and 0. Adding 0.25 per bin gives 29, 25, 33, 25, 1, 5, 1 and 1 divided by 120. A draw of 0.821428 selected 60 min."

@@ -1,0 +1,51 @@
+{
+  "resident": "01002",
+  "has_relationships": true,
+  "has_vehicle": true,
+  "independent": true,
+  "early_evacuation_tendency": 0.09355373985449637,
+  "execution": [
+    {
+      "time": "2018-11-08 07:30:00",
+      "status": "NORMAL",
+      "nav_active": false,
+      "travel_mode": null
+    },
+    {
+      "time": "2018-11-08 07:45:00",
+      "status": "NORMAL",
+      "nav_active": false,
+      "travel_mode": null
+    },
+    {
+      "time": "2018-11-08 08:00:00",
+      "status": "PREPARING_TO_EVACUATE",
+      "nav_active": false,
+      "travel_mode": null
+    },
+    {
+      "time": "2018-11-08 08:15:00",
+      "status": "PREPARING_TO_EVACUATE",
+      "nav_active": false,
+      "travel_mode": null
+    },
+    {
+      "time": "2018-11-08 08:30:00",
+      "status": "PREPARING_TO_EVACUATE",
+      "nav_active": false,
+      "travel_mode": null
+    },
+    {
+      "time": "2018-11-08 08:45:00",
+      "status": "PREPARING_TO_EVACUATE",
+      "nav_active": false,
+      "travel_mode": null
+    },
+    {
+      "time": "2018-11-08 09:00:00",
+      "status": "EVACUATING",
+      "nav_active": true,
+      "travel_mode": "drive"
+    }
+  ]
+}

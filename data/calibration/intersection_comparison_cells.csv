@@ -1,0 +1,819 @@
+time,intersection_id,main_road,cross_street,longitude,latitude,real_category,sim_category,error,abs_error,within_one,real_severe,sim_severe,real_closed,sim_closed,sim_sum_vehicle_count,sim_max_segment_vehicle_count,sim_closed_segments,sim_functional_blocked_segments,sim_segment_rows
+2018-11-08 07:00:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 07:00:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 07:45:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 07:45:00,P039,Pearson Rd,Pentz Rd,-121.572418,39.747716,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 08:00:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 08:00:00,P075,Skyway,Clark Rd,-121.585492,39.797347,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P077,Skyway,Towhee Rd,-121.597518,39.785412,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P078,Skyway,Quail Way,-121.600184,39.783402,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P080,Skyway,Bille Rd,-121.6123,39.77039,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P081,Skyway,Maxwell Dr,-121.613933,39.766946,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P082,Skyway,Oliver Rd,-121.622173,39.762483,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P085,Skyway,Neal Rd,-121.638125,39.746161,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P086,Skyway,Princeton Way,-121.643845,39.746415,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:00:00,P087,Skyway,Skyway Crossroad,-121.65517,39.744042,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 08:15:00,P004,Pentz Rd,Gate Ln,-121.57962,39.79726,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P005,Pentz Rd,Drayer Dr,-121.579596,39.793623,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P006,Pentz Rd,Dean Rd,-121.579586,39.786871,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P007,Pentz Rd,Merrill Rd,-121.579567,39.781399,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P053,Clark Rd,Pheasant Ridge Dr,-121.585576,39.790539,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:15:00,P063,Clark Rd,American Way,-121.612859,39.736655,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P006,Pentz Rd,Dean Rd,-121.579586,39.786871,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P007,Pentz Rd,Merrill Rd,-121.579567,39.781399,2,2,0,0,True,False,False,False,False,1.0,1.0,0,0,2
+2018-11-08 08:30:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P013,Pentz Rd,Stearns Rd,-121.572716,39.741202,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P014,Pentz Rd,Malibu Dr,-121.574166,39.731339,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 08:30:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P028,Bille Rd,Oak Way,-121.603038,39.770397,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P036,Elliott Rd,Clark Rd,-121.606623,39.759495,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P039,Pearson Rd,Pentz Rd,-121.572418,39.747716,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 08:30:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P042,Pearson Rd,Edgewood Ln,-121.584358,39.74862,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P043,Pearson Rd,Sawmill Rd,-121.589016,39.748585,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P044,Pearson Rd,South Libby Rd,-121.593758,39.748599,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P053,Clark Rd,Pheasant Ridge Dr,-121.585576,39.790539,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 08:30:00,P075,Skyway,Clark Rd,-121.585492,39.797347,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,5,1,-4,4,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:30:00,P080,Skyway,Bille Rd,-121.6123,39.77039,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P006,Pentz Rd,Dean Rd,-121.579586,39.786871,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 08:45:00,P007,Pentz Rd,Merrill Rd,-121.579567,39.781399,5,3,-2,2,False,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 08:45:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,5,1,-4,4,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P013,Pentz Rd,Stearns Rd,-121.572716,39.741202,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P014,Pentz Rd,Malibu Dr,-121.574166,39.731339,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 08:45:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,1
+2018-11-08 08:45:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,2
+2018-11-08 08:45:00,P026,Bille Rd,Sawmill Rd,-121.588812,39.770451,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 08:45:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 08:45:00,P028,Bille Rd,Oak Way,-121.603038,39.770397,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P036,Elliott Rd,Clark Rd,-121.606623,39.759495,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P039,Pearson Rd,Pentz Rd,-121.572418,39.747716,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,1
+2018-11-08 08:45:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P043,Pearson Rd,Sawmill Rd,-121.589016,39.748585,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,1
+2018-11-08 08:45:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,3,1,1,True,False,False,False,False,2.0,2.0,0,0,2
+2018-11-08 08:45:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P085,Skyway,Neal Rd,-121.638125,39.746161,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 08:45:00,P094,Neal Rd,Skyway,-121.638125,39.746161,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 09:00:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,5.0,5.0,0,0,1
+2018-11-08 09:00:00,P004,Pentz Rd,Gate Ln,-121.57962,39.79726,4,4,0,0,True,True,True,False,False,6.0,5.0,0,0,2
+2018-11-08 09:00:00,P005,Pentz Rd,Drayer Dr,-121.579596,39.793623,4,4,0,0,True,True,True,False,False,27.0,26.0,0,0,2
+2018-11-08 09:00:00,P006,Pentz Rd,Dean Rd,-121.579586,39.786871,4,4,0,0,True,True,True,False,False,37.0,26.0,0,0,2
+2018-11-08 09:00:00,P007,Pentz Rd,Merrill Rd,-121.579567,39.781399,5,4,-1,1,True,True,True,False,False,19.0,11.0,0,0,2
+2018-11-08 09:00:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,4,4,0,0,True,True,True,False,False,15.0,9.0,0,0,2
+2018-11-08 09:00:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,4,4,0,0,True,True,True,False,False,24.0,18.0,0,0,2
+2018-11-08 09:00:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,5,4,-1,1,True,True,True,False,False,19.0,18.0,0,0,2
+2018-11-08 09:00:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,4,4,0,0,True,True,True,False,False,10.0,9.0,0,0,2
+2018-11-08 09:00:00,P013,Pentz Rd,Stearns Rd,-121.572716,39.741202,4,4,0,0,True,True,True,False,False,26.0,17.0,0,0,2
+2018-11-08 09:00:00,P014,Pentz Rd,Malibu Dr,-121.574166,39.731339,4,4,0,0,True,True,True,False,False,17.0,17.0,0,0,1
+2018-11-08 09:00:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,4,4,0,0,True,True,True,False,False,8.0,5.0,0,0,2
+2018-11-08 09:00:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,4,4,0,0,True,True,True,False,False,5.0,5.0,0,0,2
+2018-11-08 09:00:00,P022,Wagstaff Rd,Skyway,-121.606277,39.777652,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 09:00:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,4,4,0,0,True,True,True,False,False,3.0,3.0,0,0,1
+2018-11-08 09:00:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,4,4,0,0,True,True,True,False,False,6.0,3.0,0,0,2
+2018-11-08 09:00:00,P026,Bille Rd,Sawmill Rd,-121.588812,39.770451,4,4,0,0,True,True,True,False,False,13.0,10.0,0,0,2
+2018-11-08 09:00:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,4,4,0,0,True,True,True,False,False,12.0,10.0,0,0,2
+2018-11-08 09:00:00,P028,Bille Rd,Oak Way,-121.603038,39.770397,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 09:00:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 09:00:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 09:00:00,P036,Elliott Rd,Clark Rd,-121.606623,39.759495,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,2
+2018-11-08 09:00:00,P038,Elliott Rd,Skyway,-121.623899,39.75948,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,1
+2018-11-08 09:00:00,P039,Pearson Rd,Pentz Rd,-121.572418,39.747716,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,1
+2018-11-08 09:00:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,2
+2018-11-08 09:00:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 09:00:00,P042,Pearson Rd,Edgewood Ln,-121.584358,39.74862,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 09:00:00,P043,Pearson Rd,Sawmill Rd,-121.589016,39.748585,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 09:00:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 09:00:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,2,2,0,0,True,False,False,False,False,1.0,1.0,0,0,2
+2018-11-08 09:00:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 09:00:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,6.0,6.0,0,0,1
+2018-11-08 09:00:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,4,2,2,False,False,True,False,False,10.0,6.0,0,0,2
+2018-11-08 09:00:00,P053,Clark Rd,Pheasant Ridge Dr,-121.585576,39.790539,4,4,0,0,True,True,True,False,False,14.0,10.0,0,0,2
+2018-11-08 09:00:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,4,4,0,0,True,True,True,False,False,12.0,10.0,0,0,2
+2018-11-08 09:00:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 09:00:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 09:00:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,2,3,1,1,True,False,False,False,False,2.0,2.0,0,0,2
+2018-11-08 09:00:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 09:00:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,11.0,11.0,0,0,1
+2018-11-08 09:00:00,P075,Skyway,Clark Rd,-121.585492,39.797347,4,7,3,3,False,True,True,False,True,13.0,11.0,1,0,2
+2018-11-08 09:00:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,7,7,0,0,True,True,True,True,True,5.0,3.0,1,0,2
+2018-11-08 09:00:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,3.0,2.0,0,0,2
+2018-11-08 09:00:00,P081,Skyway,Maxwell Dr,-121.613933,39.766946,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 09:00:00,P082,Skyway,Oliver Rd,-121.622173,39.762483,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 09:00:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 09:00:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,2,4,2,2,False,False,True,False,False,5.0,5.0,0,0,2
+2018-11-08 09:00:00,P085,Skyway,Neal Rd,-121.638125,39.746161,2,4,2,2,False,False,True,False,False,5.0,5.0,0,0,2
+2018-11-08 09:00:00,P086,Skyway,Princeton Way,-121.643845,39.746415,2,3,1,1,True,False,False,False,False,2.0,2.0,0,0,2
+2018-11-08 09:00:00,P102,Foster Rd,Roe Rd,-121.626762,39.741075,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 09:00:00,P103,Foster Rd,Wayland Rd,-121.636287,39.726585,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 09:00:00,P104,Foster Rd,Neal Rd,-121.655544,39.727447,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,0
+2018-11-08 09:15:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,25.0,25.0,0,0,1
+2018-11-08 09:15:00,P004,Pentz Rd,Gate Ln,-121.57962,39.79726,4,4,0,0,True,True,True,False,False,62.0,37.0,0,0,2
+2018-11-08 09:15:00,P005,Pentz Rd,Drayer Dr,-121.579596,39.793623,1,4,3,3,False,False,True,False,False,118.0,81.0,0,0,2
+2018-11-08 09:15:00,P006,Pentz Rd,Dean Rd,-121.579586,39.786871,1,4,3,3,False,False,True,False,False,138.0,81.0,0,0,2
+2018-11-08 09:15:00,P007,Pentz Rd,Merrill Rd,-121.579567,39.781399,3,4,1,1,True,False,True,False,False,72.0,57.0,0,0,2
+2018-11-08 09:15:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,5,4,-1,1,True,True,True,False,False,33.0,18.0,0,0,2
+2018-11-08 09:15:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,5,4,-1,1,True,True,True,False,False,109.0,94.0,0,0,2
+2018-11-08 09:15:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,3,4,1,1,True,False,True,False,False,144.0,94.0,0,0,2
+2018-11-08 09:15:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,4,4,0,0,True,True,True,False,False,168.0,118.0,0,0,2
+2018-11-08 09:15:00,P013,Pentz Rd,Stearns Rd,-121.572716,39.741202,4,5,1,1,True,True,True,False,False,216.0,118.0,0,0,2
+2018-11-08 09:15:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,4,4,0,0,True,True,True,False,False,43.0,31.0,0,0,2
+2018-11-08 09:15:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,4,4,0,0,True,True,True,False,False,16.0,12.0,0,0,2
+2018-11-08 09:15:00,P022,Wagstaff Rd,Skyway,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,8.0,4.0,0,0,2
+2018-11-08 09:15:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,4,4,0,0,True,True,True,False,False,7.0,7.0,0,0,1
+2018-11-08 09:15:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,4,4,0,0,True,True,True,False,False,22.0,15.0,0,0,2
+2018-11-08 09:15:00,P026,Bille Rd,Sawmill Rd,-121.588812,39.770451,4,4,0,0,True,True,True,False,False,55.0,40.0,0,0,2
+2018-11-08 09:15:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,4,4,0,0,True,True,True,False,False,51.0,40.0,0,0,2
+2018-11-08 09:15:00,P028,Bille Rd,Oak Way,-121.603038,39.770397,4,4,0,0,True,True,True,False,False,28.0,17.0,0,0,2
+2018-11-08 09:15:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,4,0,0,True,True,True,False,False,17.0,17.0,0,0,2
+2018-11-08 09:15:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 09:15:00,P035,Elliott Rd,Ingalls Rd,-121.598413,39.75954,4,4,0,0,True,True,True,False,False,45.0,35.0,0,0,2
+2018-11-08 09:15:00,P036,Elliott Rd,Clark Rd,-121.606623,39.759495,4,4,0,0,True,True,True,False,False,10.0,10.0,0,0,2
+2018-11-08 09:15:00,P039,Pearson Rd,Pentz Rd,-121.572418,39.747716,4,4,0,0,True,True,True,False,False,7.0,7.0,0,0,1
+2018-11-08 09:15:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,4,4,0,0,True,True,True,False,False,11.0,7.0,0,0,2
+2018-11-08 09:15:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,4,4,0,0,True,True,True,False,False,10.0,6.0,0,0,2
+2018-11-08 09:15:00,P042,Pearson Rd,Edgewood Ln,-121.584358,39.74862,4,4,0,0,True,True,True,False,False,25.0,19.0,0,0,2
+2018-11-08 09:15:00,P043,Pearson Rd,Sawmill Rd,-121.589016,39.748585,4,4,0,0,True,True,True,False,False,21.0,19.0,0,0,2
+2018-11-08 09:15:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,15.0,15.0,0,0,1
+2018-11-08 09:15:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,4,2,2,False,False,True,False,False,46.0,31.0,0,0,2
+2018-11-08 09:15:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,4,4,0,0,True,True,True,False,False,60.0,35.0,0,0,2
+2018-11-08 09:15:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,4,4,0,0,True,True,True,False,False,25.0,25.0,0,0,2
+2018-11-08 09:15:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,4,4,0,0,True,True,True,False,False,13.0,13.0,0,0,2
+2018-11-08 09:15:00,P075,Skyway,Clark Rd,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,20.0,16.0,0,0,2
+2018-11-08 09:15:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,3,4,1,1,True,False,True,False,False,14.0,10.0,0,0,2
+2018-11-08 09:15:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,17.0,14.0,0,0,2
+2018-11-08 09:15:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,3.0,3.0,0,0,2
+2018-11-08 09:15:00,P081,Skyway,Maxwell Dr,-121.613933,39.766946,4,4,0,0,True,True,True,False,False,13.0,13.0,0,0,2
+2018-11-08 09:15:00,P082,Skyway,Oliver Rd,-121.622173,39.762483,4,4,0,0,True,True,True,False,False,26.0,13.0,0,0,2
+2018-11-08 09:15:00,P094,Neal Rd,Skyway,-121.638125,39.746161,1,4,3,3,False,False,True,False,False,10.0,10.0,0,0,1
+2018-11-08 09:15:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,1,4,3,3,False,False,True,False,False,11.0,10.0,0,0,2
+2018-11-08 09:30:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,20.0,20.0,0,0,1
+2018-11-08 09:30:00,P004,Pentz Rd,Gate Ln,-121.57962,39.79726,4,4,0,0,True,True,True,False,False,42.0,22.0,0,0,2
+2018-11-08 09:30:00,P005,Pentz Rd,Drayer Dr,-121.579596,39.793623,1,4,3,3,False,False,True,False,False,58.0,36.0,0,0,2
+2018-11-08 09:30:00,P006,Pentz Rd,Dean Rd,-121.579586,39.786871,1,4,3,3,False,False,True,False,False,47.0,36.0,0,0,2
+2018-11-08 09:30:00,P007,Pentz Rd,Merrill Rd,-121.579567,39.781399,3,4,1,1,True,False,True,False,False,41.0,30.0,0,0,2
+2018-11-08 09:30:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,5,4,-1,1,True,True,True,False,False,76.0,51.0,0,0,2
+2018-11-08 09:30:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,5,5,0,0,True,True,True,False,False,329.0,304.0,0,0,2
+2018-11-08 09:30:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,3,5,2,2,False,False,True,False,False,419.0,304.0,0,0,2
+2018-11-08 09:30:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,3,5,2,2,False,False,True,False,False,399.0,284.0,0,0,2
+2018-11-08 09:30:00,P013,Pentz Rd,Stearns Rd,-121.572716,39.741202,4,5,1,1,True,True,True,False,False,636.0,352.0,0,0,2
+2018-11-08 09:30:00,P014,Pentz Rd,Malibu Dr,-121.574166,39.731339,4,5,1,1,True,True,True,False,False,352.0,352.0,0,0,1
+2018-11-08 09:30:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,4,4,0,0,True,True,True,False,False,40.0,33.0,0,0,2
+2018-11-08 09:30:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,4,4,0,0,True,True,True,False,False,14.0,7.0,0,0,2
+2018-11-08 09:30:00,P022,Wagstaff Rd,Skyway,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,34.0,27.0,0,0,2
+2018-11-08 09:30:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,5,4,-1,1,True,True,True,False,False,3.0,3.0,0,0,1
+2018-11-08 09:30:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,4,4,0,0,True,True,True,False,False,19.0,16.0,0,0,2
+2018-11-08 09:30:00,P026,Bille Rd,Sawmill Rd,-121.588812,39.770451,4,4,0,0,True,True,True,False,False,34.0,18.0,0,0,2
+2018-11-08 09:30:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,4,4,0,0,True,True,True,False,False,26.0,18.0,0,0,2
+2018-11-08 09:30:00,P028,Bille Rd,Oak Way,-121.603038,39.770397,4,4,0,0,True,True,True,False,False,23.0,15.0,0,0,2
+2018-11-08 09:30:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,4,0,0,True,True,True,False,False,20.0,15.0,0,0,2
+2018-11-08 09:30:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,8.0,5.0,0,0,2
+2018-11-08 09:30:00,P039,Pearson Rd,Pentz Rd,-121.572418,39.747716,3,4,1,1,True,False,True,False,False,29.0,29.0,0,0,1
+2018-11-08 09:30:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,5,4,-1,1,True,True,True,False,False,54.0,29.0,0,0,2
+2018-11-08 09:30:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,5,4,-1,1,True,True,True,False,False,28.0,25.0,0,0,2
+2018-11-08 09:30:00,P042,Pearson Rd,Edgewood Ln,-121.584358,39.74862,5,4,-1,1,True,True,True,False,False,16.0,13.0,0,0,2
+2018-11-08 09:30:00,P043,Pearson Rd,Sawmill Rd,-121.589016,39.748585,4,4,0,0,True,True,True,False,False,23.0,13.0,0,0,2
+2018-11-08 09:30:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,4,4,0,0,True,True,True,False,False,48.0,26.0,0,0,2
+2018-11-08 09:30:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,2,4,2,2,False,False,True,False,False,37.0,26.0,0,0,2
+2018-11-08 09:30:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,2,4,2,2,False,False,True,False,False,32.0,21.0,0,0,2
+2018-11-08 09:30:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,2,4,2,2,False,False,True,False,False,21.0,21.0,0,0,1
+2018-11-08 09:30:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,6.0,6.0,0,0,1
+2018-11-08 09:30:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,4,2,2,False,False,True,False,False,17.0,11.0,0,0,2
+2018-11-08 09:30:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,4,4,0,0,True,True,True,False,False,58.0,39.0,0,0,2
+2018-11-08 09:30:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,4,4,0,0,True,True,True,False,False,19.0,19.0,0,0,2
+2018-11-08 09:30:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,4,4,0,0,True,True,True,False,False,38.0,38.0,0,0,2
+2018-11-08 09:30:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,4,4,0,0,True,True,True,False,False,111.0,71.0,0,0,2
+2018-11-08 09:30:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,4,4,0,0,True,True,True,False,False,116.0,71.0,0,0,2
+2018-11-08 09:30:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,4,4,0,0,True,True,True,False,False,99.0,54.0,0,0,2
+2018-11-08 09:30:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,58.0,58.0,0,0,1
+2018-11-08 09:30:00,P075,Skyway,Clark Rd,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,67.0,58.0,0,0,2
+2018-11-08 09:30:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,5,4,-1,1,True,True,True,False,False,18.0,9.0,0,0,2
+2018-11-08 09:30:00,P078,Skyway,Quail Way,-121.600184,39.783402,5,4,-1,1,True,True,True,False,False,14.0,7.0,0,0,2
+2018-11-08 09:30:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,36.0,29.0,0,0,2
+2018-11-08 09:30:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,38.0,29.0,0,0,2
+2018-11-08 09:30:00,P081,Skyway,Maxwell Dr,-121.613933,39.766946,4,4,0,0,True,True,True,False,False,48.0,39.0,0,0,2
+2018-11-08 09:30:00,P082,Skyway,Oliver Rd,-121.622173,39.762483,4,4,0,0,True,True,True,False,False,70.0,39.0,0,0,2
+2018-11-08 09:30:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,69.0,38.0,0,0,2
+2018-11-08 09:30:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,4,0,0,True,True,True,False,False,139.0,101.0,0,0,2
+2018-11-08 09:30:00,P086,Skyway,Princeton Way,-121.643845,39.746415,2,4,2,2,False,False,True,False,False,49.0,42.0,0,0,2
+2018-11-08 09:30:00,P087,Skyway,Skyway Crossroad,-121.65517,39.744042,2,4,2,2,False,False,True,False,False,42.0,42.0,0,0,1
+2018-11-08 09:45:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,3.0,3.0,0,0,1
+2018-11-08 09:45:00,P004,Pentz Rd,Gate Ln,-121.57962,39.79726,1,4,3,3,False,False,True,False,False,6.0,3.0,0,0,2
+2018-11-08 09:45:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,5,4,-1,1,True,True,True,False,False,45.0,24.0,0,0,2
+2018-11-08 09:45:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,5,7,2,2,False,True,True,False,True,65.0,41.0,1,0,2
+2018-11-08 09:45:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,7,7,0,0,True,True,True,True,True,54.0,41.0,2,0,2
+2018-11-08 09:45:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,5,7,2,2,False,True,True,False,True,18.0,13.0,1,0,2
+2018-11-08 09:45:00,P013,Pentz Rd,Stearns Rd,-121.572716,39.741202,4,4,0,0,True,True,True,False,False,31.0,26.0,0,0,2
+2018-11-08 09:45:00,P014,Pentz Rd,Malibu Dr,-121.574166,39.731339,4,4,0,0,True,True,True,False,False,26.0,26.0,0,0,1
+2018-11-08 09:45:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,4,4,0,0,True,True,True,False,False,92.0,52.0,0,0,2
+2018-11-08 09:45:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,5,4,-1,1,True,True,True,False,False,72.0,40.0,0,0,2
+2018-11-08 09:45:00,P022,Wagstaff Rd,Skyway,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,49.0,32.0,0,0,2
+2018-11-08 09:45:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,5,4,-1,1,True,True,True,False,False,5.0,5.0,0,0,1
+2018-11-08 09:45:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,5,4,-1,1,True,True,True,False,False,19.0,14.0,0,0,2
+2018-11-08 09:45:00,P036,Elliott Rd,Clark Rd,-121.606623,39.759495,4,4,0,0,True,True,True,False,False,45.0,38.0,0,0,2
+2018-11-08 09:45:00,P038,Elliott Rd,Skyway,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,37.0,37.0,0,0,1
+2018-11-08 09:45:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,5,4,-1,1,True,True,True,False,False,48.0,44.0,0,0,2
+2018-11-08 09:45:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,5,4,-1,1,True,True,True,False,False,51.0,44.0,0,0,2
+2018-11-08 09:45:00,P042,Pearson Rd,Edgewood Ln,-121.584358,39.74862,5,4,-1,1,True,True,True,False,False,101.0,94.0,0,0,2
+2018-11-08 09:45:00,P043,Pearson Rd,Sawmill Rd,-121.589016,39.748585,4,4,0,0,True,True,True,False,False,115.0,94.0,0,0,2
+2018-11-08 09:45:00,P044,Pearson Rd,South Libby Rd,-121.593758,39.748599,4,4,0,0,True,True,True,False,False,134.0,113.0,0,0,2
+2018-11-08 09:45:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,4,4,0,0,True,True,True,False,False,196.0,113.0,0,0,2
+2018-11-08 09:45:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,4,4,0,0,True,True,True,False,False,121.0,83.0,0,0,2
+2018-11-08 09:45:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,2,4,2,2,False,False,True,False,False,55.0,38.0,0,0,2
+2018-11-08 09:45:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,2,4,2,2,False,False,True,False,False,35.0,18.0,0,0,2
+2018-11-08 09:45:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,2,4,2,2,False,False,True,False,False,18.0,18.0,0,0,1
+2018-11-08 09:45:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,1
+2018-11-08 09:45:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,4,2,2,False,False,True,False,False,3.0,2.0,0,0,2
+2018-11-08 09:45:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,4,4,0,0,True,True,True,False,False,94.0,77.0,0,0,2
+2018-11-08 09:45:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,4,4,0,0,True,True,True,False,False,87.0,77.0,0,0,2
+2018-11-08 09:45:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,4,4,0,0,True,True,True,False,False,151.0,87.0,0,0,2
+2018-11-08 09:45:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,4,4,0,0,True,True,True,False,False,118.0,64.0,0,0,2
+2018-11-08 09:45:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,4,4,0,0,True,True,True,False,False,82.0,54.0,0,0,2
+2018-11-08 09:45:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,4,4,0,0,True,True,True,False,False,113.0,85.0,0,0,2
+2018-11-08 09:45:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,2,4,2,2,False,False,True,False,False,196.0,109.0,0,0,2
+2018-11-08 09:45:00,P063,Clark Rd,American Way,-121.612859,39.736655,2,5,3,3,False,False,True,False,False,219.0,132.0,0,0,2
+2018-11-08 09:45:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,2,4,2,2,False,False,True,False,False,132.0,132.0,0,0,1
+2018-11-08 09:45:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,31.0,31.0,0,0,1
+2018-11-08 09:45:00,P075,Skyway,Clark Rd,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,63.0,32.0,0,0,2
+2018-11-08 09:45:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,5,4,-1,1,True,True,True,False,False,74.0,42.0,0,0,2
+2018-11-08 09:45:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,63.0,37.0,0,0,2
+2018-11-08 09:45:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,53.0,37.0,0,0,2
+2018-11-08 09:45:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,53.0,38.0,0,0,2
+2018-11-08 09:45:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,4,0,0,True,True,True,False,False,97.0,87.0,0,0,2
+2018-11-08 10:00:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,67.0,67.0,0,0,1
+2018-11-08 10:00:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,5,4,-1,1,True,True,True,False,False,36.0,23.0,0,0,2
+2018-11-08 10:00:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,3,4,1,1,True,False,True,False,False,79.0,56.0,0,0,2
+2018-11-08 10:00:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,3,4,1,1,True,False,True,False,False,65.0,56.0,0,0,2
+2018-11-08 10:00:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,3,4,1,1,True,False,True,False,False,18.0,9.0,0,0,2
+2018-11-08 10:00:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,4,4,0,0,True,True,True,False,False,18.0,14.0,0,0,2
+2018-11-08 10:00:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,5,4,-1,1,True,True,True,False,False,41.0,27.0,0,0,2
+2018-11-08 10:00:00,P022,Wagstaff Rd,Skyway,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,35.0,27.0,0,0,2
+2018-11-08 10:00:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,5,7,2,2,False,True,True,False,True,3.0,3.0,1,0,1
+2018-11-08 10:00:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,7,7,0,0,True,True,True,True,True,13.0,10.0,2,0,2
+2018-11-08 10:00:00,P036,Elliott Rd,Clark Rd,-121.606623,39.759495,4,4,0,0,True,True,True,False,False,16.0,16.0,0,0,2
+2018-11-08 10:00:00,P037,Elliott Rd,Maxwell Dr,-121.612384,39.759497,4,4,0,0,True,True,True,False,False,176.0,176.0,0,0,2
+2018-11-08 10:00:00,P038,Elliott Rd,Skyway,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,176.0,176.0,0,0,1
+2018-11-08 10:00:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,5,4,-1,1,True,True,True,False,False,62.0,58.0,0,0,2
+2018-11-08 10:00:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,5,4,-1,1,True,True,True,False,False,78.0,58.0,0,0,2
+2018-11-08 10:00:00,P042,Pearson Rd,Edgewood Ln,-121.584358,39.74862,5,4,-1,1,True,True,True,False,False,154.0,134.0,0,0,2
+2018-11-08 10:00:00,P043,Pearson Rd,Sawmill Rd,-121.589016,39.748585,4,4,0,0,True,True,True,False,False,193.0,134.0,0,0,2
+2018-11-08 10:00:00,P044,Pearson Rd,South Libby Rd,-121.593758,39.748599,4,4,0,0,True,True,True,False,False,167.0,108.0,0,0,2
+2018-11-08 10:00:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,4,5,1,1,True,True,True,False,False,220.0,112.0,0,0,2
+2018-11-08 10:00:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,4,4,0,0,True,True,True,False,False,215.0,112.0,0,0,2
+2018-11-08 10:00:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,4,4,0,0,True,True,True,False,False,163.0,103.0,0,0,2
+2018-11-08 10:00:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,4,4,0,0,True,True,True,False,False,80.0,60.0,0,0,2
+2018-11-08 10:00:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,4,4,0,0,True,True,True,False,False,20.0,20.0,0,0,1
+2018-11-08 10:00:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,1
+2018-11-08 10:00:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,4,2,2,False,False,True,False,False,12.0,10.0,0,0,2
+2018-11-08 10:00:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,4,4,0,0,True,True,True,False,False,41.0,21.0,0,0,2
+2018-11-08 10:00:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,4,4,0,0,True,True,True,False,False,28.0,20.0,0,0,2
+2018-11-08 10:00:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,4,4,0,0,True,True,True,False,False,33.0,25.0,0,0,2
+2018-11-08 10:00:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,4,4,0,0,True,True,True,False,False,53.0,28.0,0,0,2
+2018-11-08 10:00:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,4,4,0,0,True,True,True,False,False,50.0,28.0,0,0,2
+2018-11-08 10:00:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,4,4,0,0,True,True,True,False,False,29.0,22.0,0,0,2
+2018-11-08 10:00:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,2,4,2,2,False,False,True,False,False,41.0,34.0,0,0,2
+2018-11-08 10:00:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,2,4,2,2,False,False,True,False,False,122.0,88.0,0,0,2
+2018-11-08 10:00:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,3,4,1,1,True,False,True,False,False,140.0,88.0,0,0,2
+2018-11-08 10:00:00,P063,Clark Rd,American Way,-121.612859,39.736655,3,4,1,1,True,False,True,False,False,114.0,62.0,0,0,2
+2018-11-08 10:00:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,2,4,2,2,False,False,True,False,False,62.0,62.0,0,0,1
+2018-11-08 10:00:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,14.0,14.0,0,0,1
+2018-11-08 10:00:00,P075,Skyway,Clark Rd,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,41.0,27.0,0,0,2
+2018-11-08 10:00:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,5,4,-1,1,True,True,True,False,False,69.0,42.0,0,0,2
+2018-11-08 10:00:00,P078,Skyway,Quail Way,-121.600184,39.783402,5,4,-1,1,True,True,True,False,False,35.0,18.0,0,0,2
+2018-11-08 10:00:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,101.0,83.0,0,0,2
+2018-11-08 10:00:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,103.0,83.0,0,0,2
+2018-11-08 10:00:00,P081,Skyway,Maxwell Dr,-121.613933,39.766946,4,4,0,0,True,True,True,False,False,43.0,23.0,0,0,2
+2018-11-08 10:00:00,P082,Skyway,Oliver Rd,-121.622173,39.762483,4,4,0,0,True,True,True,False,False,47.0,24.0,0,0,2
+2018-11-08 10:00:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,32.0,24.0,0,0,2
+2018-11-08 10:00:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,4,0,0,True,True,True,False,False,147.0,139.0,0,0,2
+2018-11-08 10:00:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,4,0,0,True,True,True,False,False,157.0,139.0,0,0,2
+2018-11-08 10:00:00,P086,Skyway,Princeton Way,-121.643845,39.746415,4,4,0,0,True,True,True,False,False,105.0,87.0,0,0,2
+2018-11-08 10:00:00,P087,Skyway,Skyway Crossroad,-121.65517,39.744042,4,4,0,0,True,True,True,False,False,87.0,87.0,0,0,1
+2018-11-08 10:00:00,P094,Neal Rd,Skyway,-121.638125,39.746161,2,4,2,2,False,False,True,False,False,75.0,75.0,0,0,1
+2018-11-08 10:00:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,2,4,2,2,False,False,True,False,False,202.0,127.0,0,0,2
+2018-11-08 10:00:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,2,4,2,2,False,False,True,False,False,127.0,127.0,0,0,1
+2018-11-08 10:15:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,79.0,79.0,0,0,1
+2018-11-08 10:15:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,5,4,-1,1,True,True,True,False,False,29.0,23.0,0,0,2
+2018-11-08 10:15:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,3,4,1,1,True,False,True,False,False,41.0,41.0,0,0,2
+2018-11-08 10:15:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,3,3,0,0,True,False,False,False,False,2.0,2.0,0,0,2
+2018-11-08 10:15:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,2,4,2,2,False,False,True,False,False,6.0,5.0,0,0,2
+2018-11-08 10:15:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,3,4,1,1,True,False,True,False,False,6.0,5.0,0,0,2
+2018-11-08 10:15:00,P022,Wagstaff Rd,Skyway,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,64.0,63.0,0,0,2
+2018-11-08 10:15:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,5,7,2,2,False,True,True,False,True,2.0,2.0,1,0,1
+2018-11-08 10:15:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,7,7,0,0,True,True,True,True,True,2.0,2.0,2,0,2
+2018-11-08 10:15:00,P028,Bille Rd,Oak Way,-121.603038,39.770397,4,4,0,0,True,True,True,False,False,13.0,11.0,0,0,2
+2018-11-08 10:15:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,4,0,0,True,True,True,False,False,17.0,11.0,0,0,2
+2018-11-08 10:15:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,24.0,18.0,0,0,2
+2018-11-08 10:15:00,P038,Elliott Rd,Skyway,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,51.0,51.0,0,0,1
+2018-11-08 10:15:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,3,4,1,1,True,False,True,False,False,106.0,100.0,0,0,2
+2018-11-08 10:15:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,5,4,-1,1,True,True,True,False,False,104.0,100.0,0,0,2
+2018-11-08 10:15:00,P042,Pearson Rd,Edgewood Ln,-121.584358,39.74862,5,4,-1,1,True,True,True,False,False,69.0,65.0,0,0,2
+2018-11-08 10:15:00,P043,Pearson Rd,Sawmill Rd,-121.589016,39.748585,4,4,0,0,True,True,True,False,False,82.0,65.0,0,0,2
+2018-11-08 10:15:00,P044,Pearson Rd,South Libby Rd,-121.593758,39.748599,4,4,0,0,True,True,True,False,False,54.0,37.0,0,0,2
+2018-11-08 10:15:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,4,6,2,2,False,True,True,False,True,81.0,44.0,1,1,2
+2018-11-08 10:15:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,4,6,2,2,False,True,True,False,True,116.0,72.0,2,2,2
+2018-11-08 10:15:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,4,4,0,0,True,True,True,False,False,114.0,67.0,0,0,2
+2018-11-08 10:15:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,4,4,0,0,True,True,True,False,False,47.0,47.0,0,0,1
+2018-11-08 10:15:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,3.0,3.0,0,0,1
+2018-11-08 10:15:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,4,2,2,False,False,True,False,False,4.0,3.0,0,0,2
+2018-11-08 10:15:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,4,6,2,2,False,True,True,False,True,14.0,7.0,1,1,2
+2018-11-08 10:15:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,4,6,2,2,False,True,True,False,True,20.0,13.0,2,2,2
+2018-11-08 10:15:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,6,6,0,0,True,True,True,True,True,18.0,13.0,2,2,2
+2018-11-08 10:15:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,6,6,0,0,True,True,True,True,True,538.0,533.0,1,1,2
+2018-11-08 10:15:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,3,5,2,2,False,False,True,False,False,589.0,533.0,0,0,2
+2018-11-08 10:15:00,P063,Clark Rd,American Way,-121.612859,39.736655,3,4,1,1,True,False,True,False,False,101.0,56.0,0,0,2
+2018-11-08 10:15:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,2,4,2,2,False,False,True,False,False,45.0,45.0,0,0,1
+2018-11-08 10:15:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,4.0,4.0,0,0,1
+2018-11-08 10:15:00,P075,Skyway,Clark Rd,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,17.0,13.0,0,0,2
+2018-11-08 10:15:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,30.0,16.0,0,0,2
+2018-11-08 10:15:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,30.0,16.0,0,0,2
+2018-11-08 10:15:00,P081,Skyway,Maxwell Dr,-121.613933,39.766946,4,4,0,0,True,True,True,False,False,78.0,64.0,0,0,2
+2018-11-08 10:15:00,P082,Skyway,Oliver Rd,-121.622173,39.762483,4,4,0,0,True,True,True,False,False,139.0,75.0,0,0,2
+2018-11-08 10:15:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,196.0,121.0,0,0,2
+2018-11-08 10:15:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,5,1,1,True,True,True,False,False,351.0,230.0,0,0,2
+2018-11-08 10:15:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,5,1,1,True,True,True,False,False,256.0,230.0,0,0,2
+2018-11-08 10:15:00,P086,Skyway,Princeton Way,-121.643845,39.746415,5,4,-1,1,True,True,True,False,False,186.0,160.0,0,0,2
+2018-11-08 10:15:00,P087,Skyway,Skyway Crossroad,-121.65517,39.744042,5,4,-1,1,True,True,True,False,False,160.0,160.0,0,0,1
+2018-11-08 10:15:00,P094,Neal Rd,Skyway,-121.638125,39.746161,2,4,2,2,False,False,True,False,False,90.0,90.0,0,0,1
+2018-11-08 10:15:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,4,4,0,0,True,True,True,False,False,191.0,101.0,0,0,2
+2018-11-08 10:15:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,4,4,0,0,True,True,True,False,False,101.0,101.0,0,0,1
+2018-11-08 10:15:00,P101,Foster Rd,Buschmann Rd,-121.626624,39.748524,2,4,2,2,False,False,True,False,False,13.0,13.0,0,0,1
+2018-11-08 10:15:00,P102,Foster Rd,Roe Rd,-121.626762,39.741075,2,4,2,2,False,False,True,False,False,71.0,58.0,0,0,2
+2018-11-08 10:15:00,P103,Foster Rd,Wayland Rd,-121.636287,39.726585,4,4,0,0,True,True,True,False,False,58.0,58.0,0,0,1
+2018-11-08 10:15:00,P104,Foster Rd,Neal Rd,-121.655544,39.727447,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,0
+2018-11-08 10:30:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,31.0,31.0,0,0,1
+2018-11-08 10:30:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,5,4,-1,1,True,True,True,False,False,37.0,27.0,0,0,2
+2018-11-08 10:30:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,3,4,1,1,True,False,True,False,False,55.0,28.0,0,0,2
+2018-11-08 10:30:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,3,4,1,1,True,False,True,False,False,38.0,28.0,0,0,2
+2018-11-08 10:30:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,3,4,1,1,True,False,True,False,False,14.0,10.0,0,0,2
+2018-11-08 10:30:00,P013,Pentz Rd,Stearns Rd,-121.572716,39.741202,3,4,1,1,True,False,True,False,False,19.0,15.0,0,0,2
+2018-11-08 10:30:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,1,4,3,3,False,False,True,False,False,19.0,15.0,0,0,2
+2018-11-08 10:30:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,5,7,2,2,False,True,True,False,True,0.0,0.0,1,0,1
+2018-11-08 10:30:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 10:30:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,2
+2018-11-08 10:30:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,2
+2018-11-08 10:30:00,P031,Bille Rd,Lucky John Rd,-121.617124,39.770368,4,4,0,0,True,True,True,False,False,10.0,9.0,0,0,2
+2018-11-08 10:30:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,3,4,1,1,True,False,True,False,False,112.0,101.0,0,0,2
+2018-11-08 10:30:00,P043,Pearson Rd,Sawmill Rd,-121.589016,39.748585,4,4,0,0,True,True,True,False,False,28.0,21.0,0,0,2
+2018-11-08 10:30:00,P044,Pearson Rd,South Libby Rd,-121.593758,39.748599,4,4,0,0,True,True,True,False,False,24.0,17.0,0,0,2
+2018-11-08 10:30:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,4,6,2,2,False,True,True,False,True,27.0,17.0,1,1,2
+2018-11-08 10:30:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,4,6,2,2,False,True,True,False,True,61.0,51.0,2,2,2
+2018-11-08 10:30:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,4,6,2,2,False,True,True,False,True,67.0,51.0,1,1,2
+2018-11-08 10:30:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,4,4,0,0,True,True,True,False,False,32.0,16.0,0,0,2
+2018-11-08 10:30:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,3.0,3.0,0,0,1
+2018-11-08 10:30:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,4,2,2,False,False,True,False,False,3.0,3.0,0,0,2
+2018-11-08 10:30:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,1,4,3,3,False,False,True,False,False,50.0,29.0,0,0,2
+2018-11-08 10:30:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,1,4,3,3,False,False,True,False,False,37.0,29.0,0,0,2
+2018-11-08 10:30:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,4,4,0,0,True,True,True,False,False,35.0,27.0,0,0,2
+2018-11-08 10:30:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,4,4,0,0,True,True,True,False,False,83.0,56.0,0,0,2
+2018-11-08 10:30:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,4,6,2,2,False,True,True,False,True,100.0,56.0,1,1,2
+2018-11-08 10:30:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 10:30:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,6,7,1,1,True,True,True,True,True,815.0,815.0,2,1,2
+2018-11-08 10:30:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,7,7,0,0,True,True,True,True,True,1139.0,815.0,2,0,2
+2018-11-08 10:30:00,P063,Clark Rd,American Way,-121.612859,39.736655,7,7,0,0,True,True,True,True,True,335.0,324.0,2,1,2
+2018-11-08 10:30:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,6,6,0,0,True,True,True,True,True,11.0,11.0,1,1,1
+2018-11-08 10:30:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,5.0,5.0,0,0,1
+2018-11-08 10:30:00,P075,Skyway,Clark Rd,-121.585492,39.797347,4,4,0,0,True,True,True,False,False,7.0,5.0,0,0,2
+2018-11-08 10:30:00,P078,Skyway,Quail Way,-121.600184,39.783402,5,2,-3,3,False,True,False,False,False,1.0,1.0,0,0,2
+2018-11-08 10:30:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,3.0,3.0,0,0,2
+2018-11-08 10:30:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,26.0,23.0,0,0,2
+2018-11-08 10:30:00,P086,Skyway,Princeton Way,-121.643845,39.746415,5,4,-1,1,True,True,True,False,False,124.0,122.0,0,0,2
+2018-11-08 10:30:00,P087,Skyway,Skyway Crossroad,-121.65517,39.744042,3,4,1,1,True,False,True,False,False,122.0,122.0,0,0,1
+2018-11-08 10:30:00,P094,Neal Rd,Skyway,-121.638125,39.746161,2,4,2,2,False,False,True,False,False,39.0,39.0,0,0,1
+2018-11-08 10:30:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,4,4,0,0,True,True,True,False,False,147.0,108.0,0,0,2
+2018-11-08 10:30:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,4,4,0,0,True,True,True,False,False,108.0,108.0,0,0,1
+2018-11-08 10:30:00,P101,Foster Rd,Buschmann Rd,-121.626624,39.748524,4,4,0,0,True,True,True,False,False,12.0,12.0,0,0,1
+2018-11-08 10:30:00,P102,Foster Rd,Roe Rd,-121.626762,39.741075,2,4,2,2,False,False,True,False,False,66.0,54.0,0,0,2
+2018-11-08 10:30:00,P103,Foster Rd,Wayland Rd,-121.636287,39.726585,4,4,0,0,True,True,True,False,False,54.0,54.0,0,0,1
+2018-11-08 10:30:00,P104,Foster Rd,Neal Rd,-121.655544,39.727447,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,0
+2018-11-08 10:45:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,11.0,11.0,0,0,1
+2018-11-08 10:45:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,4,4,0,0,True,True,True,False,False,33.0,27.0,0,0,2
+2018-11-08 10:45:00,P011,Pentz Rd,FRH to Chaney Ln,-121.572527,39.750935,3,4,1,1,True,False,True,False,False,49.0,48.0,0,0,2
+2018-11-08 10:45:00,P012,Pentz Rd,Pearson Rd,-121.572418,39.747716,3,4,1,1,True,False,True,False,False,6.0,5.0,0,0,2
+2018-11-08 10:45:00,P013,Pentz Rd,Stearns Rd,-121.572716,39.741202,3,4,1,1,True,False,True,False,False,60.0,55.0,0,0,2
+2018-11-08 10:45:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,1,4,3,3,False,False,True,False,False,9.0,8.0,0,0,2
+2018-11-08 10:45:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,1,4,3,3,False,False,True,False,False,3.0,2.0,0,0,2
+2018-11-08 10:45:00,P022,Wagstaff Rd,Skyway,-121.606277,39.777652,1,4,3,3,False,False,True,False,False,11.0,9.0,0,0,2
+2018-11-08 10:45:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 10:45:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,6,6,0,0,True,True,True,True,True,1.0,1.0,2,2,2
+2018-11-08 10:45:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,1,4,3,3,False,False,True,False,False,4.0,3.0,0,0,2
+2018-11-08 10:45:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,4,0,0,True,True,True,False,False,9.0,8.0,0,0,2
+2018-11-08 10:45:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,4.0,3.0,0,0,2
+2018-11-08 10:45:00,P031,Bille Rd,Lucky John Rd,-121.617124,39.770368,4,4,0,0,True,True,True,False,False,11.0,8.0,0,0,2
+2018-11-08 10:45:00,P036,Elliott Rd,Clark Rd,-121.606623,39.759495,4,4,0,0,True,True,True,False,False,24.0,16.0,0,0,2
+2018-11-08 10:45:00,P038,Elliott Rd,Skyway,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,54.0,54.0,0,0,1
+2018-11-08 10:45:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,3,4,1,1,True,False,True,False,False,153.0,148.0,0,0,2
+2018-11-08 10:45:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,3,4,1,1,True,False,True,False,False,149.0,148.0,0,0,2
+2018-11-08 10:45:00,P042,Pearson Rd,Edgewood Ln,-121.584358,39.74862,3,4,1,1,True,False,True,False,False,6.0,5.0,0,0,2
+2018-11-08 10:45:00,P043,Pearson Rd,Sawmill Rd,-121.589016,39.748585,3,4,1,1,True,False,True,False,False,11.0,6.0,0,0,2
+2018-11-08 10:45:00,P044,Pearson Rd,South Libby Rd,-121.593758,39.748599,4,4,0,0,True,True,True,False,False,6.0,6.0,0,0,2
+2018-11-08 10:45:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 10:45:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,4,4,0,0,True,True,True,False,False,28.0,28.0,0,0,2
+2018-11-08 10:45:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,4,4,0,0,True,True,True,False,False,79.0,51.0,0,0,2
+2018-11-08 10:45:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 10:45:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,6,4,4,False,False,True,False,True,0.0,0.0,1,1,2
+2018-11-08 10:45:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,1,4,3,3,False,False,True,False,False,17.0,11.0,0,0,2
+2018-11-08 10:45:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,1,4,3,3,False,False,True,False,False,32.0,21.0,0,0,2
+2018-11-08 10:45:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,4,4,0,0,True,True,True,False,False,48.0,27.0,0,0,2
+2018-11-08 10:45:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,4,4,0,0,True,True,True,False,False,87.0,60.0,0,0,2
+2018-11-08 10:45:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,4,4,0,0,True,True,True,False,False,92.0,60.0,0,0,2
+2018-11-08 10:45:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,4,4,0,0,True,True,True,False,False,32.0,32.0,0,0,2
+2018-11-08 10:45:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 10:45:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,2,5,3,3,False,False,True,False,False,634.0,634.0,0,0,2
+2018-11-08 10:45:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,3,5,2,2,False,False,True,False,False,958.0,634.0,0,0,2
+2018-11-08 10:45:00,P063,Clark Rd,American Way,-121.612859,39.736655,3,5,2,2,False,False,True,False,False,329.0,324.0,0,0,2
+2018-11-08 10:45:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,3,4,1,1,True,False,True,False,False,5.0,5.0,0,0,1
+2018-11-08 10:45:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,4,6,2,2,False,True,True,False,True,12.0,12.0,1,1,1
+2018-11-08 10:45:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,12.0,12.0,1,1,2
+2018-11-08 10:45:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 10:45:00,P082,Skyway,Oliver Rd,-121.622173,39.762483,4,4,0,0,True,True,True,False,False,123.0,80.0,0,0,2
+2018-11-08 10:45:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,5,1,1,True,True,True,False,False,232.0,152.0,0,0,2
+2018-11-08 10:45:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,5,1,1,True,True,True,False,False,375.0,223.0,0,0,2
+2018-11-08 10:45:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,5,1,1,True,True,True,False,False,240.0,223.0,0,0,2
+2018-11-08 10:45:00,P086,Skyway,Princeton Way,-121.643845,39.746415,5,4,-1,1,True,True,True,False,False,152.0,135.0,0,0,2
+2018-11-08 10:45:00,P087,Skyway,Skyway Crossroad,-121.65517,39.744042,3,4,1,1,True,False,True,False,False,135.0,135.0,0,0,1
+2018-11-08 10:45:00,P094,Neal Rd,Skyway,-121.638125,39.746161,2,4,2,2,False,False,True,False,False,45.0,45.0,0,0,1
+2018-11-08 10:45:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,4,4,0,0,True,True,True,False,False,85.0,85.0,0,0,1
+2018-11-08 10:45:00,P101,Foster Rd,Buschmann Rd,-121.626624,39.748524,4,4,0,0,True,True,True,False,False,24.0,24.0,0,0,1
+2018-11-08 10:45:00,P102,Foster Rd,Roe Rd,-121.626762,39.741075,4,4,0,0,True,True,True,False,False,75.0,51.0,0,0,2
+2018-11-08 10:45:00,P103,Foster Rd,Wayland Rd,-121.636287,39.726585,4,4,0,0,True,True,True,False,False,51.0,51.0,0,0,1
+2018-11-08 10:45:00,P104,Foster Rd,Neal Rd,-121.655544,39.727447,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,0
+2018-11-08 11:00:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,4,4,0,0,True,True,True,False,False,20.0,20.0,0,0,1
+2018-11-08 11:00:00,P007,Pentz Rd,Merrill Rd,-121.579567,39.781399,3,3,0,0,True,False,False,False,False,2.0,2.0,0,0,2
+2018-11-08 11:00:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,4,4,0,0,True,True,True,False,False,141.0,104.0,0,0,2
+2018-11-08 11:00:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,3,4,1,1,True,False,True,False,False,157.0,104.0,0,0,2
+2018-11-08 11:00:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,1,4,3,3,False,False,True,False,False,36.0,30.0,0,0,2
+2018-11-08 11:00:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,1,4,3,3,False,False,True,False,False,11.0,6.0,0,0,2
+2018-11-08 11:00:00,P022,Wagstaff Rd,Skyway,-121.606277,39.777652,1,4,3,3,False,False,True,False,False,6.0,5.0,0,0,2
+2018-11-08 11:00:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 11:00:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,6,6,0,0,True,True,True,True,True,1.0,1.0,2,2,2
+2018-11-08 11:00:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,4,0,0,True,True,True,False,False,4.0,3.0,0,0,2
+2018-11-08 11:00:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,6.0,3.0,0,0,2
+2018-11-08 11:00:00,P031,Bille Rd,Lucky John Rd,-121.617124,39.770368,4,4,0,0,True,True,True,False,False,3.0,3.0,0,0,2
+2018-11-08 11:00:00,P032,Bille Rd,Graham Rd,-121.621761,39.770415,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,2
+2018-11-08 11:00:00,P033,Bille Rd,Oliver Rd,-121.626534,39.770497,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,1
+2018-11-08 11:00:00,P036,Elliott Rd,Clark Rd,-121.606623,39.759495,4,4,0,0,True,True,True,False,False,10.0,10.0,0,0,2
+2018-11-08 11:00:00,P037,Elliott Rd,Maxwell Dr,-121.612384,39.759497,4,4,0,0,True,True,True,False,False,60.0,60.0,0,0,2
+2018-11-08 11:00:00,P038,Elliott Rd,Skyway,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,60.0,60.0,0,0,1
+2018-11-08 11:00:00,P044,Pearson Rd,South Libby Rd,-121.593758,39.748599,1,4,3,3,False,False,True,False,False,9.0,7.0,0,0,2
+2018-11-08 11:00:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 11:00:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 11:00:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,4,4,0,0,True,True,True,False,False,7.0,5.0,0,0,2
+2018-11-08 11:00:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,4,4,0,0,True,True,True,False,False,24.0,19.0,0,0,2
+2018-11-08 11:00:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,4,4,0,0,True,True,True,False,False,19.0,19.0,0,0,1
+2018-11-08 11:00:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 11:00:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,2
+2018-11-08 11:00:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,1,4,3,3,False,False,True,False,False,48.0,39.0,0,0,2
+2018-11-08 11:00:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,1,4,3,3,False,False,True,False,False,48.0,39.0,0,0,2
+2018-11-08 11:00:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,1,4,3,3,False,False,True,False,False,21.0,12.0,0,0,2
+2018-11-08 11:00:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,4,4,0,0,True,True,True,False,False,18.0,12.0,0,0,2
+2018-11-08 11:00:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,4,4,0,0,True,True,True,False,False,13.0,7.0,0,0,2
+2018-11-08 11:00:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,4,4,0,0,True,True,True,False,False,7.0,7.0,0,0,2
+2018-11-08 11:00:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,4,4,0,0,True,True,True,False,False,3.0,3.0,0,0,2
+2018-11-08 11:00:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,2,4,2,2,False,False,True,False,False,10.0,7.0,0,0,2
+2018-11-08 11:00:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,3,5,2,2,False,False,True,False,False,276.0,269.0,0,0,2
+2018-11-08 11:00:00,P063,Clark Rd,American Way,-121.612859,39.736655,3,6,3,3,False,False,True,False,True,291.0,269.0,1,1,2
+2018-11-08 11:00:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,6,6,0,0,True,True,True,True,True,22.0,22.0,1,1,1
+2018-11-08 11:00:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 11:00:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,1.0,1.0,1,1,2
+2018-11-08 11:00:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,4.0,4.0,0,0,2
+2018-11-08 11:00:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,9.0,5.0,0,0,2
+2018-11-08 11:00:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,171.0,100.0,0,0,2
+2018-11-08 11:00:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,5,1,1,True,True,True,False,False,427.0,356.0,0,0,2
+2018-11-08 11:00:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,5,1,1,True,True,True,False,False,368.0,356.0,0,0,2
+2018-11-08 11:00:00,P086,Skyway,Princeton Way,-121.643845,39.746415,5,5,0,0,True,True,True,False,False,219.0,207.0,0,0,2
+2018-11-08 11:00:00,P087,Skyway,Skyway Crossroad,-121.65517,39.744042,3,4,1,1,True,False,True,False,False,207.0,207.0,0,0,1
+2018-11-08 11:00:00,P094,Neal Rd,Skyway,-121.638125,39.746161,4,4,0,0,True,True,True,False,False,39.0,39.0,0,0,1
+2018-11-08 11:00:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,4,4,0,0,True,True,True,False,False,109.0,70.0,0,0,2
+2018-11-08 11:00:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,4,4,0,0,True,True,True,False,False,70.0,70.0,0,0,1
+2018-11-08 11:00:00,P103,Foster Rd,Wayland Rd,-121.636287,39.726585,4,4,0,0,True,True,True,False,False,36.0,36.0,0,0,1
+2018-11-08 11:00:00,P104,Foster Rd,Neal Rd,-121.655544,39.727447,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,0
+2018-11-08 11:15:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,1,4,3,3,False,False,True,False,False,15.0,15.0,0,0,1
+2018-11-08 11:15:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,4,4,0,0,True,True,True,False,False,82.0,71.0,0,0,2
+2018-11-08 11:15:00,P010,Pentz Rd,Norwood Dr,-121.574514,39.763625,3,4,1,1,True,False,True,False,False,159.0,88.0,0,0,2
+2018-11-08 11:15:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,2,4,2,2,False,False,True,False,False,8.0,5.0,0,0,2
+2018-11-08 11:15:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,2,4,2,2,False,False,True,False,False,7.0,4.0,0,0,2
+2018-11-08 11:15:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 11:15:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 11:15:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,1,3,2,2,False,False,False,False,False,2.0,1.0,0,0,2
+2018-11-08 11:15:00,P028,Bille Rd,Oak Way,-121.603038,39.770397,4,3,-1,1,True,True,False,False,False,2.0,1.0,0,0,2
+2018-11-08 11:15:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,2,-2,2,False,True,False,False,False,1.0,1.0,0,0,2
+2018-11-08 11:15:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 11:15:00,P031,Bille Rd,Lucky John Rd,-121.617124,39.770368,4,4,0,0,True,True,True,False,False,4.0,4.0,0,0,2
+2018-11-08 11:15:00,P032,Bille Rd,Graham Rd,-121.621761,39.770415,4,4,0,0,True,True,True,False,False,8.0,4.0,0,0,2
+2018-11-08 11:15:00,P033,Bille Rd,Oliver Rd,-121.626534,39.770497,4,4,0,0,True,True,True,False,False,4.0,4.0,0,0,1
+2018-11-08 11:15:00,P036,Elliott Rd,Clark Rd,-121.606623,39.759495,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 11:15:00,P037,Elliott Rd,Maxwell Dr,-121.612384,39.759497,1,4,3,3,False,False,True,False,False,25.0,25.0,0,0,2
+2018-11-08 11:15:00,P038,Elliott Rd,Skyway,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,25.0,25.0,0,0,1
+2018-11-08 11:15:00,P044,Pearson Rd,South Libby Rd,-121.593758,39.748599,1,6,5,5,False,False,True,False,True,0.0,0.0,1,1,2
+2018-11-08 11:15:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,6,6,0,0,True,True,True,True,True,4.0,4.0,2,2,2
+2018-11-08 11:15:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 11:15:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,6,4,4,False,False,True,False,True,0.0,0.0,1,1,2
+2018-11-08 11:15:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,1,4,3,3,False,False,True,False,False,25.0,21.0,0,0,2
+2018-11-08 11:15:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,1,4,3,3,False,False,True,False,False,26.0,21.0,0,0,2
+2018-11-08 11:15:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,4,6,2,2,False,True,True,False,True,59.0,57.0,1,1,2
+2018-11-08 11:15:00,P063,Clark Rd,American Way,-121.612859,39.736655,6,6,0,0,True,True,True,True,True,3.0,2.0,2,2,2
+2018-11-08 11:15:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,6,6,0,0,True,True,True,True,True,1.0,1.0,1,1,1
+2018-11-08 11:15:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,1,6,5,5,False,False,True,False,True,0.0,0.0,1,1,1
+2018-11-08 11:15:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,2
+2018-11-08 11:15:00,P078,Skyway,Quail Way,-121.600184,39.783402,5,1,-4,4,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 11:15:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,6.0,6.0,0,0,2
+2018-11-08 11:15:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,6.0,6.0,0,0,2
+2018-11-08 11:15:00,P081,Skyway,Maxwell Dr,-121.613933,39.766946,4,4,0,0,True,True,True,False,False,3.0,3.0,0,0,2
+2018-11-08 11:15:00,P082,Skyway,Oliver Rd,-121.622173,39.762483,4,4,0,0,True,True,True,False,False,163.0,160.0,0,0,2
+2018-11-08 11:15:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,5,1,1,True,True,True,False,False,245.0,160.0,0,0,2
+2018-11-08 11:15:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,5,1,1,True,True,True,False,False,424.0,339.0,0,0,2
+2018-11-08 11:15:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,5,1,1,True,True,True,False,False,362.0,339.0,0,0,2
+2018-11-08 11:15:00,P086,Skyway,Princeton Way,-121.643845,39.746415,3,5,2,2,False,False,True,False,False,323.0,300.0,0,0,2
+2018-11-08 11:15:00,P087,Skyway,Skyway Crossroad,-121.65517,39.744042,3,5,2,2,False,False,True,False,False,300.0,300.0,0,0,1
+2018-11-08 11:15:00,P094,Neal Rd,Skyway,-121.638125,39.746161,4,4,0,0,True,True,True,False,False,67.0,67.0,0,0,1
+2018-11-08 11:15:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,4,4,0,0,True,True,True,False,False,141.0,74.0,0,0,2
+2018-11-08 11:15:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,4,4,0,0,True,True,True,False,False,74.0,74.0,0,0,1
+2018-11-08 11:30:00,P004,Pentz Rd,Gate Ln,-121.57962,39.79726,6,6,0,0,True,True,True,True,True,6.0,6.0,1,1,2
+2018-11-08 11:30:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,4,4,0,0,True,True,True,False,False,38.0,37.0,0,0,2
+2018-11-08 11:30:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,1,4,3,3,False,False,True,False,False,4.0,4.0,0,0,2
+2018-11-08 11:30:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 11:30:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 11:30:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 11:30:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,4,3,-1,1,True,True,False,False,False,2.0,1.0,0,0,2
+2018-11-08 11:30:00,P030,Bille Rd,Skyway,-121.6123,39.77039,4,3,-1,1,True,True,False,False,False,2.0,1.0,0,0,2
+2018-11-08 11:30:00,P036,Elliott Rd,Clark Rd,-121.606623,39.759495,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 11:30:00,P037,Elliott Rd,Maxwell Dr,-121.612384,39.759497,1,4,3,3,False,False,True,False,False,41.0,41.0,0,0,2
+2018-11-08 11:30:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,4,6,2,2,False,True,True,False,True,15.0,12.0,2,2,2
+2018-11-08 11:30:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,4,6,2,2,False,True,True,False,True,21.0,12.0,1,1,2
+2018-11-08 11:30:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,4,4,0,0,True,True,True,False,False,12.0,9.0,0,0,2
+2018-11-08 11:30:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,4,4,0,0,True,True,True,False,False,3.0,3.0,0,0,1
+2018-11-08 11:30:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 11:30:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,2,6,4,4,False,False,True,False,True,0.0,0.0,1,1,2
+2018-11-08 11:30:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,1,4,3,3,False,False,True,False,False,3.0,3.0,0,0,2
+2018-11-08 11:30:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,1,4,3,3,False,False,True,False,False,4.0,3.0,0,0,2
+2018-11-08 11:30:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,1,2,1,1,True,False,False,False,False,1.0,1.0,0,0,2
+2018-11-08 11:30:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 11:30:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,1,6,5,5,False,False,True,False,True,9.0,9.0,1,1,2
+2018-11-08 11:30:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,4,6,2,2,False,True,True,False,True,9.0,9.0,2,2,2
+2018-11-08 11:30:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 11:30:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,6,7,1,1,True,True,True,True,True,151.0,151.0,2,1,2
+2018-11-08 11:30:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,7,7,0,0,True,True,True,True,True,151.0,151.0,2,0,2
+2018-11-08 11:30:00,P063,Clark Rd,American Way,-121.612859,39.736655,7,7,0,0,True,True,True,True,True,1.0,1.0,2,1,2
+2018-11-08 11:30:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,6,6,0,0,True,True,True,True,True,1.0,1.0,1,1,1
+2018-11-08 11:30:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,3.0,3.0,1,1,2
+2018-11-08 11:30:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,5,4,-1,1,True,True,True,False,False,6.0,3.0,0,0,2
+2018-11-08 11:30:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,4,4,0,0,True,True,True,False,False,103.0,103.0,0,0,2
+2018-11-08 11:30:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,4,0,0,True,True,True,False,False,108.0,103.0,0,0,2
+2018-11-08 11:30:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,5,1,1,True,True,True,False,False,725.0,697.0,0,0,2
+2018-11-08 11:30:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,5,1,1,True,True,True,False,False,903.0,697.0,0,0,2
+2018-11-08 11:30:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,5,1,1,True,True,True,False,False,218.0,206.0,0,0,2
+2018-11-08 11:30:00,P086,Skyway,Princeton Way,-121.643845,39.746415,3,5,2,2,False,False,True,False,False,381.0,369.0,0,0,2
+2018-11-08 11:30:00,P087,Skyway,Skyway Crossroad,-121.65517,39.744042,3,5,2,2,False,False,True,False,False,369.0,369.0,0,0,1
+2018-11-08 11:30:00,P094,Neal Rd,Skyway,-121.638125,39.746161,4,4,0,0,True,True,True,False,False,49.0,49.0,0,0,1
+2018-11-08 11:30:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,4,4,0,0,True,True,True,False,False,189.0,140.0,0,0,2
+2018-11-08 11:30:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,4,4,0,0,True,True,True,False,False,140.0,140.0,0,0,1
+2018-11-08 11:30:00,P101,Foster Rd,Buschmann Rd,-121.626624,39.748524,4,4,0,0,True,True,True,False,False,4.0,4.0,0,0,1
+2018-11-08 11:30:00,P102,Foster Rd,Roe Rd,-121.626762,39.741075,4,4,0,0,True,True,True,False,False,27.0,23.0,0,0,2
+2018-11-08 11:30:00,P103,Foster Rd,Wayland Rd,-121.636287,39.726585,4,4,0,0,True,True,True,False,False,23.0,23.0,0,0,1
+2018-11-08 11:30:00,P104,Foster Rd,Neal Rd,-121.655544,39.727447,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,0
+2018-11-08 11:45:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,4,4,0,0,True,True,True,False,False,102.0,102.0,0,0,2
+2018-11-08 11:45:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,4,6,2,2,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 11:45:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 11:45:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,1,3,2,2,False,False,False,False,False,2.0,2.0,0,0,2
+2018-11-08 11:45:00,P028,Bille Rd,Oak Way,-121.603038,39.770397,1,4,3,3,False,False,True,False,False,3.0,2.0,0,0,2
+2018-11-08 11:45:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,1,2,1,1,True,False,False,False,False,1.0,1.0,0,0,2
+2018-11-08 11:45:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,3,4,1,1,True,False,True,False,False,13.0,13.0,0,0,2
+2018-11-08 11:45:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,3,4,1,1,True,False,True,False,False,14.0,13.0,0,0,2
+2018-11-08 11:45:00,P042,Pearson Rd,Edgewood Ln,-121.584358,39.74862,3,2,-1,1,True,False,False,False,False,1.0,1.0,0,0,2
+2018-11-08 11:45:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,2,6,4,4,False,False,True,False,True,7.0,7.0,2,2,2
+2018-11-08 11:45:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,4,6,2,2,False,True,True,False,True,7.0,7.0,1,1,2
+2018-11-08 11:45:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 11:45:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,1
+2018-11-08 11:45:00,P051,Clark Rd,Skyway,-121.585492,39.797347,4,7,3,3,False,True,True,False,True,0.0,0.0,1,1,1
+2018-11-08 11:45:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,7,7,0,0,True,True,True,True,True,0.0,0.0,2,1,2
+2018-11-08 11:45:00,P053,Clark Rd,Pheasant Ridge Dr,-121.585576,39.790539,7,7,0,0,True,True,True,True,True,1.0,1.0,2,0,2
+2018-11-08 11:45:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,1,7,6,6,False,False,True,False,True,2.0,1.0,1,0,2
+2018-11-08 11:45:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,1,2,1,1,True,False,False,False,False,1.0,1.0,0,0,2
+2018-11-08 11:45:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,2,6,4,4,False,False,True,False,True,0.0,0.0,2,2,2
+2018-11-08 11:45:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 11:45:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,6,6,0,0,True,True,True,True,True,98.0,98.0,1,1,2
+2018-11-08 11:45:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,1.0,1.0,2,2,2
+2018-11-08 11:45:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,6,6,0,0,True,True,True,True,True,4.0,3.0,1,1,2
+2018-11-08 11:45:00,P080,Skyway,Bille Rd,-121.6123,39.77039,4,5,1,1,True,True,True,False,False,330.0,328.0,0,0,2
+2018-11-08 11:45:00,P082,Skyway,Oliver Rd,-121.622173,39.762483,4,5,1,1,True,True,True,False,False,676.0,347.0,0,0,2
+2018-11-08 11:45:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,5,1,1,True,True,True,False,False,374.0,347.0,0,0,2
+2018-11-08 11:45:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,4,0,0,True,True,True,False,False,157.0,130.0,0,0,2
+2018-11-08 11:45:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,4,0,0,True,True,True,False,False,133.0,130.0,0,0,2
+2018-11-08 11:45:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,4,4,0,0,True,True,True,False,False,98.0,79.0,0,0,2
+2018-11-08 12:00:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,1,6,5,5,False,False,True,False,True,0.0,0.0,1,1,1
+2018-11-08 12:00:00,P004,Pentz Rd,Gate Ln,-121.57962,39.79726,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 12:00:00,P005,Pentz Rd,Drayer Dr,-121.579596,39.793623,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 12:00:00,P009,Pentz Rd,Bille Rd,-121.579283,39.77016,2,5,3,3,False,False,True,False,False,662.0,333.0,0,0,2
+2018-11-08 12:00:00,P014,Pentz Rd,Malibu Dr,-121.574166,39.731339,3,5,2,2,False,False,True,False,False,283.0,283.0,0,0,1
+2018-11-08 12:00:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,2,5,3,3,False,False,True,False,False,277.0,277.0,0,0,2
+2018-11-08 12:00:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,2,6,4,4,False,False,True,False,True,0.0,0.0,1,1,1
+2018-11-08 12:00:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 12:00:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:00:00,P028,Bille Rd,Oak Way,-121.603038,39.770397,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:00:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:00:00,P030,Bille Rd,Skyway,-121.6123,39.77039,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:00:00,P040,Pearson Rd,Hilbe Dr,-121.576578,39.750777,3,4,1,1,True,False,True,False,False,29.0,29.0,0,0,2
+2018-11-08 12:00:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,3,4,1,1,True,False,True,False,False,59.0,30.0,0,0,2
+2018-11-08 12:00:00,P042,Pearson Rd,Edgewood Ln,-121.584358,39.74862,3,4,1,1,True,False,True,False,False,31.0,30.0,0,0,2
+2018-11-08 12:00:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,6,6,0,0,True,True,True,True,True,1.0,1.0,2,2,2
+2018-11-08 12:00:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,1,6,5,5,False,False,True,False,True,0.0,0.0,2,2,2
+2018-11-08 12:00:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,4,6,2,2,False,True,True,False,True,2.0,2.0,1,1,2
+2018-11-08 12:00:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,4,3,-1,1,True,True,False,False,False,2.0,2.0,0,0,2
+2018-11-08 12:00:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,1
+2018-11-08 12:00:00,P051,Clark Rd,Skyway,-121.585492,39.797347,6,7,1,1,True,True,True,True,True,0.0,0.0,1,1,1
+2018-11-08 12:00:00,P052,Clark Rd,Cabernet Ln,-121.58502,39.79601,7,7,0,0,True,True,True,True,True,0.0,0.0,2,1,2
+2018-11-08 12:00:00,P053,Clark Rd,Pheasant Ridge Dr,-121.585576,39.790539,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 12:00:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,1,7,6,6,False,False,True,False,True,0.0,0.0,1,0,2
+2018-11-08 12:00:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:00:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:00:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,1,6,5,5,False,False,True,False,True,0.0,0.0,2,2,2
+2018-11-08 12:00:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 12:00:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,6,6,0,0,True,True,True,True,True,1.0,1.0,1,1,2
+2018-11-08 12:00:00,P074,Skyway,Pentz Rd,-121.58084,39.80047,1,6,5,5,False,False,True,False,True,0.0,0.0,1,1,1
+2018-11-08 12:00:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,2
+2018-11-08 12:00:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,5,1,-4,4,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:00:00,P080,Skyway,Bille Rd,-121.6123,39.77039,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:00:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,4,4,0,0,True,True,True,False,False,112.0,112.0,0,0,2
+2018-11-08 12:00:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,4,0,0,True,True,True,False,False,199.0,112.0,0,0,2
+2018-11-08 12:00:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,4,0,0,True,True,True,False,False,91.0,87.0,0,0,2
+2018-11-08 12:00:00,P094,Neal Rd,Skyway,-121.638125,39.746161,4,4,0,0,True,True,True,False,False,12.0,12.0,0,0,1
+2018-11-08 12:00:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,4,4,0,0,True,True,True,False,False,71.0,59.0,0,0,2
+2018-11-08 12:00:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,5,4,-1,1,True,True,True,False,False,59.0,59.0,0,0,1
+2018-11-08 12:15:00,P003,Pentz Rd,Skyway,-121.58084,39.80047,1,6,5,5,False,False,True,False,True,0.0,0.0,1,1,1
+2018-11-08 12:15:00,P004,Pentz Rd,Gate Ln,-121.57962,39.79726,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 12:15:00,P005,Pentz Rd,Drayer Dr,-121.579596,39.793623,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 12:15:00,P020,Wagstaff Rd,Clark Rd,-121.590629,39.777704,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P021,Wagstaff Rd,Oak Way - Rocky Ln,-121.598305,39.777669,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,1,6,5,5,False,False,True,False,True,0.0,0.0,1,1,1
+2018-11-08 12:15:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 12:15:00,P027,Bille Rd,Clark Rd,-121.5977,39.77044,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P028,Bille Rd,Oak Way,-121.603038,39.770397,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P029,Bille Rd,Berkshire Ave,-121.609221,39.770394,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P030,Bille Rd,Skyway,-121.6123,39.77039,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P038,Elliott Rd,Skyway,-121.623899,39.75948,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 12:15:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,1
+2018-11-08 12:15:00,P051,Clark Rd,Skyway,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,1
+2018-11-08 12:15:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P056,Clark Rd,Bille Rd,-121.5977,39.77044,1,4,3,3,False,False,True,False,False,96.0,96.0,0,0,2
+2018-11-08 12:15:00,P057,Clark Rd,Central Park Dr,-121.60292,39.764964,1,4,3,3,False,False,True,False,False,96.0,96.0,0,0,2
+2018-11-08 12:15:00,P058,Clark Rd,Elliott Rd,-121.606623,39.759495,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,3,3,0,0,True,False,False,False,False,2.0,2.0,0,0,2
+2018-11-08 12:15:00,P063,Clark Rd,American Way,-121.612859,39.736655,3,3,0,0,True,False,False,False,False,2.0,2.0,0,0,2
+2018-11-08 12:15:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 12:15:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,2
+2018-11-08 12:15:00,P077,Skyway,Towhee Rd,-121.597518,39.785412,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P078,Skyway,Quail Way,-121.600184,39.783402,5,1,-4,4,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,5,1,-4,4,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P080,Skyway,Bille Rd,-121.6123,39.77039,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:15:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,4,0,0,True,True,True,False,False,56.0,55.0,0,0,2
+2018-11-08 12:15:00,P094,Neal Rd,Skyway,-121.638125,39.746161,4,4,0,0,True,True,True,False,False,37.0,37.0,0,0,1
+2018-11-08 12:15:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,4,4,0,0,True,True,True,False,False,72.0,37.0,0,0,2
+2018-11-08 12:15:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,5,4,-1,1,True,True,True,False,False,35.0,35.0,0,0,1
+2018-11-08 12:30:00,P004,Pentz Rd,Gate Ln,-121.57962,39.79726,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:30:00,P005,Pentz Rd,Drayer Dr,-121.579596,39.793623,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:30:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 12:30:00,P046,Pearson Rd,Clark Rd,-121.607752,39.752256,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 12:30:00,P047,Pearson Rd,Academy Dr,-121.617258,39.752197,4,7,3,3,False,True,True,False,True,0.0,0.0,1,0,2
+2018-11-08 12:30:00,P048,Pearson Rd,Black Olive Dr,-121.624472,39.75239,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:30:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,1
+2018-11-08 12:30:00,P051,Clark Rd,Skyway,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,1
+2018-11-08 12:30:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,1,2,1,1,True,False,False,False,False,1.0,1.0,0,0,2
+2018-11-08 12:30:00,P055,Clark Rd,Wagstaff Rd,-121.590629,39.777704,1,2,1,1,True,False,False,False,False,1.0,1.0,0,0,2
+2018-11-08 12:30:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,1,7,6,6,False,False,True,False,True,0.0,0.0,2,0,2
+2018-11-08 12:30:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,2,7,5,5,False,False,True,False,True,0.0,0.0,1,0,2
+2018-11-08 12:30:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:30:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:30:00,P063,Clark Rd,American Way,-121.612859,39.736655,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:30:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 12:30:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,2
+2018-11-08 12:30:00,P078,Skyway,Quail Way,-121.600184,39.783402,5,1,-4,4,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:30:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,6,2,2,False,True,True,False,True,40.0,40.0,1,1,2
+2018-11-08 12:30:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,6,2,2,False,True,True,False,True,47.0,40.0,1,1,2
+2018-11-08 12:30:00,P094,Neal Rd,Skyway,-121.638125,39.746161,6,6,0,0,True,True,True,True,True,18.0,18.0,1,1,1
+2018-11-08 12:30:00,P095,Neal Rd,Roe Rd,-121.6488,39.73701,5,6,1,1,True,True,True,False,True,37.0,19.0,1,1,2
+2018-11-08 12:30:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,5,4,-1,1,True,True,True,False,False,19.0,19.0,0,0,1
+2018-11-08 12:45:00,P051,Clark Rd,Skyway,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,1
+2018-11-08 12:45:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:45:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:45:00,P063,Clark Rd,American Way,-121.612859,39.736655,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:45:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,2
+2018-11-08 12:45:00,P082,Skyway,Oliver Rd,-121.622173,39.762483,4,1,-3,3,False,True,False,False,False,0.0,0.0,0,0,2
+2018-11-08 12:45:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,4,6,2,2,False,True,True,False,True,14.0,14.0,1,1,2
+2018-11-08 12:45:00,P085,Skyway,Neal Rd,-121.638125,39.746161,4,6,2,2,False,True,True,False,True,14.0,14.0,1,1,2
+2018-11-08 12:45:00,P086,Skyway,Princeton Way,-121.643845,39.746415,4,4,0,0,True,True,True,False,False,81.0,81.0,0,0,2
+2018-11-08 12:45:00,P094,Neal Rd,Skyway,-121.638125,39.746161,6,6,0,0,True,True,True,True,True,3.0,3.0,1,1,1
+2018-11-08 13:00:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,2
+2018-11-08 13:00:00,P051,Clark Rd,Skyway,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,1
+2018-11-08 13:00:00,P053,Clark Rd,Pheasant Ridge Dr,-121.585576,39.790539,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 13:00:00,P054,Clark Rd,Cypress Ln,-121.586679,39.784234,2,6,4,4,False,False,True,False,True,0.0,0.0,1,1,2
+2018-11-08 13:00:00,P059,Clark Rd,Nunneley Rd,-121.607403,39.755888,6,6,0,0,True,True,True,True,True,0.0,0.0,2,2,2
+2018-11-08 13:00:00,P060,Clark Rd,Pearson Rd,-121.607752,39.752256,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,2
+2018-11-08 13:00:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:00:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:00:00,P063,Clark Rd,American Way,-121.612859,39.736655,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:00:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 13:00:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,7,1,1,True,True,True,True,True,0.0,0.0,2,1,2
+2018-11-08 13:00:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 13:00:00,P077,Skyway,Towhee Rd,-121.597518,39.785412,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 13:00:00,P078,Skyway,Quail Way,-121.600184,39.783402,7,7,0,0,True,True,True,True,True,0.0,0.0,1,0,2
+2018-11-08 13:00:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:15:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 13:15:00,P051,Clark Rd,Skyway,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,1
+2018-11-08 13:15:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 13:15:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,7,1,1,True,True,True,True,True,0.0,0.0,2,1,2
+2018-11-08 13:15:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 13:15:00,P077,Skyway,Towhee Rd,-121.597518,39.785412,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 13:15:00,P078,Skyway,Quail Way,-121.600184,39.783402,7,7,0,0,True,True,True,True,True,0.0,0.0,1,0,2
+2018-11-08 13:15:00,P079,Skyway,Wagstaff Rd,-121.606277,39.777652,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:15:00,P080,Skyway,Bille Rd,-121.6123,39.77039,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:15:00,P083,Skyway,Elliott Rd,-121.623899,39.75948,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:15:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:15:00,P085,Skyway,Neal Rd,-121.638125,39.746161,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:15:00,P086,Skyway,Princeton Way,-121.643845,39.746415,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:15:00,P096,Neal Rd,Wayland Rd,-121.655544,39.727447,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 13:30:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,2
+2018-11-08 13:30:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 13:30:00,P051,Clark Rd,Skyway,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,1
+2018-11-08 13:30:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 13:30:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,7,1,1,True,True,True,True,True,0.0,0.0,2,1,2
+2018-11-08 13:30:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 13:30:00,P077,Skyway,Towhee Rd,-121.597518,39.785412,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 13:30:00,P078,Skyway,Quail Way,-121.600184,39.783402,7,7,0,0,True,True,True,True,True,0.0,0.0,1,0,2
+2018-11-08 13:30:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:30:00,P085,Skyway,Neal Rd,-121.638125,39.746161,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:30:00,P086,Skyway,Princeton Way,-121.643845,39.746415,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:30:00,P087,Skyway,Skyway Crossroad,-121.65517,39.744042,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 13:45:00,P005,Pentz Rd,Drayer Dr,-121.579596,39.793623,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 13:45:00,P024,Bille Rd,Pentz Rd,-121.579283,39.77016,1,7,6,6,False,False,True,False,True,0.0,0.0,1,0,1
+2018-11-08 13:45:00,P025,Bille Rd,Tyden Way,-121.582897,39.769359,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 13:45:00,P041,Pearson Rd,Cherry Ln,-121.580958,39.748633,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,2
+2018-11-08 13:45:00,P049,Pearson Rd,Skyway,-121.628663,39.753826,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 13:45:00,P051,Clark Rd,Skyway,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,1
+2018-11-08 13:45:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,7,1,1,True,True,True,True,True,0.0,0.0,2,1,2
+2018-11-08 13:45:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 13:45:00,P077,Skyway,Towhee Rd,-121.597518,39.785412,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 13:45:00,P078,Skyway,Quail Way,-121.600184,39.783402,7,7,0,0,True,True,True,True,True,0.0,0.0,1,0,2
+2018-11-08 13:45:00,P084,Skyway,Pearson Rd,-121.628663,39.753826,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 14:00:00,P045,Pearson Rd,Newland Rd,-121.600726,39.752258,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 14:00:00,P051,Clark Rd,Skyway,-121.585492,39.797347,6,6,0,0,True,True,True,True,True,0.0,0.0,1,1,1
+2018-11-08 14:00:00,P061,Clark Rd,Buschmann Rd,-121.607693,39.748578,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 14:00:00,P062,Clark Rd,Lanser Dr,-121.607748,39.741172,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 14:00:00,P063,Clark Rd,American Way,-121.612859,39.736655,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 14:00:00,P064,Clark Rd,Round Valley Ranch Rd,-121.612852,39.728265,2,1,-1,1,True,False,False,False,False,0.0,0.0,0,0,1
+2018-11-08 14:00:00,P075,Skyway,Clark Rd,-121.585492,39.797347,6,7,1,1,True,True,True,True,True,0.0,0.0,2,1,2
+2018-11-08 14:00:00,P076,Skyway,Lofty Ln,-121.589219,39.792683,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 14:00:00,P077,Skyway,Towhee Rd,-121.597518,39.785412,7,7,0,0,True,True,True,True,True,0.0,0.0,2,0,2
+2018-11-08 14:00:00,P078,Skyway,Quail Way,-121.600184,39.783402,7,7,0,0,True,True,True,True,True,0.0,0.0,1,0,2
+2018-11-08 14:00:00,P081,Skyway,Maxwell Dr,-121.613933,39.766946,1,1,0,0,True,False,False,False,False,0.0,0.0,0,0,2
+2018-11-08 14:00:00,P086,Skyway,Princeton Way,-121.643845,39.746415,3,1,-2,2,False,False,False,False,False,0.0,0.0,0,0,2
