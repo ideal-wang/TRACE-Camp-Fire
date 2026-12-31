@@ -35,6 +35,7 @@ AXIS_WIDTH = 6.0
 FILL_ALPHA = (0.08, 0.60)
 ENTRIES_COLOR = '#1555d5'
 VEHICLES_COLOR = '#FF670B'
+ENTRY_LABEL_LIFT = 40  # Additional canvas pixels above the peak in panel c only.
 
 
 def panel_title(c,letter,y,title):
@@ -96,7 +97,8 @@ def draw_b(c,ctx):
 def draw_c(c,ctx):
     data = points(ctx,'entries')
     panel_title(c,'c',1945,'Successful first-\nattempt entries\nper 15 minutes')
-    draw_curve(c,data,2199.45,1000,129,ENTRIES_COLOR,'entries')
+    draw_curve(c,data,2199.45,1000,129,ENTRIES_COLOR,'entries',
+               label_lift=ENTRY_LABEL_LIFT)
     t0 = peak(data)[0]
     t1 = peak(points(ctx,'vehicles'))[0]
     if t1 != t0:
@@ -125,7 +127,7 @@ def peak(data):
     return max(data,key=lambda p:p[1])
 
 
-def draw_curve(c,pts,base,step,dy,color,unit,*,show_clock=False):
+def draw_curve(c,pts,base,step,dy,color,unit,*,show_clock=False,label_lift=0):
     pk_m,pk_val = peak(pts)
     if pk_val > 2*step:
         step = math.ceil(pk_val/200)*100
@@ -160,7 +162,7 @@ def draw_curve(c,pts,base,step,dy,color,unit,*,show_clock=False):
     c.line([x,x],[y,base],color,4.2,linestyle=(0,(3.3,1.8)))
     c.dot(x,y,18.4,color,'white',4.5)
     left = x > CHART_RIGHT-650
-    c.text(x+(-55 if left else 54),y-35,f'{clock(390+pk_m)}   {pk_val:,.0f} {unit}',
+    c.text(x+(-55 if left else 54),y-35-label_lift,f'{clock(390+pk_m)}   {pk_val:,.0f} {unit}',
            50.3,color=color,bold=True,ha='right' if left else 'left')
     axis = c.line([CHART_LEFT,CHART_LEFT,CHART_RIGHT],[top,base,base],'#000',
                   AXIS_WIDTH,solid_capstyle='butt')

@@ -34,8 +34,8 @@ Choose a new output directory for each run. The command checks the package, case
 | [simulation](simulation/README.md) | Construct the population and run Rule, P, PD, PDA or PDAT for one seed. The case driver starts from the prepared population. |
 | [experiments](experiments/README.md) | Run timing replay, history and duration controls, counting and interruption tests, literature adaptations and interventions. |
 | [analysis](docs/EXTRACTION.md) | Extract a completed main case. Rebuild estimates and analytical figures from [study inputs](data). |
-| [geo](geo/README.md) | Draw the Figure 4 case map from a separately supplied geographic archive. |
-| [results](results) | Compare new results with tables and analytical renderings of Figs. 5–9 and S1–S4. Figures 1–2 are conceptual and Figure 3 uses supplied artwork. |
+| [geo](geo/README.md) | Rebuild Figures 3 and 4 with the separately supplied map frames and geographic inputs. |
+| [results](results) | Compare new results with tables and analytical renderings of Figs. 5–9 and S1–S4. Figures 1–2 are conceptual. |
 
 ## Read the comparisons
 
@@ -62,9 +62,8 @@ python experiments/scenarios.py --list
 python experiments/scenarios.py --group controls --arm full_pdat --seed 20260721 --dry-run
 ```
 
-Full road simulations require separate georeferenced hazard, network and population inputs. Figure 4 needs its geographic archive. Use separate environments for the simulation and map dependencies. Keep any resulting location-linked files outside version control. The optional linkage step requires the private decision archive. The public records support policy estimation and cannot independently identify the model that served each offline request.
+Full road simulations require separate georeferenced hazard, network and population inputs. Figures 3 and 4 require external inputs listed in [the map guide](geo/README.md). Use separate environments for the simulation and map dependencies. Keep any resulting location-linked files outside version control. The optional linkage step requires the private decision archive. The public records support policy estimation and cannot independently identify the model that served each offline request.
 
 ## License
 
 TRACE source code and reusable prompt templates are distributed under the [MIT License](LICENSE). See [data sources and reuse](NOTICE.md) for the separate scope of study data, fitted parameters, outputs and third-party materials.
-
