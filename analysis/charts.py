@@ -1,4 +1,5 @@
 import collections, math, csv, json, re
+import xml.etree.ElementTree as ET
 from core import *
 from html import escape
 O.mkdir(parents=True, exist_ok=True)
@@ -81,26 +82,224 @@ def accuracy():
   mid(455+v*5,715,['Before 08:15','08:15 onward'][i],20,gray)
  line(455,635,455,694,navy);text(915,672,'Net difference',20,navy,1);end(1182,672,f"{win[0][-2]:+.2f}".replace("-","−"),23,blue,1);text(915,713,f'{len(obs):,} observations',19,gray)
  finish()
+
+# Figure 6 uses named SVG groups and carries the plotted values in the vector file.
+def _number(value, places=6):
+    return f"{value:.{places}f}".rstrip("0").rstrip(".")
+
+
+def _element(parent, tag, **attrs):
+    return ET.SubElement(parent, tag, {
+        k.replace("_", "-"): v if isinstance(v, str) else _number(v)
+        for k, v in attrs.items() if v is not None
+    })
+
+
+def _label(group, x, y, value, size, color=navy, anchor="start", bold=True):
+    label = _element(group, "text", x=x, y=y, font_size=size,
+                     font_weight=700 if bold else 400, text_anchor=anchor, fill=color)
+    if "  " in value:
+        label.set("xml:space", "preserve")
+    label.text = value
+
+
+def _demand_panel(svg, index, title, column, limit, tick_step, tick_labels,
+                  heading, metric, change):
+    """Draw one time series panel on the submission artboard."""
+    key = "abc"[index]
+    panel = _element(svg, "g", id=f"panel-{key}", transform="translate(-15 -52.5)")
+    styles = {"PD": (purple, "3.3528 7.8232"), "PDA": (rust, "14.5288 6.7056"),
+              "PDAT": (blue, None)}
+    # The source plots are 732 by 166 units, spaced 262 units apart.
+    scale = 1.1176
+    offset = index * 262 * scale
+    bottom = 236 + index * 262
+
+    def position(value):
+        return bottom - 166 * value / limit
+
+    def rule(parent, x1, y1, x2, y2, color, width, dash=None):
+        _element(parent, "line", x1=x1, y1=y1, x2=x2, y2=y2, stroke=color,
+                 stroke_width=width, stroke_linejoin="round", fill="none", stroke_dasharray=dash)
+
+    headings = _element(panel, "g", id=f"{key}-headings")
+    _label(headings, 25.2984, 88.4818 + offset, key, 31.2928)
+    _label(headings, 65.532, 88.4908 + offset, title, 26.8224)
+    if key == "a":
+        legend = _element(panel, "g", id="a-legend")
+        for j, (name, (color, dash)) in enumerate(styles.items()):
+            x = 596.392 + j * 123 * scale
+            rule(legend, x, 81.8388, x + 42 * scale, 81.8388, color, 4.4704, dash)
+            _label(legend, x + 52 * scale, 89.6172, name, 22.352)
+
+    axes = _element(panel, "g", id=f"{key}-axes")
+    for j, baseline in enumerate(tick_labels):
+        tick = j * tick_step
+        y = round(52.7812 + scale * position(tick), 4)
+        rule(axes, 121.412, y, 939.4952, y, grid if tick else "#99AEC4", 1.8999)
+        _label(axes, 108.0008, baseline, f"{tick:,}", 20.1168, gray, "end", False)
+    minutes = list(range(0, 481, 15))
+    xs = [95 + 732 * minute / 480 for minute in minutes]
+    times = [hm(minute) for minute in minutes]
+    for x, time in zip(xs[::8], times[::8]):
+        x = 15.24 + x * scale
+        rule(axes, x, 316.5348 + offset, x, 323.2404 + offset, gray, scale)
+        _label(axes, x, 350.0226 + offset, time, 20.1168, gray, "middle", False)
+    if key == "c":
+        _label(axes, 527.1008, 963.5827, "Local time on 8 November 2018",
+               21.2344, gray, "middle", False)
+
+    bands = _element(panel, "g", id=f"{key}-ranges")
+    means = _element(panel, "g", id=f"{key}-means")
+    summary = _element(panel, "g", id=f"{key}-summary")
+    _label(summary, 1008.7864, 124.2607 + offset, heading, 23.4696)
+    for j, (name, (color, dash)) in enumerate(styles.items()):
+        series = ts[ts.arm == name].pivot(index="seed", columns="minute", values=column)
+        values = series.loc[ids, minutes].to_numpy()
+        if not np.isfinite(values).all():
+            raise ValueError(f"Missing {column} values for {name}")
+        # The print layout scales each range polygon about its own top edge.
+        bounds = np.concatenate([values.min(0), values.max(0)[::-1]])
+        ys = np.round(position(bounds), 2)
+        top = ys.min()
+        origin = round(52.7812 + top * scale, 4)
+        points = " ".join(
+            f"{_number(15.24 + scale * round(x, 2), 4)},{_number(origin + scale * (y - top), 4)}"
+            for x, y in zip(xs + xs[::-1], ys)
+        )
+        _element(bands, "polygon", id=f"{key}-{name}-range", fill=color,
+                 fill_opacity=0.145, points=points)
+        avg = values.mean(0)
+        points = " ".join(
+            f"{_number(15.24 + scale * x, 4)},{_number(52.7812 + scale * position(v), 4)}"
+            for x, v in zip(xs, avg)
+        )
+        _element(means, "polyline", id=f"{key}-{name}-mean", points=points, stroke=color,
+                 stroke_width=4.4704, stroke_linejoin="round", fill="none", stroke_dasharray=dash,
+                 data_values=",".join(_number(v) for v in avg), data_times=",".join(times))
+        value = M[name][metric].mean()
+        y = 168.9647 + offset + 33 * scale * j
+        _label(summary, 1008.7864, y, name, 23.4696, color)
+        _label(summary, 1339.596, y, hm(value) if metric == "median_release" else f"{value:,.0f}",
+               23.4696, navy, "end")
+    _label(summary, 1008.7864, 296.3755 + offset, "PDA → PDAT", 21.2344, gray, bold=False)
+    _label(summary, 1008.7864, 335.4871 + offset, change, 23.4696, blue)
+
+
+def _interruption_panel(svg):
+    """Use within-run maxima and paired differences from Supplementary Table S8c."""
+    group = _element(svg, "g", id="interruption-comparison",
+                     transform="translate(9 935) scale(1.20363636)")
+    panel = _element(group, "g", font_family=svg.get("font-family"), stroke_linejoin="miter",
+                     stroke_linecap="butt", id="panel-d")
+    dark, axis_color, guide = "#142238", "#38516A", "#C6D2E0"
+    colors = {"pda": "#CA390A", "pdat": "#164FD3", "INT": "#00856D"}
+    names = {"pda": "PDA", "pdat": "PDAT", "INT": "Interrupted PDAT"}
+    peaks = {arm: urg[arm].peak for arm in names}  # core.separate indexes by seed
+    reference = peaks["pda"].mean()
+
+    def rule(parent, x1, y1, x2, y2, color=guide, width=1.25, dash=None):
+        _element(parent, "line", x1=x1, y1=y1, x2=x2, y2=y2, stroke=color,
+                 stroke_width=width, fill="none", stroke_dasharray=dash)
+
+    def marker(parent, x, y):
+        points = [(x, y - 10), (x + 10, y), (x, y + 10), (x - 10, y)]
+        _element(parent, "polygon", points=" ".join(f"{_number(a)},{b}" for a, b in points),
+                 fill=colors["INT"], stroke=white, stroke_width=1.5)
+
+    def peak_x(value):
+        return 264 + (value - 5000) * 178 / 3600
+
+    def delta_x(value):
+        return 691 + value * 385 / 2700
+
+    titles = _element(panel, "g", id="d-headings")
+    _label(titles, 1, 28, "d", 28, dark)
+    _label(titles, 33, 28, "Mean peak accumulation (vehicles)", 23, dark)
+    rule(titles, 563, 10, 563, 210)
+    _label(titles, 586, 28, "Increase with interruption (vehicles)", 23, dark)
+
+    left = _element(panel, "g", id="d-peak-axis")
+    for tick in range(5000, 9000, 1000):
+        x = peak_x(tick)
+        rule(left, x, 51, x, 178)
+        _label(left, x, 206, f"{tick:,}", 17, axis_color, "middle", False)
+    rule(left, 264, 179, 442, 179)
+    ref_x = peak_x(reference)
+    rule(left, ref_x, 46, ref_x, 179, colors["pda"], 1.8, "5 4")
+    for j, (arm, name) in enumerate(names.items()):
+        value = peaks[arm].mean()
+        x, y, color = peak_x(value), 66 + 48 * j, colors[arm]
+        row = _element(panel, "g", id="d-peak-" + name.replace(" ", "-"), data_mean=value)
+        _label(row, 26, y + 6, name, 18.6, color)
+        _label(row, 241, y + 6, f"{value:,.0f}", 19, dark, "end")
+        if arm == "pda":
+            _element(row, "rect", x=x-7, y=y-7, width=14, height=14,
+                     fill=color, stroke=white, stroke_width=1.5)
+            change = "Reference"
+        else:
+            rule(row, ref_x, y, x, y, color, 4)
+            if arm == "pdat":
+                _element(row, "circle", cx=x, cy=y, r=8, fill=color, stroke=white, stroke_width=1.5)
+            else:
+                marker(row, x, y)
+            change = f"{100 * (value / reference - 1):+.1f}%".replace("-", "−")
+        _label(row, 547, y + 6, change, 18.5, color, "end")
+
+    right = _element(panel, "g", id="d-difference-axis")
+    for tick in (0, 1000, 2000):
+        x = delta_x(tick)
+        rule(right, x, 46, x, 179, guide if tick else axis_color)
+        _label(right, x, 206, f"{tick:,}", 17, axis_color, "middle", False)
+    rule(right, 691, 179, 1076, 179)
+    for arm, y in (("pda", 80), ("pdat", 144)):
+        mean, low, high = ci(peaks["INT"] - peaks[arm])
+        interval = f"{low:.2f},{high:.2f}"
+        row = _element(panel, "g", id="d-difference-vs-" + names[arm],
+                       data_mean=mean, data_interval95=interval)
+        _label(row, 586, y + 6, "vs " + names[arm], 19, colors[arm])
+        lo, hi = delta_x(round(low, 2)), delta_x(round(high, 2))
+        rule(row, lo, y, hi, y, colors["INT"], 4)
+        for x in (lo, hi):
+            rule(row, x, y-9, x, y+9, colors["INT"], 2.5)
+        marker(row, delta_x(mean), y)
+        x, anchor = (hi + 21, "start") if arm == "pda" else (lo - 21, "end")
+        _label(row, x, y + 6, f"{mean:+,.0f}  [{low:,.0f}, {high:,.0f}]", 19, dark, anchor)
+
+
 def demand():
- def delta(k,unit,places):
-  u,v=[M[a][k].mean() for a in ['PDA','PDAT']]
-  return f'{v-u:+,.0f} {unit} ({100*(v/u-1):+.{places}f}%)'.replace('-','−')
- difference=M['PDAT'].median_release.mean()-M['PDA'].median_release.mean()
- timing=f"{abs(difference):g} min " + ("later" if difference>0 else "earlier") if difference else "No change"
- start('F6',826)
- cl=[purple,rust,blue];dash=['3 7','13 6','none']
- for j,k in enumerate(arms[2:]):legend(520+123*j,33,cl[j],k,dash[j])
- for i,(col,title_,sub,ma,lt) in enumerate([('released','Cumulative household releases','Median release',11000,timing),('scheduled','Trips scheduled per 15 minutes','Mean total trips',2700,delta('trips','trips',2)),('active','Vehicles on the network','Mean peak vehicles',8200,delta('peak','vehicles',1))]):
-  top=32+262*i;title(9,top,'abc'[i],title_)
-  x,y=axis(95,827,top+38,top+204,0,ma,[[0,5000,10000],[0,1200,2400],[0,4000,8000]][i],8)
-  text(889,top+32,sub,21,navy,1)
-  for j,a in enumerate(arms[2:]):
-   arr=ts[ts.arm==a].pivot(index='seed',columns='minute',values=col).values
-   curve(x,y,arr,cl[j],dash[j],True);q=M[a][['median_release','trips','peak'][i]].mean()
-   text(889,top+72+j*33,a,21,cl[j],1);end(1185,top+72+j*33,hm(q) if i==0 else f'{q:,.0f}',21,navy,1)
-  text(889,top+186,'PDA → PDAT',19,gray);text(889,top+221,lt,21,blue,1)
- line(861,45,861,778);mid(458,815,'Local time on 8 November 2018',19,gray)
- finish()
+    def delta(metric, unit, places):
+        u, v = (M[arm][metric].mean() for arm in ("PDA", "PDAT"))
+        return f"{v-u:+,.0f} {unit} ({100*(v/u-1):+.{places}f}%)".replace("-", "−")
+
+    difference = M["PDAT"].median_release.mean() - M["PDA"].median_release.mean()
+    timing = "No change"
+    if difference:
+        timing = f"{abs(difference):g} min " + ("later" if difference > 0 else "earlier")
+    svg = ET.Element("svg", xmlns="http://www.w3.org/2000/svg", width="156.2806mm",
+                     height="141.0252mm", viewBox="0 0 1342 1211", version="1.1")
+    svg.set("font-family", "Arial, Helvetica, sans-serif")
+    ET.SubElement(svg, "title").text = "Figure 6. Activity persistence, interruption and network loading"
+    ET.SubElement(svg, "desc").text = (
+        "TRACE. Panels a–c show 15-minute means and run ranges for PD, PDA and PDAT. "
+        "Panel d shows mean within-run peaks and paired differences with descriptive "
+        f"95% intervals across {len(ids)} paired runs."
+    )
+    _element(svg, "rect", id="background", x=0, y=0, width=1342, height=1211, fill=white)
+    _demand_panel(svg, 0, "Cumulative household releases", "released", 11000, 5000,
+                  (323.2002, 238.8773, 154.5432), "Median release", "median_release", timing)
+    _demand_panel(svg, 1, "Trips scheduled per 15 minutes", "scheduled", 2700, 1200,
+                  (616.0114, 533.5548, 451.0983), "Mean total trips", "trips", delta("trips", "trips", 2))
+    _demand_panel(svg, 2, "Vehicles on the network", "active", 8200, 4000,
+                  (908.8226, 818.3193, 727.8273), "Mean peak vehicles", "peak", delta("peak", "vehicles", 1))
+    _element(svg, "line", id="summary-divider", x1=962.4936, y1=50.5732, x2=962.4936, y2=869.774,
+             stroke=grid, stroke_width=2.2352, stroke_linejoin="round", fill="none")
+    _interruption_panel(svg)
+    ET.indent(svg, space="  ")
+    xml = ET.tostring(svg, encoding="UTF-8", xml_declaration=True)
+    (O / "F6.svg").write_bytes(xml.replace(b" />", b"/>") + b"\n")
+
+
 def ratio_chart():
  start('F7',725);title(9,32,'a','Generate trips under each policy configuration');end(1180,32,'Weighted error relative to Rule',19,gray)
  vals=[M[k].score.mean() for k in arms];x=lambda j:115+j*240;y=lambda v:82+(1-v)*520
